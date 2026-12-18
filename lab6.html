@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6 - Звіти з лабораторних робіт - Дорошенко Назар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-container">
+        <div style="width: 120px;"></div>
+        <div class="header-text">
+            <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
+            <h2>З ДИСЦИПЛІНИ «WEB-ОРІЄНТОВАНІ ТЕХНОЛОГІЇ. FRONTEND РОЗРОБКИ»</h2>
+            <p>Виконавець : Студент групи ІА-44 Дорошенко Назар Олександрович</p>
+        </div>
+        <div class="photo-container">
+            <div class="photo-title">Орієнтовний макет</div>
+            <img src="Photo/my-photo.png" alt="Моє фото" style="width: 100px; height: 120px; object-fit: cover; border: 1px solid black;">
+        </div>
+    </div>
+
+    <nav class="top-nav">
+        <button onclick="location.href='index.html#lab1'">Лабораторна робота №1</button>
+        <button onclick="location.href='index.html#lab2'">Лабораторна робота №2</button>
+        <button onclick="location.href='index.html#lab3'">Лабораторна робота №3</button>
+        <button onclick="location.href='index.html#lab4'">Лабораторна робота №4</button>
+        <button onclick="location.href='index.html#lab5'">Лабораторна робота №5</button>
+        <button class="active" onclick="location.href='lab6.html'">Лабораторна робота №6</button>
+    </nav>
+
+    <div id="lab6" class="lab-content">
+        <div class="main-content">
+
+            <div class="sidebar">
+                <a href="#lab6-theme">Тема, Мета, Посилання</a>
+                <a href="#lab6-statement">Постановка задачі</a>
+                <a href="#lab6-task1" class="sub-item">Варіант 1</a>
+                <a href="#lab6-task3" class="sub-item">Варіант 3</a>
+                <a href="#lab6-task5" class="sub-item">Варіант 5</a>
+                <a href="#lab6-task7" class="sub-item">Варіант 7</a>
+                <a href="#lab6-task8" class="sub-item">Варіант 8</a>
+                <a href="#lab6-task9" class="sub-item">Варіант 9</a>
+                <a href="#lab6-task10" class="sub-item">Варіант 10</a>
+                <a href="#lab6-conclusions">ВИСНОВКИ до ЛР №6</a>
+            </div>
+
+            <div class="content-area">
+
+                <div id="lab6-theme" class="content-section">
+                    <h3>Тема, мета, місце розташування ЛР №6</h3>
+                    <p><strong>Тема:</strong> ПРОТОТИПИ. КЛАСИ. ОБ'ЄКТНА МОДЕЛЬ ДОКУМЕНТА (DOM). ПОДІЇ. ОБ'ЄКТ ПОДІЇ. ДЕЛЕГУВАННЯ ПОДІЙ.</p>
+                    <p><strong>Мета:</strong> Придбати практичні навички роботи з DOM, подіями, делегуванням подій.</p>
+                    <p><strong>Репозиторій власного WEB-застосунку:</strong> <a href="https://github.com/enigma123456/IA-44_appWEB-DoroshenkoNazar-FIOT-2026" target="_blank">Перейти до репозиторію</a></p>
+                    <p><strong>Жива сторінка власного WEB-застосунку:</strong> <a href="https://enigma123456.github.io/IA-44_appWEB-DoroshenkoNazar-FIOT-2026/" target="_blank">Перейти на сайт</a></p>
+                    <p><strong>Репозиторій звітного HTML-документу:</strong> <a href="https://github.com/enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026" target="_blank">Перейти до репозиторію</a></p>
+                    <p><strong>Жива сторінка звітного HTML-документу (ЛР №6):</strong> <a href="https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/lab6.html" target="_blank">Перейти на звіт</a></p>
+                </div>
+
+                <div id="lab6-statement" class="content-section">
+                    <h3>Постановка задачі</h3>
+                    <p>1. У звітному HTML-документі розмістити тему та постановку задачі лабораторної роботи №6.</p>
+                    <p>2. Розмістити результати виконання та програмний код у звітному HTML-документі, записавши назви файлів HTML-документів.</p>
+                    <p>3. У власному WEB-застосунку створити програмний код делегування подій: при виборі елемента в колекції елементів повинне відкритись модальне вікно, яке міститиме опис цього елемента.</p>
+                    <p>4. Використовуючи сценарій на JavaScript, виконати завдання з Таблиці №1. Студенти з непарними номерами за списком групи виконують варіанти <strong>1, 3, 5, 7, 8, 9, 10</strong>. Для всіх варіантів підключено спільний файл <code>style.css</code>.</p>
+                    <p><strong>Файли звіту:</strong> <code>lab6.html</code> (цей документ), <code>js/lesson-6.js</code> (сценарії всіх завдань), <code>style.css</code> (спільні стилі).</p>
+                    <p><strong>Як користуватися:</strong> кожне завдання запускається кнопкою «▶ Запустити завдання». Результат виводиться одразу на сторінці; повідомлення, які за умовою мають іти в консоль, дублюються в панель Console під завданням (і в консоль браузера, F12). Кнопка «■ Закрити» зупиняє завдання й повертає сторінку до початкового стану. Програмний код під кожним завданням підтягується автоматично з файлу <code>js/lesson-6.js</code>, тобто це той самий код, що виконується.</p>
+                </div>
+
+                <div id="lab6-task1" class="content-section task-block" data-task="1">
+                    <h3>Варіант 1 — Кнопка «SHOW ME» та поле введення</h3>
+                    <p><strong>Умова:</strong> розмітка з елементів: текст, кнопка, поле введення. Натискання на кнопку «SHOW ME» виводить значення з поля введення у консоль.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> через <code>getElementById</code> отримуємо кнопку й поле. Метод <code>addEventListener('click', ...)</code> реєструє обробник кліку; у ньому властивість <code>input.value</code> містить поточний текст поля, і він виводиться через <code>console.log</code>.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання №1</p>
+                        <button type="button" id="show-btn">SHOW ME</button>
+                        <input type="text" id="show-input" placeholder="Введіть текст">
+                    </script>
+                </div>
+
+                <div id="lab6-task3" class="content-section task-block" data-task="3">
+                    <h3>Варіант 3 — Кнопка «Приховати» / «Розкрити»</h3>
+                    <p><strong>Умова:</strong> розмітка з елементів: текст, кнопка, інпут. Кнопка «Приховати» ховає введений текст (замість нього зірочки), змінює назву кнопки на «Розкрити»; при повторному натисканні текст знову стає доступним і кнопка набуває початкового вигляду.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <p><strong>Пояснення:</strong> приховування реалізовано перемиканням атрибута <code>type</code> поля між <code>"text"</code> і <code>"password"</code>: браузер сам показує символи-заповнювачі замість тексту. Змінна <code>isVisible</code> запам'ятовує поточний стан, а тернарний оператор <code>?:</code> обирає і тип поля, і напис на кнопці.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання 3</p>
+                        <input type="text" id="pass-input" value="пароль">
+                        <button type="button" id="toggle-btn">Приховати</button>
+                    </script>
+                </div>
+
+                <div id="lab6-task5" class="content-section task-block" data-task="5">
+                    <h3>Варіант 5 — Слухач кліку на window і div#place</h3>
+                    <p><strong>Умова:</strong> розмітка з елементів: текст із класом <code>taskTitle</code> та div з ідентифікатором <code>place</code>. Додати слухач кліку на <code>window</code> і визначити, чи клікнув користувач у div з <code>id="place"</code>. Якщо клікнули по зеленому прямокутнику — у консолі виводиться <code>true</code>, інакше — <code>false</code>.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> слухач висить на <code>window</code>, тому спрацьовує на клік будь-де на сторінці (завдяки спливанню подій). Властивість <code>event.target</code> — елемент, по якому клікнули, а <code>place.contains(event.target)</code> перевіряє, що це сам <code>#place</code> або його нащадок. Спробуйте клікнути по зеленому прямокутнику та поза ним.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання 5</p>
+                        <div id="place"></div>
+                    </script>
+                </div>
+
+                <div id="lab6-task7" class="content-section task-block" data-task="7">
+                    <h3>Варіант 7 — Список категорій ul#categories</h3>
+                    <p><strong>Умова:</strong> порахувати та вивести в консоль кількість категорій (елементів <code>li.item</code>); для кожної категорії вивести текст заголовка <code>&lt;h2&gt;</code> і кількість вкладених <code>&lt;li&gt;</code>. Використати <code>forEach()</code> і властивості навігації по DOM.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> <code>querySelectorAll('#categories .item')</code> повертає колекцію категорій, її довжина — <code>length</code>. Далі <code>forEach</code> перебирає кожну категорію: <code>firstElementChild</code> — навігація до першого дочірнього елемента (це <code>&lt;h2&gt;</code>), <code>textContent</code> — його текст, а <code>querySelectorAll('li').length</code> — кількість вкладених пунктів.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання 7</p>
+                        <ul id="categories">
+                            <li class="item">
+                                <h2>Animals</h2>
+                                <ul>
+                                    <li>Cat</li>
+                                    <li>Hamster</li>
+                                    <li>Horse</li>
+                                    <li>Parrot</li>
+                                </ul>
+                            </li>
+                            <li class="item">
+                                <h2>Products</h2>
+                                <ul>
+                                    <li>Bread</li>
+                                    <li>Prasley</li>
+                                    <li>Cheese</li>
+                                </ul>
+                            </li>
+                            <li class="item">
+                                <h2>Technologies</h2>
+                                <ul>
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>React</li>
+                                    <li>Node.js</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </script>
+                </div>
+
+                <div id="lab6-task8" class="content-section task-block" data-task="8">
+                    <h3>Варіант 8 — Форма логіна</h3>
+                    <p><strong>Умова:</strong> обробка форми <code>.login-form</code> за подією <code>submit</code> без перезавантаження сторінки. Якщо є незаповнені поля — <code>alert('All form fields must be filled in')</code> (без атрибута <code>required</code>). Якщо все заповнено — зібрати значення полів (очищені від пробілів по краях) в об'єкт, де ключ — це ім'я інпута, використавши <code>elements</code>; вивести об'єкт у консоль і очистити форму методом <code>reset()</code>.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> <code>event.preventDefault()</code> скасовує типову дію форми (перезавантаження сторінки). Властивість <code>form.elements</code> дає доступ до полів за їхніми іменами (<code>name</code>), деструктуризація <code>{ email, password }</code> витягує їх у змінні. Перевірка на порожні поля йде через <code>trim()</code>, а ключі об'єкта задаються обчислюваними властивостями <code>[email.name]</code>.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання 8</p>
+                        <form class="login-form">
+                            <label>
+                                Email
+                                <input type="email" name="email" />
+                            </label>
+                            <label>
+                                Password
+                                <input type="password" name="password" />
+                            </label>
+                            <button type="submit">Log in</button>
+                        </form>
+                    </script>
+                </div>
+
+                <div id="lab6-task9" class="content-section task-block" data-task="9">
+                    <h3>Варіант 9 — Випадковий колір фону</h3>
+                    <p><strong>Умова:</strong> змінити колір фону елемента <code>&lt;body&gt;</code> через інлайн-стиль по кліку на <code>button.change-color</code> і записати це значення кольору текстовим вмістом у <code>span.color</code>. Для генерації кольору використати функцію <code>getRandomHexColor()</code>.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <p><strong>Пояснення:</strong> <code>getRandomHexColor()</code> генерує випадкове число від 0 до 16777215 (це <code>#ffffff</code> у десятковій системі), переводить його в 16-кове через <code>toString(16)</code> і доповнює нулями зліва до 6 символів через <code>padStart</code>. Колір записується в інлайн-стиль <code>document.body.style.backgroundColor</code> і в текст <code>span</code>. Браузер зберігає його у форматі rgb — це нормально. Кнопка «Закрити» повертає початковий фон сторінки.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <div class="widget">
+                            <p>Background color: <span class="color">-</span></p>
+                            <button type="button" class="change-color">Change color</button>
+                        </div>
+                    </script>
+                </div>
+
+                <div id="lab6-task10" class="content-section task-block" data-task="10">
+                    <h3>Варіант 10 — Створення та очищення колекції елементів</h3>
+                    <p><strong>Умова:</strong> у <code>input</code> користувач вводить кількість елементів; по кнопці <code>Create</code> у <code>div#boxes</code> рендериться колекція (значення в межах 1–100, після цього input очищається; повторне натискання замінює стару колекцію новою). Перший <code>div</code> має розмір 30×30 px, кожен наступний — на 10 px ширший і вищий, колір фону випадковий. Кнопка <code>Destroy</code> очищає колекцію. Функції <code>createBoxes(amount)</code> та <code>destroyBoxes()</code>.</p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo" hidden></div>
+                    <p><strong>Пояснення:</strong> <code>createBoxes(amount)</code> спочатку викликає <code>destroyBoxes()</code>, щоб нова колекція замінила стару, потім у циклі створює <code>div</code> через <code>createElement</code>, задає розмір (<code>size</code> зростає на 10 px) і випадковий колір та збирає їх у <code>DocumentFragment</code> — так у DOM вставка відбувається один раз. Валідація: число має бути цілим і в межах 1–100. <code>destroyBoxes()</code> очищає <code>div#boxes</code> через <code>innerHTML = ''</code>.</p>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-6.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Завдання 10</p>
+                        <div id="controls">
+                            <input type="number" min="1" max="100" step="1" />
+                            <button type="button" data-create>Create</button>
+                            <button type="button" data-destroy>Destroy</button>
+                        </div>
+                        <div id="boxes"></div>
+                    </script>
+                </div>
+
+                <div id="lab6-conclusions" class="content-section">
+                    <h3>ВИСНОВКИ до ЛР №6</h3>
+                    <p>Під час виконання лабораторної роботи №6 було набуто практичних навичок роботи з об'єктною моделлю документа (DOM): пошуку елементів (<code>getElementById</code>, <code>querySelector</code>, <code>querySelectorAll</code>), навігації по дереву (<code>firstElementChild</code>), зміни тексту, атрибутів і стилів елементів, а також створення та видалення елементів (<code>createElement</code>, <code>append</code>, <code>DocumentFragment</code>). Відпрацьовано роботу з подіями: реєстрацію слухачів через <code>addEventListener</code> (події <code>click</code> і <code>submit</code>, слухач на <code>window</code>), використання об'єкта події (<code>event.target</code>, <code>event.preventDefault()</code>), доступ до полів форми через <code>form.elements</code> та їх скидання методом <code>reset()</code>. Реалізовано завдання у вигляді функцій, які запускаються по кнопці безпосередньо на сторінці звіту, а результат відображається в браузері та в консолі.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/lesson-6.js"></script>
+
+</body>
+</html>

@@ -22,11 +22,12 @@
     </div>
 
     <nav class="top-nav">
-        <button onclick="showLab('lab1')">Лабораторна робота №1</button>
-        <button onclick="showLab('lab2')">Лабораторна робота №2</button>
-        <button onclick="showLab('lab3')">Лабораторна робота №3</button>
-        <button onclick="showLab('lab4')">Лабораторна робота №4</button>
-        <button onclick="showLab('lab5')">Лабораторна робота №5</button>
+        <button data-lab="lab1" onclick="showLab('lab1')">Лабораторна робота №1</button>
+        <button data-lab="lab2" onclick="showLab('lab2')">Лабораторна робота №2</button>
+        <button data-lab="lab3" onclick="showLab('lab3')">Лабораторна робота №3</button>
+        <button data-lab="lab4" onclick="showLab('lab4')">Лабораторна робота №4</button>
+        <button data-lab="lab5" onclick="showLab('lab5')">Лабораторна робота №5</button>
+        <button onclick="location.href='lab6.html'">Лабораторна робота №6</button>
     </nav>
 
     <div id="lab1" class="lab-content">
@@ -1291,18 +1292,23 @@ console.log('Популярні петиції:', popularTitles);
     </div>
 
     <script>
-        function showLab(labId) {
-            // Шукаємо всі елементи з класом lab-content (тобто всі лабораторні)
-            const allLabs = document.querySelectorAll('.lab-content');
-            
-            // Приховуємо їх усі
-            allLabs.forEach(lab => {
-                lab.style.display = 'none';
-            });
+      function showLab(labId) {
+          // Шукаємо всі елементи з класом lab-content (тобто всі лабораторні)
+          const allLabs = document.querySelectorAll('.lab-content');
 
-            // Показуємо лише ту, id якої передали в кнопку
-            document.getElementById(labId).style.display = 'block';
-        }
+          // Приховуємо їх усі
+          allLabs.forEach(lab => {
+              lab.style.display = 'none';
+          });
+
+          // Показуємо лише ту, id якої передали в кнопку
+          document.getElementById(labId).style.display = 'block';
+
+          // Підсвічуємо тільки натиснуту кнопку
+          document.querySelectorAll('.top-nav button').forEach(btn => {
+              btn.classList.toggle('active', btn.dataset.lab === labId);
+          });
+      }
     </script>
 
 </body>
