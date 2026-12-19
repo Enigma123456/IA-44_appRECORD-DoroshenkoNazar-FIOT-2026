@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Командний проєкт — Трекер витрат (ІА-44)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-container">
+        <div style="width: 120px;"></div>
+        <div class="header-text">
+            <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
+            <h2>З ДИСЦИПЛІНИ «WEB-ОРІЄНТОВАНІ ТЕХНОЛОГІЇ. FRONTEND РОЗРОБКИ»</h2>
+            <p>Виконавець : Студент групи ІА-44 Дорошенко Назар Олександрович</p>
+        </div>
+        <div class="photo-container">
+            <div class="photo-title">Орієнтовний макет</div>
+            <img src="Photo/my-photo.png" alt="Моє фото" style="width: 100px; height: 120px; object-fit: cover; border: 1px solid black;">
+        </div>
+    </div>
+
+    <nav class="top-nav">
+        <button onclick="location.href='index.html#lab1'">Лабораторна робота №1</button>
+        <button onclick="location.href='index.html#lab2'">Лабораторна робота №2</button>
+        <button onclick="location.href='index.html#lab3'">Лабораторна робота №3</button>
+        <button onclick="location.href='index.html#lab4'">Лабораторна робота №4</button>
+        <button onclick="location.href='index.html#lab5'">Лабораторна робота №5</button>
+        <button onclick="location.href='lab6.html'">Лабораторна робота №6</button>
+        <button class="active" onclick="location.href='team-project.html'">Командний проєкт</button>
+    </nav>
+
+    <div id="team-project" class="lab-content">
+        <div class="main-content">
+
+            <div class="sidebar">
+                <a href="#tp-1">1. Назва команди</a>
+                <a href="#tp-2">2. Тема, GitHub і жива сторінка</a>
+                <a href="#tp-3">3. Стек технологій</a>
+                <a href="#tp-4">4. Склад команди</a>
+                <a href="#tp-5">5. Ролі в команді</a>
+                <a href="#tp-5-1" class="sub-item">5.1 Захаров Олег</a>
+                <a href="#tp-5-2" class="sub-item">5.2 Дорошенко Назар</a>
+                <a href="#tp-5-3" class="sub-item">5.3 Буцик Богдан</a>
+                <a href="#tp-6">6. Опис бізнес-логіки</a>
+                <a href="#tp-7">7. Use-case діаграма</a>
+                <a href="#tp-8">8. Функціональні та нефункціональні вимоги</a>
+                <a href="#tp-9">9. Файлова структура</a>
+                <a href="#tp-10">10. Опис модулів кодової бази</a>
+                <a href="#tp-11">11. Висновки</a>
+            </div>
+
+            <div class="content-area">
+
+                <!-- 1. ТЕМА + ПОСИЛАННЯ НА ГІТХАБ + ЖИВА СТОРІНКА -->
+                <div id="tp-1" class="content-section">
+                    <h3>1. Тема, посилання на GitHub та живу сторінку</h3>
+                    <ul class="tp-meta-list">
+                        <li><strong>Тема проєкту:</strong> Розробка клієнтського вебзастосунку для обліку особистих доходів і витрат <strong>«Трекер витрат» (Expense Tracker)</strong> з візуалізацією структури витрат за категоріями та збереженням даних у браузері.</li>
+                        <li><strong>Мета:</strong> Закріпити командні навички frontend-розробки на чистому HTML5, CSS3 та Vanilla JavaScript, а також відпрацювати спільну роботу в Git/GitHub (гілкування, Pull Request, Merge).</li>
+                        <li><strong>Репозиторій GitHub:</strong> <a href="https://github.com/Oleg-StackOverflow/Team-Project-Web-2026" target="_blank" rel="noopener">https://github.com/Oleg-StackOverflow/Team-Project-Web-2026</a></li>
+                        <li><strong>Жива сторінка (GitHub Pages):</strong> <a href="https://oleg-stackoverflow.github.io/Team-Project-Web-2026/" target="_blank" rel="noopener">https://oleg-stackoverflow.github.io/Team-Project-Web-2026/</a> <span class="tp-pending">перевірити/підтвердити посилання</span></li>
+                    </ul>
+
+                    <h4 class="tp-subhead">Скріншоти розробленого вебзастосунку</h4>
+                    <div class="tp-gallery">
+                        <figure class="tp-figure wide">
+                            <img src="Photo/team-header-summary.png" alt="Шапка сайту Трекер витрат та картки балансу">
+                            <figcaption>Рис. 2.1 — Шапка вебзастосунку «Трекер витрат» та картки підсумків (стан до додавання доходу: Баланс −2 100 ₴, Доходи 0 ₴, Витрати 2 100 ₴).</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/team-form.png" alt="Форма додавання запису з вимкненою категорією для доходу">
+                            <figcaption>Рис. 2.2 — Форма додавання запису: при виборі типу «Дохід» випадаючий список «Категорія» автоматично блокується.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/team-chart.png" alt="Кільцева діаграма витрат за категоріями">
+                            <figcaption>Рис. 2.3 — Кільцева діаграма на чистому CSS (<code>conic-gradient</code>) та легенда: Транспорт — 58% (2 100 ₴), Їжа — 42% (1 500 ₴).</figcaption>
+                        </figure>
+                        <figure class="tp-figure wide">
+                            <img src="Photo/team-history.png" alt="Історія фінансових операцій із фільтрами">
+                            <figcaption>Рис. 2.4 — Блок «Історія» з фільтрацією за типом і місяцем, кнопкою «Скинути», кольоровими індикаторами та видаленням записів.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- 2. СТЕК ТЕХНОЛОГІЙ -->
+                <div id="tp-2" class="content-section">
+                    <h3>2. Стек технологій</h3>
+                    <p>Проєкт навмисно реалізовано без серверної частини, зовнішніх баз даних і сторонніх JS-фреймворків — це забезпечує миттєве завантаження, простоту підтримки та запуск прямо в браузері.</p>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Технологія / Інструмент</th>
+                                <th>Призначення у проєкті</th>
+                                <th>Ключові можливості, що використані</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>HTML5</strong></td>
+                                <td>Семантична розмітка інтерфейсу</td>
+                                <td><code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>, форми з вбудованою валідацією (<code>required</code>, <code>min</code>, <code>step</code>), <code>type="date"</code>, <code>type="month"</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Оформлення, макет, діаграма, адаптивність</td>
+                                <td><code>box-sizing: border-box</code>, Flexbox, CSS Grid (<code>1fr 1fr</code>), псевдоелемент <code>::after</code>, <code>conic-gradient</code>, <code>transition</code>, <code>@media</code> (<code>768px</code>, <code>480px</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript (ES6+)</strong></td>
+                                <td>Клієнтська бізнес-логіка</td>
+                                <td>DOM API (<code>getElementById</code>, <code>createElement</code>), слухачі подій (<code>addEventListener</code>), <code>filter</code> / <code>sort</code> / <code>forEach</code>, <code>toLocaleString("uk-UA")</code>, <code>textContent</code> (захист від XSS).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Web Storage API</strong></td>
+                                <td>Локальне збереження даних</td>
+                                <td><code>localStorage</code> із серіалізацією через <code>JSON.stringify()</code> та десеріалізацією через <code>JSON.parse()</code> під ключем <code>"transactions"</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Git &amp; GitHub</strong></td>
+                                <td>Контроль версій і командна робота</td>
+                                <td>Ізольовані гілки (<code>feature/css</code>, <code>feature/chart</code>), Pull Request, автоматична перевірка конфліктів, Merge у гілку <code>main</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GitHub Pages</strong></td>
+                                <td>Хостинг статичного сайту</td>
+                                <td>Публікація вебзастосунку з основної гілки <code>main</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>VS Code + Live Server</strong></td>
+                                <td>Середовище розробки та локальний запуск</td>
+                                <td>Редагування коду, інтегрований термінал Git, гаряче перезавантаження сторінки на порту <code>5500</code>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 3. СКЛАД КОМАНДИ -->
+                <div id="tp-3" class="content-section">
+                    <h3>3. Склад команди</h3>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>ПІБ учасника</th>
+                                <th>Група</th>
+                                <th>Профіль GitHub</th>
+                                <th>Основна зона відповідальності</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><strong>Захаров Олег</strong></td>
+                                <td>ІА-44</td>
+                                <td><a href="https://github.com/Oleg-StackOverflow" target="_blank" rel="noopener">Oleg-StackOverflow</a></td>
+                                <td>Репозиторій, HTML-розмітка (<code>index.html</code>)</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><strong>Дорошенко Назар Олександрович</strong></td>
+                                <td>ІА-44</td>
+                                <td><a href="https://github.com/Enigma123456" target="_blank" rel="noopener">Enigma123456</a></td>
+                                <td>CSS-стилі (<code>style.css</code>), діаграма, адаптивність, звіт</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><strong>Буцик Богдан</strong></td>
+                                <td>ІА-44</td>
+                                <td><span class="tp-pending">уточнити GitHub-нік</span></td>
+                                <td>JavaScript-логіка (<code>script.js</code>), тестування, <code>README.md</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 4. РОЛІ -->
+                <div id="tp-4" class="content-section">
+                    <h3>4. Ролі в команді</h3>
+                    <p>Робота над проєктом розподілена за трьома ключовими шарами вебзастосунку (структура, оформлення, логіка) з використанням окремих гілок у спільному GitHub-репозиторії. <span class="tp-pending">Перевірити точність розподілу п. 4.1–4.3</span></p>
+
+                    <div id="tp-4-1" class="tp-role-card">
+                        <h4>4.1. Захаров Олег — Team Lead / HTML-розробник та адміністратор репозиторію</h4>
+                        <ul>
+                            <li>Створення та налаштування спільного репозиторію <code>Team-Project-Web-2026</code> на GitHub, запрошення учасників із правами <code>Collaborator</code>.</li>
+                            <li>Проєктування семантичної HTML5-розмітки (<code>index.html</code>): шапка, картки балансу, двоколонковий блок форми та діаграми, панель фільтрів і список історії, футер.</li>
+                            <li>Іменування ідентифікаторів (<code>id</code>) і класів для зв’язку з CSS та JS, вбудована валідація полів форми (<code>required</code>, <code>min</code>, <code>step</code>).</li>
+                            <li>Управління гілками й перевірка коректності структури після злиття Pull Request у гілку <code>main</code>.</li>
+                        </ul>
+                    </div>
+
+                    <div id="tp-4-2" class="tp-role-card">
+                        <h4>4.2. Дорошенко Назар — UI/CSS-розробник та автор звітної документації</h4>
+                        <ul>
+                            <li>Розробка таблиці стилів <code>style.css</code>: єдина колірна палітра (синій <code>#4a6cf7</code>, зелений <code>#2ecc71</code>, червоний <code>#e74c3c</code>), картковий дизайн із тінями й заокругленнями.</li>
+                            <li>Верстка макета за допомогою Flexbox (<code>.summary</code>, <code>.list-header</code>, <code>.filters</code>, <code>.list li</code>) та CSS Grid (<code>.grid</code>).</li>
+                            <li>Візуальна реалізація кільцевої діаграми («бублика») через <code>.chart</code>, псевдоелемент <code>.chart::after</code> і легенду <code>.legend</code>.</li>
+                            <li>Налаштування адаптивності під планшети й мобільні екрани (<code>@media (max-width: 768px)</code> та <code>480px</code>).</li>
+                            <li>Виконання Git-воркфлоу через гілки <code>feature/css</code> (PR #1) та <code>feature/chart</code> (PR #2) із фінальним злиттям у <code>main</code>, а також оформлення цієї сторінки звіту.</li>
+                        </ul>
+                    </div>
+
+                    <div id="tp-4-3" class="tp-role-card">
+                        <h4>4.3. Буцик Богдан — JavaScript-розробник (бізнес-логіка та сховище даних)</h4>
+                        <ul>
+                            <li>Реалізація клієнтської логіки у <code>script.js</code>: додавання та видалення транзакцій, валідація введення, підтвердження видалення через <code>confirm()</code>.</li>
+                            <li>Автоматичний підрахунок підсумкових показників (Баланс, Доходи, Витрати) та локалізоване форматування валюти (<code>uk-UA</code>) і дат (<code>DD.MM.YYYY</code>).</li>
+                            <li>Реалізація фільтрації історії за типом і місяцем, скидання фільтрів, хронологічного сортування та автоблокування вибору категорії для доходів.</li>
+                            <li>Інтеграція <code>localStorage</code> (JSON-серіалізація), динамічна побудова <code>conic-gradient</code>-діаграми та захист від XSS через <code>textContent</code>.</li>
+                            <li>Документування проєкту у файлі <code>README.md</code> та перевірка коректності роботи в браузері.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 5. ОПИС БІЗНЕС-ЛОГІКИ -->
+                <div id="tp-5" class="content-section">
+                    <h3>5. Опис бізнес-логіки</h3>
+                    <p>Предметна область застосунку — облік особистих фінансових операцій (доходів і витрат) у гривнях (₴) без реєстрації та серверної БД. Усі обчислення відбуваються у реальному часі на боці клієнта.</p>
+
+                    <h4 class="tp-subhead">Модель даних транзакції</h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Поле</th>
+                                <th>Тип</th>
+                                <th>Приклад</th>
+                                <th>Правило формування / обмеження</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>id</code></td>
+                                <td><code>number</code></td>
+                                <td><code>1766150400000</code></td>
+                                <td>Унікальний ідентифікатор — мітка часу <code>Date.now()</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><code>title</code></td>
+                                <td><code>string</code></td>
+                                <td><code>"Зарплатня"</code></td>
+                                <td>Обов’язкове текстове поле, очищується через <code>.trim()</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><code>amount</code></td>
+                                <td><code>number</code></td>
+                                <td><code>35000</code></td>
+                                <td>Дійсне число <code>&gt; 0</code>, точність до 0.01 (копійки).</td>
+                            </tr>
+                            <tr>
+                                <td><code>type</code></td>
+                                <td><code>"income" | "expense"</code></td>
+                                <td><code>"expense"</code></td>
+                                <td>Визначає знак операції (<code>+</code> / <code>−</code>), колір індикатора і участь у діаграмі.</td>
+                            </tr>
+                            <tr>
+                                <td><code>category</code></td>
+                                <td><code>string</code></td>
+                                <td><code>"Транспорт"</code></td>
+                                <td>Одна з 5 категорій (<code>Їжа</code>, <code>Транспорт</code>, <code>Навчання</code>, <code>Розваги</code>, <code>Інше</code>). Для <code>income</code> поле вимикається, у списку виводиться підпис <code>«Дохід»</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><code>date</code></td>
+                                <td><code>string</code></td>
+                                <td><code>"2026-12-19"</code></td>
+                                <td>Формат ISO <code>YYYY-MM-DD</code> (для коректного сортування і фільтрації за місяцем); у списку відображається як <code>19.12.2026</code>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">Ключові бізнес-правила</h4>
+                    <ul>
+                        <li><strong>Ініціалізація стану:</strong> під час відкриття сторінки застосунок зчитує масив <code>transactions</code> із <code>localStorage</code>; якщо записів ще немає, створюється порожній масив <code>[]</code>. Поле дати автоматично заповнюється поточною датою за ISO (перші 10 символів).</li>
+                        <li><strong>Додавання запису та валідація:</strong> відправка форми перехоплюється через <code>e.preventDefault()</code>. Перевіряється непорожня назва, коректність числа та умова <code>amount &gt; 0</code>. Успішний запис додається до масиву, зберігається в <code>localStorage</code> і запускає повне перемалювання інтерфейсу (<code>updateAll()</code>). Після додавання очищаються лише назва і сума, а дата зберігається для зручного введення кількох операцій за один день.</li>
+                        <li><strong>Розподіл категорій для доходів:</strong> категорії ведуться лише для аналізу витрат, тому при перемиканні типу на <code>income</code> випадаючий список категорій стає неактивним (<code>disabled = true</code>).</li>
+                        <li><strong>Підрахунок підсумків:</strong> загальні <em>Доходи</em> (<code>income</code>), <em>Витрати</em> (<code>expense</code>) та <em>Баланс</em> (<code>income − expense</code>) завжди розраховуються за <strong>усіма</strong> збереженими транзакціями незалежно від активних фільтрів історії.</li>
+                        <li><strong>Фільтрація та сортування історії:</strong> список фільтрується за двома незалежними критеріями — типом (<code>Усі</code> / <code>Доходи</code> / <code>Витрати</code>) і місяцем (<code>date.startsWith("YYYY-MM")</code>), після чого сортується від новіших дат до старіших (<code>b.date.localeCompare(a.date)</code>). Кнопка <em>«Скинути»</em> повертає фільтри у початковий стан (не видаляючи записи).</li>
+                        <li><strong>Видалення запису:</strong> натискання на хрестик (<code>✕</code>) викликає системне підтвердження <code>confirm()</code>. При підтвердженні елемент виключається через <code>filter(t =&gt; t.id !== id)</code>, дані оновлюються в <code>localStorage</code>, а інтерфейс перемальовується.</li>
+                        <li><strong>Розрахунок діаграми витрат:</strong> сумуються лише витрати по кожній категорії. Якщо витрат немає (<code>total === 0</code>), блок діаграми приховується і відображається підпис <em>«Поки що немає витрат»</em>. Інакше обчислюється частка кожної категорії у відсотках (<code>sums[cat] / total * 100</code>), формується CSS-градієнт <code>conic-gradient(...)</code> і будується легенда.</li>
+                    </ul>
+
+                    <h4 class="tp-subhead">Контрольний розрахунок на прикладі даних зі скріншотів</h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Операція</th>
+                                <th>Тип / Категорія</th>
+                                <th>Дата</th>
+                                <th>Сума</th>
+                                <th>Частка у витратах</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ресторан</td>
+                                <td>Витрата / Їжа</td>
+                                <td>20.12.2026</td>
+                                <td style="color:#e74c3c; font-weight:bold;">−1 500 ₴</td>
+                                <td>1 500 / 3 600 ≈ 41,67% → <strong>42%</strong></td>
+                            </tr>
+                            <tr>
+                                <td>Зарплатня</td>
+                                <td>Дохід / Дохід</td>
+                                <td>19.12.2026</td>
+                                <td style="color:#2ecc71; font-weight:bold;">+35 000 ₴</td>
+                                <td>— (не входить у діаграму)</td>
+                            </tr>
+                            <tr>
+                                <td>Заправка</td>
+                                <td>Витрата / Транспорт</td>
+                                <td>18.12.2026</td>
+                                <td style="color:#e74c3c; font-weight:bold;">−2 100 ₴</td>
+                                <td>2 100 / 3 600 ≈ 58,33% → <strong>58%</strong></td>
+                            </tr>
+                            <tr>
+                                <td colspan="3"><strong>Підсумковий баланс за всіма 3 операціями:</strong></td>
+                                <td colspan="2"><strong style="color:#4a6cf7;">35 000 − 3 600 = 31 400 ₴</strong> (на Рис. 2.1 показано проміжний стан після першої витрати: −2 100 ₴)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 6. USE-CASE ДІАГРАМА -->
+                <div id="tp-6" class="content-section">
+                    <h3>6. Use-case діаграма</h3>
+                    <div class="tp-diagram">
+                        <img src="Photo/team-use-case.png" alt="Use-case діаграма вебзастосунку Трекер витрат">
+                    </div>
+
+                    <h4 class="tp-subhead">Опис акторів і сценаріїв використання</h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Сценарій (Use Case)</th>
+                                <th>Актор</th>
+                                <th>Тип зв’язку</th>
+                                <th>Короткий опис</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Додати запис (дохід / витрата)</td>
+                                <td>Користувач</td>
+                                <td>Основний</td>
+                                <td>Заповнення форми та створення нової транзакції з негайним оновленням UI.</td>
+                            </tr>
+                            <tr>
+                                <td>Валідувати дані</td>
+                                <td>Система</td>
+                                <td><code>«include»</code></td>
+                                <td>Перевірка непорожньої назви, числового формату та умови сума &gt; 0.</td>
+                            </tr>
+                            <tr>
+                                <td>Блокувати категорію</td>
+                                <td>Система</td>
+                                <td><code>«extend»</code></td>
+                                <td>Вимикає поле «Категорія», коли користувач обирає тип «Дохід».</td>
+                            </tr>
+                            <tr>
+                                <td>Видалити запис з історії</td>
+                                <td>Користувач</td>
+                                <td>Основний</td>
+                                <td>Видалення вибраного запису натисканням кнопки <code>✕</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Підтвердити видалення</td>
+                                <td>Система</td>
+                                <td><code>«include»</code></td>
+                                <td>Показ діалогового вікна <code>confirm()</code> перед остаточним вилученням.</td>
+                            </tr>
+                            <tr>
+                                <td>Зберегти / завантажити дані (JSON)</td>
+                                <td>localStorage</td>
+                                <td><code>«include»</code></td>
+                                <td>Автоматичний запис стану в браузер після кожної зміни та відновлення при старті.</td>
+                            </tr>
+                            <tr>
+                                <td>Переглядати баланс, доходи та витрати</td>
+                                <td>Користувач</td>
+                                <td>Основний</td>
+                                <td>Автоматично розраховані картки підсумків за всіма операціями.</td>
+                            </tr>
+                            <tr>
+                                <td>Фільтрувати історію (тип / місяць)</td>
+                                <td>Користувач</td>
+                                <td>Основний</td>
+                                <td>Звуження списку операцій за типом і/або вибраним місяцем.</td>
+                            </tr>
+                            <tr>
+                                <td>Скинути фільтри</td>
+                                <td>Користувач</td>
+                                <td><code>«extend»</code></td>
+                                <td>Повернення фільтра типу в «Усі» та очищення поля місяця кнопкою «Скинути».</td>
+                            </tr>
+                            <tr>
+                                <td>Переглядати діаграму витрат і легенду</td>
+                                <td>Користувач</td>
+                                <td>Основний</td>
+                                <td>Відображення пропорцій витрат по категоріях у вигляді кільця з легендою.</td>
+                            </tr>
+                            <tr>
+                                <td>Відобразити порожній стан</td>
+                                <td>Система</td>
+                                <td><code>«extend»</code></td>
+                                <td>Показ підказок «Записів не знайдено» / «Поки що немає витрат» за відсутності даних.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 7. ФУНКЦІОНАЛЬНІ ТА НЕФУНКЦІОНАЛЬНІ ВИМОГИ -->
+                <div id="tp-7" class="content-section">
+                    <h3>7. Функціональні та нефункціональні вимоги</h3>
+
+                    <h4 class="tp-subhead">7.1. Функціональні вимоги (FR)</h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Код</th>
+                                <th>Вимога</th>
+                                <th>Статус реалізації</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>FR-01</strong></td><td>Додавання запису доходу або витрати (назва, сума, тип, категорія, дата).</td><td>Реалізовано (<code>#form</code>)</td></tr>
+                            <tr><td><strong>FR-02</strong></td><td>Валідація обов’язкових полів і заборона суми ≤ 0 чи порожніх пробілів.</td><td>Реалізовано (HTML5 + JS)</td></tr>
+                            <tr><td><strong>FR-03</strong></td><td>Автоматичне блокування вибору категорії, коли тип запису — «Дохід».</td><td>Реалізовано (<code>disabled</code>)</td></tr>
+                            <tr><td><strong>FR-04</strong></td><td>Підрахунок і відображення загального балансу, суми доходів і суми витрат у гривні.</td><td>Реалізовано (<code>updateSummary()</code>)</td></tr>
+                            <tr><td><strong>FR-05</strong></td><td>Видалення запису з історії з попереднім запитом підтвердження.</td><td>Реалізовано (<code>deleteItem()</code>)</td></tr>
+                            <tr><td><strong>FR-06</strong></td><td>Фільтрація списку історії за типом («Усі», «Доходи», «Витрати») та за місяцем.</td><td>Реалізовано (<code>renderList()</code>)</td></tr>
+                            <tr><td><strong>FR-07</strong></td><td>Скидання активних фільтрів історії однією кнопкою без видалення даних.</td><td>Реалізовано (<code>#reset-filters</code>)</td></tr>
+                            <tr><td><strong>FR-08</strong></td><td>Хронологічне сортування записів (новіші операції зверху).</td><td>Реалізовано (<code>localeCompare</code>)</td></tr>
+                            <tr><td><strong>FR-09</strong></td><td>Візуалізація розподілу витрат за 5 категоріями у вигляді кільцевої діаграми та легенди з відсотками й сумами.</td><td>Реалізовано (<code>renderChart()</code>)</td></tr>
+                            <tr><td><strong>FR-10</strong></td><td>Автоматичне збереження даних у <code>localStorage</code> та відновлення після перезавантаження сторінки.</td><td>Реалізовано (<code>saveData()</code>)</td></tr>
+                            <tr><td><strong>FR-11</strong></td><td>Відображення зрозумілих порожніх станів, якщо транзакцій або витрат немає.</td><td>Реалізовано (<code>.empty</code>)</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">7.2. Нефункціональні вимоги (NFR)</h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Код</th>
+                                <th>Категорія</th>
+                                <th>Опис вимоги</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>NFR-01</strong></td><td>Продуктивність</td><td>Миттєвий відгук інтерфейсу (без мережевих запитів до бекенду), одноразове кешування DOM-вузлів у константах.</td></tr>
+                            <tr><td><strong>NFR-02</strong></td><td>Адаптивність</td><td>Коректне відображення на десктопах (до <code>1000px</code> контейнера), планшетах (<code>≤ 768px</code>) і смартфонах (<code>≤ 480px</code>).</td></tr>
+                            <tr><td><strong>NFR-03</strong></td><td>Юзабіліті</td><td>Україномовний інтерфейс, контрастне кольорове кодування (зелений — дохід, червоний — витрата, синій — баланс), збереження дати при серійному вводі.</td></tr>
+                            <tr><td><strong>NFR-04</strong></td><td>Безпека</td><td>Захист від XSS-ін’єкцій при виведенні введеної користувачем назви через <code>textContent</code> замість <code>innerHTML</code>.</td></tr>
+                            <tr><td><strong>NFR-05</strong></td><td>Надійність</td><td>Захист від порожнього <code>localStorage</code> (<code>|| []</code>), підтвердження видалення (<code>confirm()</code>), перевірка <code>isNaN</code>.</td></tr>
+                            <tr><td><strong>NFR-06</strong></td><td>Сумісність</td><td>Стабільна робота у сучасних браузерах (Chrome, Edge, Firefox, Safari), що підтримують ES6, Flexbox, Grid та <code>conic-gradient</code>.</td></tr>
+                            <tr><td><strong>NFR-07</strong></td><td>Підтримуваність</td><td>Чітке розділення відповідальності (<code>HTML / CSS / JS</code>), відсутність зовнішніх залежностей, структурована документація та робота через Pull Request.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 8. ФАЙЛОВА СТРУКТУРА -->
+                <div id="tp-8" class="content-section">
+                    <h3>8. Файлова структура</h3>
+                    <p>Структура командного репозиторію <strong><code>Team-Project-Web-2026</code></strong> (застосунок «Трекер витрат»):</p>
+                    <pre class="tp-tree">Team-Project-Web-2026/
+├── index.html   # Семантична HTML5-розмітка сторінки (107 рядків, 3956 байт)
+├── style.css    # Стилі інтерфейсу, діаграма та @media (286 рядків, 4362 байт)
+├── script.js    # Бізнес-логіка, фільтри, localStorage, діаграма (221 рядків, 7002 байт)
+└── README.md    # Опис проєкту, можливостей та розподілу роботи (30 рядків, 1706 байт)</pre>
+
+                    <p>Інтеграція командного звіту у портфоліо <strong><code>IA-44_appRECORD-DoroshenkoNazar-FIOT-2026</code></strong>:</p>
+                    <pre class="tp-tree">IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/
+├── index.html                   # ЛР №1–№5 + кнопка «Командний проєкт» у .top-nav
+├── lab6.html                    # ЛР №6 + кнопка «Командний проєкт» у .top-nav
+├── team-project.html            # Ця сторінка звіту (розділи 1–11)
+├── style.css                    # Спільні стилі звіту + блок /* Командний проєкт */
+├── js/lesson-6.js               # Скрипт завдань ЛР №6
+└── Photo/
+    ├── team-header-summary.png  # Скріншот шапки та карток балансу
+    ├── team-form.png            # Скріншот форми додавання запису
+    ├── team-chart.png           # Скріншот кільцевої діаграми та легенди
+    ├── team-history.png         # Скріншот історії та фільтрів
+    └── team-use-case.png        # UML Use-case діаграма системи</pre>
+                </div>
+
+                <!-- 9. ОПИС МОДУЛІВ КОДОВОЇ БАЗИ -->
+                <div id="tp-9" class="content-section">
+                    <h3>9. Опис модулів кодової бази</h3>
+
+                    <h4 class="tp-subhead">9.1. Модуль розмітки — <code>index.html</code></h4>
+                    <p>Визначає каркас документа з семантичними блоками: <code>&lt;header class="header"&gt;</code>, <code>&lt;main class="container"&gt;</code> (секція балансу <code>.summary</code>, двоколонковий блок <code>.grid</code> із формою <code>#form</code> та діаграмою <code>#chart</code> / <code>#legend</code>, секція історії <code>#list</code> із фільтрами <code>#filter-type</code>, <code>#filter-month</code>, <code>#reset-filters</code>) та <code>&lt;footer&gt;</code>. Тег <code>&lt;script src="script.js"&gt;</code> розміщено в кінці <code>&lt;body&gt;</code>, щоб гарантувати повну побудову DOM-дерева до запуску скрипту.</p>
+
+                    <h4 class="tp-subhead">9.2. Модуль стилізації — <code>style.css</code></h4>
+                    <p>Організований у 8 логічних секцій: <em>Загальні стилі</em> (<code>box-sizing: border-box</code>, <code>.container</code>), <em>Шапка</em>, <em>Картки балансу</em> (Flexbox із <code>flex: 1</code>), <em>Блоки</em> (CSS Grid <code>1fr 1fr</code>), <em>Форма</em> (стилі полів, <code>:focus</code>, модифікатор <code>.btn-small</code>), <em>Діаграма</em>, <em>Список</em> (кольоровий <code>border-left</code> за типом операції) і <em>Адаптивність</em> (<code>@media</code>). Внутрішній виріз кільцевої діаграми формується псевдоелементом <code>::after</code>:</p>
+                    <pre class="code-block"><code>/* ===== Діаграма ===== */
+.chart-wrap {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.chart {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    position: relative;
+}
+
+/* дірка всередині, щоб вийшов &quot;бублик&quot; */
+.chart::after {
+    content: &quot;&quot;;
+    position: absolute;
+    inset: 40px;
+    background: white;
+    border-radius: 50%;
+}
+
+.legend {
+    list-style: none;
+    font-size: 14px;
+}
+
+.legend li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.legend span.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}</code></pre>
+                    <p style="margin-top:10px;">Адаптивне перебудування сітки, карток і легенди на планшетах та смартфонах:</p>
+                    <pre class="code-block"><code>/* ===== Адаптивність ===== */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        flex-direction: column;
+    }
+
+    .chart-wrap {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .filters {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .filters select,
+    .filters input {
+        flex: 1;
+    }
+}</code></pre>
+
+                    <h4 class="tp-subhead">10.3. Модуль логіки — <code>script.js</code></h4>
+                    <table class="tp-table">
+                        <thead>
+                            <tr>
+                                <th>Функція / Обробник</th>
+                                <th>Роль у кодовій базі</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><code>saveData()</code></td><td>Записує масив <code>transactions</code> у <code>localStorage</code> через <code>JSON.stringify()</code>.</td></tr>
+                            <tr><td><code>form.addEventListener("submit", ...)</code></td><td>Валідує поля форми, додає новий об’єкт із <code>id: Date.now()</code>, зберігає та оновлює UI.</td></tr>
+                            <tr><td><code>deleteItem(id)</code></td><td>Запитує підтвердження (<code>confirm</code>), фільтрує масив за <code>id</code>, зберігає та перемальовує сторінку.</td></tr>
+                            <tr><td><code>formatMoney(num)</code></td><td>Форматує число за локаллю <code>uk-UA</code> (розряди пробілами, до 2 знаків після коми + <code>₴</code>).</td></tr>
+                            <tr><td><code>formatDate(dateStr)</code></td><td>Конвертує дату <code>YYYY-MM-DD</code> у читабельний формат <code>DD.MM.YYYY</code>.</td></tr>
+                            <tr><td><code>updateSummary()</code></td><td>Сумує доходи й витрати по всіх транзакціях та оновлює три верхні картки.</td></tr>
+                            <tr><td><code>renderList()</code></td><td>Фільтрує за типом і місяцем, сортує за датою, створює елементи <code>&lt;li&gt;</code> із захистом від XSS (<code>textContent</code>), прив’язує кнопки видалення.</td></tr>
+                            <tr><td><code>renderChart()</code></td><td>Агрегує витрати по категоріях, формує CSS <code>conic-gradient(...)</code> і пункти легенди.</td></tr>
+                            <tr><td><code>typeSelect</code> (<code>change</code>)</td><td>Блокує або розблоковує вибір категорії залежно від обраного типу операції.</td></tr>
+                            <tr><td><code>filterType</code>, <code>filterMonth</code>, <code>resetBtn</code></td><td>Оновлюють виключно список історії (<code>renderList()</code>), не змінюючи підсумки й діаграму.</td></tr>
+                            <tr><td><code>updateAll()</code></td><td>Єдина точка оновлення UI: викликає <code>updateSummary()</code>, <code>renderList()</code> і <code>renderChart()</code>.</td></tr>
+                        </tbody>
+                    </table>
+
+                    <p>Ініціалізація та збереження стану у <code>localStorage</code>:</p>
+                    <pre class="code-block"><code>let transactions = JSON.parse(localStorage.getItem(&quot;transactions&quot;)) || [];
+
+function saveData() {
+    localStorage.setItem(&quot;transactions&quot;, JSON.stringify(transactions));
+}
+
+// за замовчуванням ставимо сьогоднішню дату</code></pre>
+
+                    <p style="margin-top:10px;">Безпечне виведення назви операції (захист від XSS) та прив’язка видалення через замикання:</p>
+                    <pre class="code-block"><code>li.innerHTML = `
+            &lt;div class=&quot;item-info&quot;&gt;
+                &lt;strong&gt;&lt;/strong&gt;&lt;br&gt;
+                &lt;small&gt;${categoryText} · ${formatDate(t.date)}&lt;/small&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;item-right&quot;&gt;
+                &lt;span class=&quot;item-amount&quot;&gt;${sign}${formatMoney(t.amount)}&lt;/span&gt;
+                &lt;button class=&quot;delete-btn&quot; title=&quot;Видалити&quot;&gt;✕&lt;/button&gt;
+            &lt;/div&gt;
+        `;
+        // назву вставляємо через textContent, щоб не можна було вставити HTML
+        li.querySelector(&quot;strong&quot;).textContent = t.title;
+        li.querySelector(&quot;.delete-btn&quot;).addEventListener(&quot;click&quot;, function () {
+            deleteItem(t.id);
+        });
+
+        list.appendChild(li);</code></pre>
+
+                    <p style="margin-top:10px;">Динамічна генерація кільцевої діаграми витрат на CSS <code>conic-gradient</code>:</p>
+                    <pre class="code-block"><code>// ===== Кругова діаграма через conic-gradient =====
+function renderChart() {
+    // рахуємо суму витрат по кожній категорії
+    const sums = {};
+    let total = 0;
+
+    transactions.forEach(function (t) {
+        if (t.type === &quot;expense&quot;) {
+            sums[t.category] = (sums[t.category] || 0) + t.amount;
+            total += t.amount;
+        }
+    });
+
+    legend.innerHTML = &quot;&quot;;
+
+    if (total === 0) {
+        chart.style.display = &quot;none&quot;;
+        chartEmpty.style.display = &quot;block&quot;;
+        return;
+    }
+
+    chart.style.display = &quot;block&quot;;
+    chartEmpty.style.display = &quot;none&quot;;
+
+    // будуємо рядок для conic-gradient
+    let gradientParts = [];
+    let start = 0;
+
+    for (let category in sums) {
+        const percent = (sums[category] / total) * 100;
+        const end = start + percent;
+        gradientParts.push(`${colors[category]} ${start}% ${end}%`);
+        start = end;
+
+        // легенда
+        const li = document.createElement(&quot;li&quot;);
+        li.innerHTML = `&lt;span class=&quot;dot&quot; style=&quot;background:${colors[category]}&quot;&gt;&lt;/span&gt;
+                        ${category} — ${Math.round(percent)}% (${formatMoney(sums[category])})`;
+        legend.appendChild(li);
+    }
+
+    chart.style.background = `conic-gradient(${gradientParts.join(&quot;, &quot;)})`;
+}</code></pre>
+
+                    <h4 class="tp-subhead">10.4. Модуль документації — <code>README.md</code></h4>
+                    <p>Містить короткий опис призначення вебзастосунку, перелік ключових можливостей, інструкцію локального запуску (відкриття <code>index.html</code> у браузері), огляд структури файлів і шаблонну таблицю розподілу роботи між трьома учасниками.</p>
+                </div>
+
+                <!-- 11. ВИСНОВКИ -->
+                <div id="tp-11" class="content-section">
+                    <h3>11. Висновки</h3>
+                    <p>У результаті командної роботи студентами групи ІА-44 (Захаров Олег, Дорошенко Назар, Буцик Богдан) розроблено функціональний клієнтський вебзастосунок <strong>«Трекер витрат» (Expense Tracker)</strong> на чистому HTML5, CSS3 та Vanilla JavaScript. Застосунок успішно реалізує повний базовий цикл роботи з фінансовими записами: додавання з валідацією, видалення з підтвердженням, підрахунок балансу, фільтрацію за типом і місяцем, хронологічне сортування, побудову інтерактивної кільцевої діаграми на <code>conic-gradient</code> без сторонніх бібліотек, адаптивність під мобільні пристрої та персистентність даних через <code>localStorage</code>.</p>
+                    <p>Окрім технічних компетенцій із верстки (Flexbox, Grid, <code>::after</code>, <code>@media</code>) та DOM-програмування (події, JSON, захист від XSS через <code>textContent</code>), команда відпрацювала реальний процес спільної розробки в Git і GitHub: розділення відповідальності за файлами, ізольовану роботу в тематичних гілках (<code>feature/css</code>, <code>feature/chart</code>), синхронізацію через <code>git fetch</code> / <code>git pull</code> та інтеграцію змін у гілку <code>main</code> через Pull Request і Merge.</p>
+                    <p><strong>Відомі обмеження та напрями подальшого розвитку:</strong></p>
+                    <ul>
+                        <li>Дані прив’язані до одного браузера й домену — у наступних версіях доцільно підключити REST API та серверну БД для синхронізації між пристроями.</li>
+                        <li>Вбудовані <code>alert()</code> / <code>confirm()</code> блокують поток інтерфейсу — їх варто замінити на власні модальні вікна.</li>
+                        <li>Метод <code>toISOString().slice(0, 10)</code> повертає дату за UTC (у часовому поясі України після опівночі до 02:00 взимку це може давати вчорашню дату) — бажано формувати дату локально.</li>
+                        <li>Додавання <code>favicon.ico</code> або порожньої data-URI іконки у <code>&lt;head&gt;</code> усуває службовий запис <code>404</code> у консолі браузера.</li>
+                        <li>Функціональне розширення: редагування наявних записів, експорт/імпорт у CSV/JSON, перемикач темної теми та синхронізація діаграми з фільтром місяця.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

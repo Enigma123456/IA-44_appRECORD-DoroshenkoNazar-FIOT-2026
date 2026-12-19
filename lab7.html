@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №7 - Звіти з лабораторних робіт - Дорошенко Назар</title>
+    <!-- basicLightbox (CDN jsDelivr, мініфіковані файли) — для модального вікна галереї -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-container">
+        <div style="width: 120px;"></div>
+        <div class="header-text">
+            <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
+            <h2>З ДИСЦИПЛІНИ «WEB-ОРІЄНТОВАНІ ТЕХНОЛОГІЇ. FRONTEND РОЗРОБКИ»</h2>
+            <p>Виконавець : Студент групи ІА-44 Дорошенко Назар Олександрович</p>
+        </div>
+        <div class="photo-container">
+            <div class="photo-title">Орієнтовний макет</div>
+            <img src="Photo/my-photo.png" alt="Моє фото" style="width: 100px; height: 120px; object-fit: cover; border: 1px solid black;">
+        </div>
+    </div>
+
+    <nav class="top-nav">
+        <button onclick="location.href='index.html#lab1'">Лабораторна робота №1</button>
+        <button onclick="location.href='index.html#lab2'">Лабораторна робота №2</button>
+        <button onclick="location.href='index.html#lab3'">Лабораторна робота №3</button>
+        <button onclick="location.href='index.html#lab4'">Лабораторна робота №4</button>
+        <button onclick="location.href='index.html#lab5'">Лабораторна робота №5</button>
+        <button onclick="location.href='lab6.html'">Лабораторна робота №6</button>
+        <button class="active" onclick="location.href='lab7.html'">Лабораторна робота №7</button>
+    </nav>
+
+    <div id="lab7" class="lab-content">
+        <div class="main-content">
+
+            <div class="sidebar">
+                <a href="#lab7-theme">Тема, Мета, Посилання</a>
+                <a href="#lab7-statement">Постановка задачі</a>
+                <a href="#lab7-gallery" class="sub-item">Завдання №1: Галерея</a>
+                <a href="#lab7-cart" class="sub-item">Завдання №1: Кошик</a>
+                <a href="#lab7-form" class="sub-item">Завдання №2: Форма</a>
+                <a href="#lab7-conclusions">ВИСНОВКИ до ЛР №7</a>
+            </div>
+
+            <div class="content-area">
+
+                <div id="lab7-theme" class="content-section">
+                    <h3>Тема, мета, місце розташування ЛР №7</h3>
+                    <p><strong>Тема:</strong> WEB-СХОВИЩЕ. WEB STORAGE API. МОДУЛЬНІСТЬ КОДУ. NODE.JS. JSON. АСИНХРОННІСТЬ. ПРОМІСИ. HTTP-ЗАПИТИ. REST API. AJAX. КРОС-ДОМЕННІ ЗАПИТИ. ПАГІНАЦІЯ. CRUD.</p>
+                    <p><strong>Мета:</strong> Придбати практичні навички створення модального вікна; повторити процес створення макету, зокрема макету галереї довільних зображень; закріпити навички роботи з делегуванням подій та з Web Storage API (<code>localStorage</code>).</p>
+                    <p><strong>Репозиторій власного WEB-застосунку:</strong> <a href="https://github.com/enigma123456/IA-44_appWEB-DoroshenkoNazar-FIOT-2026" target="_blank">Перейти до репозиторію</a></p>
+                    <p><strong>Жива сторінка власного WEB-застосунку:</strong> <a href="https://enigma123456.github.io/IA-44_appWEB-DoroshenkoNazar-FIOT-2026/" target="_blank">Перейти на сайт</a></p>
+                    <p><strong>Репозиторій WEB-застосунку з завданнями (галерея, форма, кошик):</strong> <a href="https://github.com/Enigma123456/LR4_Group_IA-44_Doroshenko" target="_blank">Перейти до репозиторію</a></p>
+                    <p><strong>Жива сторінка WEB-застосунку з завданнями:</strong> <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/#lab7" target="_blank">Перейти на сайт</a> (вкладки: <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/#lab7-gallery" target="_blank">галерея</a>, <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/2-form.html" target="_blank">форма</a>, <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/#lab7-cart" target="_blank">кошик</a>)</p>
+                    <p><strong>Репозиторій звітного HTML-документу:</strong> <a href="https://github.com/enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026" target="_blank">Перейти до репозиторію</a></p>
+                    <p><strong>Жива сторінка звітного HTML-документу (ЛР №7):</strong> <a href="https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/lab7.html" target="_blank">Перейти на звіт</a></p>
+                </div>
+
+                <div id="lab7-statement" class="content-section">
+                    <h3>Постановка задачі</h3>
+                    <p>1. У звітному HTML-документі розмістити тему та постановку задачі лабораторної роботи №7.</p>
+                    <p>2. Розмістити результати виконання та програмний код у звітному HTML-документі, записавши назви файлів HTML-документів.</p>
+                    <p>3. <strong>Завдання №1.</strong> У власному застосунку створити кошик і виконати пагінацію на визначену кількість елементів. Створити окремий репозиторій у GitHub та посилання на живу сторінку. Створити макет галереї довільних зображень у Figma, виконати верстку (<code>index.html</code>, <code>css/style.css</code>, <code>js/gallery.js</code>), динамічно згенерувати галерею з масиву <code>images</code>, додати делегування кліку на <code>ul.gallery</code> та підключити бібліотеку basicLightbox для відкриття збільшеного зображення в модальному вікні.</p>
+                    <p>4. <strong>Завдання №2.</strong> Форма зворотного зв'язку (файли <code>2-form.html</code> і <code>2-form.js</code>): збереження полів <code>email</code> і <code>message</code> у <code>localStorage</code> за ключем <code>"feedback-form-state"</code>, відновлення при завантаженні, перевірка заповненості та очищення після відправлення.</p>
+                    <p><strong>Файли звіту:</strong> <code>lab7.html</code> (цей документ), <code>js/lesson-7.js</code> (сценарії всіх завдань), <code>style.css</code> (спільні стилі).</p>
+                    <p><strong>Файли WEB-застосунку (репозиторій LR4_Group_IA-44_Doroshenko):</strong> <code>index.html</code>, <code>css/style.css</code>, <code>js/gallery.js</code>, <code>js/cart.js</code>, <code>2-form.html</code>, <code>2-form.js</code>.</p>
+                    <p><strong>Як користуватися:</strong> кожне завдання запускається кнопкою «▶ Запустити завдання». Демонстрація працює прямо на сторінці звіту; повідомлення, які за умовою мають іти в консоль, дублюються в панель Console під завданням (і в консоль браузера, F12). Кнопка «■ Закрити» зупиняє завдання й повертає сторінку до початкового стану. Програмний код під кожним завданням підтягується автоматично з файлу <code>js/lesson-7.js</code>, тобто це той самий код, що виконується (і що працює у WEB-застосунку).</p>
+                </div>
+
+                <div id="lab7-gallery" class="content-section task-block" data-task="gallery">
+                    <h3>Завдання №1 — Галерея зображень і модальне вікно</h3>
+                    <p><strong>Умова:</strong> у файлі <code>index.html</code> розмістити контейнер <code>&lt;ul class="gallery"&gt;&lt;/ul&gt;</code>; у JavaScript створити масив об'єктів <code>images</code> (поля <code>preview</code>, <code>original</code>, <code>description</code>), за ним згенерувати розмітку й додати її в <code>ul.gallery</code>. Прослуховування кліку виконати делегуванням на <code>ul.gallery</code>; при кліку по картці відкривати модальне вікно бібліотеки basicLightbox із великою версією зображення (підключення через CDN jsDelivr, мініфіковані <code>.min</code> JS і CSS).</p>
+                    <p><strong>Жива сторінка:</strong> <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/#lab7-gallery" target="_blank">Перейти до галереї</a></p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo task-demo-wide" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> розмітка не пишеться вручну, а будується з масиву: <code>map()</code> перетворює кожен об'єкт на рядок з <code>&lt;li&gt;</code>, <code>join('')</code> склеює їх, а <code>insertAdjacentHTML</code> вставляє все в DOM одним викликом. Замість обробників на кожну картку є один на <code>ul.gallery</code> — це <b>делегування подій</b>: клік спливає від <code>&lt;img&gt;</code> до списку, а <code>event.target</code> вказує, де саме клікнули. <code>event.preventDefault()</code> забороняє перехід за посиланням <code>&lt;a&gt;</code>; перевірка <code>nodeName !== 'IMG'</code> ігнорує клік між картками. Посилання на велике зображення зберігається в <code>data-source</code> і читається через <code>dataset.source</code>; воно виводиться в Console, після чого <code>basicLightbox.create(...).show()</code> відкриває модальне вікно (закрити — клік поза вікном або Esc).</p>
+                    <p><strong>Критерії виконання:</strong></p>
+                    <ul class="criteria">
+                        <li>галерея будується динамічно з масиву <code>images</code> і стилізована за макетом (сітка, ефект наведення);</li>
+                        <li>у обробнику кліку використано прийом делегування на <code>ul.gallery</code>;</li>
+                        <li>клік між елементами галереї нічого не робить;</li>
+                        <li>підключено бібліотеку basicLightbox через jsDelivr (<code>.min</code> файли);</li>
+                        <li>при кліку відкривається модальне вікно зі збільшеною версією зображення, по якому клікнули.</li>
+                    </ul>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-7.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Галерея</p>
+                        <ul class="gallery"></ul>
+                    </script>
+                </div>
+
+                <div id="lab7-cart" class="content-section task-block" data-task="cart">
+                    <h3>Завдання №1 (п. 1) — Кошик із пагінацією</h3>
+                    <p><strong>Умова:</strong> створити кошик і виконати пагінацію на визначену кількість елементів. Реалізовано каталог товарів (по 6 на сторінці) і кошик (по 3 на сторінці) з операціями CRUD: додавання, зміна кількості, видалення, підрахунок суми; стан кошика зберігається в <code>localStorage</code>.</p>
+                    <p><strong>Жива сторінка:</strong> <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/#lab7-cart" target="_blank">Перейти до кошика</a></p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo task-demo-wide" hidden></div>
+                    <p><strong>Пояснення:</strong> кошик — це масив об'єктів <code>{ id, qty }</code>. Операції CRUD: <code>addToCart</code> (створити або збільшити кількість), <code>changeQty</code> (оновити), <code>removeFromCart</code> (видалити через <code>filter</code>), сума рахується через <code>reduce</code>. Пагінація обчислюється функцією <code>paginate()</code>: початок сторінки <code>(page − 1) × perPage</code>, зріз <code>slice(start, start + perPage)</code>, кількість сторінок <code>Math.ceil(items.length / perPage)</code>; номер поточної сторінки обмежується, тому після видалення останнього елемента сторінки кошик переходить на попередню. Усі кнопки обробляються одним слухачем на контейнері через <code>event.target.closest('[data-action]')</code> (делегування). Масив зберігається в <code>localStorage</code> за допомогою <code>JSON.stringify</code>, а читається через <code>JSON.parse</code> у <code>try/catch</code>, тому кошик не зникає після оновлення сторінки.</p>
+                    <p><strong>Критерії виконання:</strong></p>
+                    <ul class="criteria">
+                        <li>каталог і кошик розбито на сторінки (6 і 3 елементи);</li>
+                        <li>кнопки «‹ ›» та номери сторінок працюють, на межах кнопки неактивні;</li>
+                        <li>є додавання, зміна кількості, видалення та очищення кошика, сума й лічильник оновлюються;</li>
+                        <li>стан кошика зберігається в <code>localStorage</code> і відновлюється після оновлення сторінки.</li>
+                    </ul>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-7.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Кошик</p>
+                        <div id="cart-app">
+                            <div class="cart-layout">
+                                <div class="cart-col">
+                                    <h4>Каталог товарів (по 6 на сторінці)</h4>
+                                    <ul id="catalog-list" class="catalog-list"></ul>
+                                    <div id="catalog-pager" class="pager"></div>
+                                </div>
+                                <div class="cart-col">
+                                    <h4>Кошик (<span id="cart-count">0</span>) (по 3 на сторінці)</h4>
+                                    <ul id="cart-list" class="cart-list"></ul>
+                                    <div id="cart-pager" class="pager"></div>
+                                    <div class="cart-footer">
+                                        <strong>Разом: <span id="cart-total">0 грн</span></strong>
+                                        <button type="button" data-action="clear">Очистити кошик</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </script>
+                </div>
+
+                <div id="lab7-form" class="content-section task-block" data-task="form">
+                    <h3>Завдання №2 — Форма зворотного зв'язку</h3>
+                    <p><strong>Умова:</strong> у файлах <code>2-form.html</code> і <code>2-form.js</code> створити форму з полями <code>email</code> та <code>message</code>. Оголосити поза функціями об'єкт <code>formData = { email: "", message: "" }</code>; через делегування події <code>input</code> зберігати його в <code>localStorage</code> за ключем <code>"feedback-form-state"</code>; при завантаженні сторінки відновлювати значення; при <code>submit</code> перевіряти, що обидва поля заповнені (інакше <code>alert("Fill please all fields")</code>), виводити <code>formData</code> у консоль і очищати сховище, об'єкт та поля форми.</p>
+                    <p><strong>Жива сторінка:</strong> <a href="https://enigma123456.github.io/LR4_Group_IA-44_Doroshenko/2-form.html" target="_blank">Перейти до форми (2-form.html)</a></p>
+                    <div class="task-controls">
+                        <button type="button" class="run-btn">▶ Запустити завдання</button>
+                        <button type="button" class="stop-btn" disabled>■ Закрити</button>
+                    </div>
+                    <div class="task-demo task-demo-wide" hidden></div>
+                    <div class="console-panel" hidden>
+                        <div class="console-title">Console</div>
+                        <div class="console-lines"></div>
+                    </div>
+                    <p><strong>Пояснення:</strong> одна подія <code>input</code> на самій формі (делегування) обробляє обидва поля: <code>event.target.name</code> каже, яке саме змінилось, і значення без пробілів по краях (<code>trim()</code>) записується у відповідну властивість <code>formData</code>. Об'єкт серіалізується <code>JSON.stringify</code> і зберігається цілком, тому введення в одне поле не стирає дані іншого. При завантаженні дані читаються через <code>JSON.parse</code> (у <code>try/catch</code>), а оператор <code>??</code> підставляє порожній рядок замість <code>undefined</code>. У обробнику <code>submit</code> виконується <code>preventDefault()</code>, перевірка заповненості, потім <code>console.log({ ...formData })</code> (копія, щоб наступне скидання не змінило вже виведений об'єкт), <code>localStorage.removeItem</code>, скидання <code>formData</code> і <code>form.reset()</code>. Спробуйте ввести текст, оновити сторінку звіту й знову запустити завдання — дані відновляться.</p>
+                    <p><strong>Критерії виконання:</strong></p>
+                    <ul class="criteria">
+                        <li>при введенні дані записуються в <code>localStorage</code> під ключем <code>feedback-form-state</code> без пробілів по краях;</li>
+                        <li>введення в одне поле не видаляє дані іншого;</li>
+                        <li>після оновлення сторінки значення підставляються у форму, <code>undefined</code> у полях немає;</li>
+                        <li>при <code>submit</code> перевіряється заповненість обох полів;</li>
+                        <li>після успішного сабміту в консоль виводиться <code>{ email, message }</code>, сховище, об'єкт і поля очищаються;</li>
+                        <li>після сабміту нове введення не повертає дані попередньої відправки.</li>
+                    </ul>
+                    <details open>
+                        <summary>HTML-розмітка (результат завдання)</summary>
+                        <pre class="code-block"><code class="code-html"></code></pre>
+                    </details>
+                    <details open>
+                        <summary>Програмний код (<code>js/lesson-7.js</code>)</summary>
+                        <pre class="code-block"><code class="code-js"></code></pre>
+                    </details>
+                    <script type="text/template" class="task-template">
+                        <p class="taskTitle">Форма</p>
+                        <form class="feedback-form" autocomplete="off">
+                            <label>
+                                Email
+                                <input type="email" name="email" />
+                            </label>
+                            <label>
+                                Message
+                                <textarea name="message" rows="5"></textarea>
+                            </label>
+                            <button type="submit">Submit</button>
+                        </form>
+                        <p id="form-status" class="form-status" aria-live="polite"></p>
+                    </script>
+                </div>
+
+                <div id="lab7-conclusions" class="content-section">
+                    <h3>ВИСНОВКИ до ЛР №7</h3>
+                    <p>Під час виконання лабораторної роботи №7 було набуто практичних навичок створення динамічної розмітки з масиву об'єктів (<code>map</code>, <code>join</code>, <code>insertAdjacentHTML</code>), закріплено прийом делегування подій (слухач на батьківському елементі, <code>event.target</code>, <code>event.currentTarget</code>, <code>closest</code>, <code>preventDefault</code>) та підключено зовнішню бібліотеку basicLightbox через CDN для створення модального вікна. Опрацьовано Web Storage API: збереження, читання й видалення даних у <code>localStorage</code> (<code>setItem</code>, <code>getItem</code>, <code>removeItem</code>), серіалізацію об'єктів через <code>JSON.stringify</code> / <code>JSON.parse</code> та безпечну обробку помилок через <code>try/catch</code>. Реалізовано форму зворотного зв'язку, що зберігає стан між перезавантаженнями сторінки, а також кошик з операціями CRUD і пагінацією, у якому коректно обчислюється межа сторінок. Результати розміщено на живих сторінках GitHub Pages, а демонстрацію та програмний код — у звіті.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- basicLightbox: підключаємо ДО lesson-7.js -->
+    <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
+    <script src="js/lesson-7.js"></script>
+
+</body>
+</html>
