@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Індивідуальний проєкт на REACT - Звіти з лабораторних робіт - Дорошенко Назар</title>
+    <title>Індивідуальний проєкт на REACT — Звіти з лабораторних робіт — Дорошенко Назар</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,185 +38,587 @@
         <div class="main-content">
 
             <div class="sidebar">
-                <a href="#react-theme">Тема, Мета, Посилання</a>
-                <a href="#react-statement">Постановка задачі</a>
-                <a href="#react-about">Опис застосунку</a>
-                <a href="#react-tech">Технології</a>
-                <a href="#react-create" class="sub-item">Створення проєкту</a>
-                <a href="#react-structure" class="sub-item">Структура</a>
-                <a href="#react-arch" class="sub-item">Архітектура</a>
-                <a href="#react-api">Робота з API</a>
-                <a href="#react-code">Програмний код</a>
-                <a href="#react-concepts">Концепції React</a>
-                <a href="#react-git">Публікація на GitHub</a>
-                <a href="#react-results">Результати роботи</a>
-                <a href="#react-conclusions">ВИСНОВКИ</a>
+                <a href="#rp-1">1. Назва команди</a>
+                <a href="#rp-2">2. Тема, GitHub і жива сторінка</a>
+                <a href="#rp-3">3. Стек технологій</a>
+                <a href="#rp-4">4. Склад команди</a>
+                <a href="#rp-5">5. Ролі</a>
+                <a href="#rp-5-1" class="sub-item">5.1 React-розробник</a>
+                <a href="#rp-5-2" class="sub-item">5.2 UI/UX-верстальник</a>
+                <a href="#rp-5-3" class="sub-item">5.3 QA, DevOps і автор звіту</a>
+                <a href="#rp-6">6. Опис бізнес-логіки</a>
+                <a href="#rp-7">7. Use-case діаграма</a>
+                <a href="#rp-8">8. Функціональні та нефункціональні вимоги</a>
+                <a href="#rp-9">9. Файлова структура</a>
+                <a href="#rp-10">10. Опис модулів кодової бази</a>
+                <a href="#rp-11">11. Висновки</a>
             </div>
 
             <div class="content-area">
 
-                <div id="react-theme" class="content-section">
-                    <h3>Тема, мета, місце розташування індивідуального проєкту</h3>
-                    <p><strong>Тема:</strong> РОЗРОБКА ОДНОСТОРІНКОВОГО ВЕБ-ЗАСТОСУНКУ «ПРОГНОЗ ПОГОДИ» НА REACT. КОМПОНЕНТИ. PROPS. СТАН. ХУКИ. ЗАПИТИ ДО API. КЛІЄНТСЬКИЙ РОУТИНГ.</p>
-                    <p><strong>Мета:</strong> закріпити практичні навички роботи з бібліотекою React: створення функціональних компонентів, передача даних через props, керування станом (<code>useState</code>), побічні ефекти й запити до API (<code>useEffect</code>, <code>fetch</code>), створення кастомних хуків, рендер списків, клієнтський роутинг (React Router) та збереження даних у <code>localStorage</code>.</p>
-                    <p><strong>Репозиторій проєкту:</strong> <a href="https://github.com/Enigma123456/weather-app" target="_blank">Перейти до репозиторію</a></p>
-                    <p><strong>Репозиторій звітного HTML-документу:</strong> <a href="https://github.com/enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026" target="_blank">Перейти до репозиторію</a></p>
-                    <p><strong>Жива сторінка звітного HTML-документу:</strong> <a href="https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/" target="_blank">Перейти на звіт</a></p>
-                </div>
-
-                <div id="react-statement" class="content-section">
-                    <h3>Постановка задачі</h3>
-                    <p>1. Виконати індивідуальний заліковий проєкт з використанням React. Конкретних обмежень на тему та технології не накладено, тому обрано застосунок для перегляду погоди.</p>
-                    <p>2. Застосунок має: шукати місто за назвою та показувати поточну погоду; показувати прогноз на 7 днів; перемикати одиниці виміру (°C / °F); зберігати список обраних міст і налаштування між сеансами; мати окрему адресу для кожного міста; коректно обробляти стани завантаження й помилки.</p>
-                    <p>3. У звітному HTML-документі розмістити тему, постановку задачі, опис, програмний код із поясненнями та результати виконання.</p>
-                    <p><strong>Файли звіту:</strong> <code>react-project.html</code> (цей документ), <code>style.css</code> (спільні стилі).</p>
-                    <p><strong>Файли проєкту (репозиторій weather-app):</strong> усі файли в папці <code>src</code>, наведені в розділі «Програмний код».</p>
-                </div>
-
-                <div id="react-about" class="content-section">
-                    <h3>Опис застосунку</h3>
-                    <p>Користувач вводить назву міста у форму пошуку. Застосунок переходить на адресу <code>/city/&lt;назва&gt;</code>, звертається до публічного API Open-Meteo та відображає:</p>
-                    <ul>
-                        <li><strong>поточну погоду:</strong> температуру, відчутну температуру, вологість, швидкість вітру, опис і піктограму стану неба;</li>
-                        <li><strong>прогноз на 7 днів:</strong> для кожного дня дату, піктограму, максимальну й мінімальну температуру та імовірність опадів.</li>
-                    </ul>
-                    <p>Кнопка ☆ біля назви міста додає його до списку обраних. Обрані міста відображаються під формою пошуку як посилання, їх можна видаляти. Перемикач °C / °F миттєво перераховує всі значення без нового запиту до API. Обрана одиниця, список обраних і останнє переглянуте місто зберігаються в <code>localStorage</code> і відновлюються після перезавантаження сторінки. Якщо місто не знайдено або немає з'єднання, показується повідомлення про помилку, а невідомі адреси ведуть на сторінку 404.</p>
-                </div>
-
-                <div id="react-tech" class="content-section">
-                    <h3>Технології</h3>
-                    <table class="report-table">
-                        <tr><th>Технологія</th><th>Призначення</th></tr>
-                        <tr><td>React</td><td>побудова інтерфейсу з компонентів</td></tr>
-                        <tr><td>Vite</td><td>збирання проєкту та dev-сервер з гарячою заміною модулів</td></tr>
-                        <tr><td>React Router (<code>react-router-dom</code>)</td><td>клієнтський роутинг між сторінками без перезавантаження</td></tr>
-                        <tr><td>Open-Meteo API</td><td>геокодинг міст і дані про погоду; не потребує ключа</td></tr>
-                        <tr><td>Web Storage API (<code>localStorage</code>)</td><td>збереження налаштувань і обраних міст</td></tr>
-                        <tr><td>ESLint</td><td>перевірка якості коду</td></tr>
-                        <tr><td>Git, GitHub</td><td>контроль версій і публікація коду</td></tr>
+                <!-- 1. НАЗВА КОМАНДИ -->
+                <div id="rp-1" class="content-section">
+                    <h3>1. Назва команди</h3>
+                    <table class="tp-table">
+                        <tbody>
+                            <tr><td><strong>Назва команди</strong></td><td>Enigma123456 (ІА-44)</td></tr>
+                            <tr><td><strong>Формат роботи</strong></td><td>Індивідуальний проєкт на React (команда з одного учасника)</td></tr>
+                            <tr><td><strong>Навчальна група</strong></td><td>ІА-44, ФІОТ, КПІ ім. Ігоря Сікорського, 2026</td></tr>
+                        </tbody>
                     </table>
                 </div>
 
-                <div id="react-create" class="content-section">
-                    <h3>Створення проєкту</h3>
-                    <p><strong>1.</strong> Встановити Node.js (версія LTS) з nodejs.org та перевірити встановлення командами <code>node -v</code> і <code>npm -v</code>.</p>
-                    <p><strong>2.</strong> У терміналі створити проєкт на основі шаблону React за допомогою Vite:</p>
-                    <pre class="code-block">npm create vite@latest weather-app -- --template react</pre>
-                    <p>Інсталятор запитує, який лінтер використовувати (обрано ESLint), після чого сам встановлює залежності та запускає dev-сервер.</p>
-                    <p><strong>3.</strong> Відкрити папку <code>weather-app</code> у VS Code та підключити бібліотеку роутингу:</p>
-                    <pre class="code-block">npm install react-router-dom</pre>
-                    <p><strong>4.</strong> Запустити dev-сервер і відкрити <code>http://localhost:5173</code> у браузері:</p>
-                    <pre class="code-block">npm run dev</pre>
-                    <p><strong>5.</strong> Очистити шаблон: видалити вміст <code>src/index.css</code>, замінити вміст <code>src/App.css</code> і <code>src/App.jsx</code>, створити папки <code>components</code>, <code>pages</code>, <code>hooks</code>, <code>utils</code> та файли з розділу «Програмний код».</p>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 174820.png" alt="Стартова сторінка Vite + React після створення проєкту" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-vite-start.png<br><small>браузер із сторінкою Get started і термінал з npm run dev</small></div>'">
-<figcaption>Рисунок 1 - Стартова сторінка Vite + React після створення проєкту</figcaption>
-</figure>
+                <!-- 2. ТЕМА + ПОСИЛАННЯ НА GITHUB + ЖИВА СТОРІНКА -->
+                <div id="rp-2" class="content-section">
+                    <h3>2. Тема, посилання на GitHub та живу сторінку</h3>
+                    <ul class="tp-meta-list">
+                        <li><strong>Тема проєкту:</strong> Розробка односторінкового вебзастосунку <strong>«Прогноз погоди»</strong> (<code>weather-app</code>) на React — пошук міста за назвою, відображення поточної погоди та прогнозу на 7 днів через Open-Meteo API, перемикання одиниць виміру (°C / °F), список «Обраних» міст і збереження стану в <code>localStorage</code>.</li>
+                        <li><strong>Мета:</strong> Закріпити практичні навички роботи з бібліотекою React: функціональні компоненти та JSX, передача даних через <code>props</code>, керування станом (<code>useState</code>), побічні ефекти й асинхронні запити до REST API (<code>useEffect</code>, <code>fetch</code>, <code>async/await</code>), створення кастомних хуків (<code>useWeather</code>, <code>useLocalStorage</code>), захист від race condition, умовний рендеринг, робота зі списками (<code>map</code>, <code>key</code>) та збереження налаштувань у браузері.</li>
+                        <li><strong>Репозиторій GitHub (React-застосунок):</strong> <a href="https://github.com/Enigma123456/weather-app" target="_blank" rel="noopener">https://github.com/Enigma123456/weather-app</a></li>
+                        <li>
+                            <strong>Жива сторінка застосунку (<code>weather-app</code>):</strong>
+                            <a href="http://localhost:5173" target="_blank" rel="noopener">http://localhost:5173</a>
+                            <small>(локальний запуск — працює лише під час запущеного <code>npm run dev</code>)</small>
+                        </li>
+                        <li><strong>Репозиторій звітного HTML-документу:</strong> <a href="https://github.com/Enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026" target="_blank" rel="noopener">https://github.com/Enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026</a></li>
+                        <li><strong>Жива сторінка звіту:</strong> <a href="https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/react-project.html" target="_blank" rel="noopener">https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/react-project.html</a></li>
+                    </ul>
+
+                    <h4 class="tp-subhead">Скріншоти розробленого вебзастосунку</h4>
+                    <div class="tp-gallery">
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 175140.png" alt="Поточна погода та прогноз на 7 днів у °C" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175140.png</div>'">
+                            <figcaption>Рис. 2.1 — Поточна погода та прогноз на 7 днів (режим °C, км/год).</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 175216.png" alt="Перемикання одиниць виміру на °F" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175216.png</div>'">
+                            <figcaption>Рис. 2.2 — Миттєве перемикання одиниць виміру на °F та миль/год без повторного запиту до API.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 175258.png" alt="Обране місто та активна зірочка" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175258.png</div>'">
+                            <figcaption>Рис. 2.3 — Картка погоди для міста, доданого до списку «Обраних» (активна кнопка ★ та чіп у списку).</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 175243.png" alt="Список обраних міст та помилка пошуку" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175243.png</div>'">
+                            <figcaption>Рис. 2.4 — Панель «Обраних» міст під перемикачем одиниць та повідомлення про помилку пошуку.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 174820.png" alt="Обробка помилки: місто не знайдено" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 174820.png</div>'">
+                            <figcaption>Рис. 2.5 — Повідомлення про помилку «Місто не знайдено» за відсутності результатів геокодингу.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 175317.png" alt="Дані у localStorage у DevTools" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175317.png</div>'">
+                            <figcaption>Рис. 2.6 — Збережені ключі у <code>localStorage</code> (<code>weather-city</code>, <code>weather-unit</code>, <code>weather-favorites</code>) у Chrome DevTools.</figcaption>
+                        </figure>
+                    </div>
                 </div>
 
-                <div id="react-structure" class="content-section">
-                    <h3>Структура проєкту</h3>
-                    <p>Код розділено за призначенням: компоненти відповідають за відображення, сторінки поєднують компоненти під певний маршрут, хуки містять логіку й роботу з даними, утиліти виконують допоміжні обчислення.</p>
-                    <pre class="code-block">weather-app/
-├── index.html
-├── package.json
-├── vite.config.js
+                <!-- 3. СТЕК ТЕХНОЛОГІЙ -->
+                <div id="rp-3" class="content-section">
+                    <h3>3. Стек технологій</h3>
+                    <p>Застосунок побудований як клієнтський SPA на React із модульною збіркою через Vite. Власна серверна частина відсутня — усі погодні дані завантажуються напряму з публічного REST API Open-Meteo.</p>
+                    <table class="tp-table">
+                        <thead>
+                            <tr><th>Технологія / Інструмент</th><th>Версія (з <code>package.json</code>)</th><th>Призначення у проєкті</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>React &amp; ReactDOM</strong></td>
+                                <td><code>^19.3.1</code></td>
+                                <td>Побудова інтерфейсу з функціональних компонентів, JSX, хуки <code>useState</code>, <code>useEffect</code>, <code>StrictMode</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vite</strong></td>
+                                <td><code>^8.4.3</code></td>
+                                <td>Dev-сервер із гарячою заміною модулів (HMR) та виробнича збірка (<code>dist/</code>). Плагін <code>@vitejs/plugin-react</code> (<code>^6.3.1</code>), DevTools (<code>@vitejs/devtools ^0.9.2</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript (ES6+ / ESM)</strong></td>
+                                <td><code>"type": "module"</code></td>
+                                <td><code>async/await</code>, <code>fetch</code>, <code>encodeURIComponent</code>, <code>map</code>/<code>filter</code>/<code>includes</code>, деструктуризація, spread-оператор, шаблонні рядки.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Стандарт браузера</td>
+                                <td>Темна тема, Flexbox-компонування, горизонтальна прокрутка прогнозу, адаптивність (<code>@media (max-width: 480px)</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Open-Meteo API</strong></td>
+                                <td>v1 (публічне)</td>
+                                <td>Два ендпоінти без API-ключа: <code>geocoding-api.open-meteo.com/v1/search</code> та <code>api.open-meteo.com/v1/forecast</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Web Storage API</strong></td>
+                                <td><code>localStorage</code></td>
+                                <td>Локальне збереження останнього міста, обраної одиниці виміру та списку обраних міст у форматі JSON.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ESLint</strong></td>
+                                <td><code>^10.17.0</code></td>
+                                <td>Статичний аналіз коду (<code>@eslint/js ^10.0.1</code>, <code>eslint-plugin-react-hooks ^7.1.1</code>, <code>eslint-plugin-react-refresh ^0.5.8</code>, <code>globals ^17.15.0</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Git, GitHub, VS Code</strong></td>
+                                <td>—</td>
+                                <td>Контроль версій, публікація репозиторію <code>weather-app</code>, редагування та запуск команд.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="tp-callout">
+                        <strong>Примітка про відповідність кодовій базі:</strong> у початковому файлі <code>README.md</code> репозиторію <code>weather-app</code> згадувалися бібліотека <code>React Router</code> та папка <code>src/pages/</code> (маршрут <code>/city/Київ</code>). У фактичному коді проєкту, зафіксованому в <code>package.json</code> та <code>src/</code>, клієнтський роутинг <strong>не підключено</strong> — усі блоки відображаються на одній сторінці. Цей звіт описує саме реалізований код; додавання роутингу винесено у плани розвитку (розділи 8 і 11).
+                    </div>
+                </div>
+
+                <!-- 4. СКЛАД КОМАНДИ -->
+                <div id="rp-4" class="content-section">
+                    <h3>4. Склад команди</h3>
+                    <table class="tp-table">
+                        <thead>
+                            <tr><th>№</th><th>ПІБ учасника</th><th>Група</th><th>Профіль GitHub</th><th>Зона відповідальності</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><strong>Дорошенко Назар Олександрович</strong></td>
+                                <td>ІА-44</td>
+                                <td><a href="https://github.com/Enigma123456" target="_blank" rel="noopener">Enigma123456</a></td>
+                                <td>Повний цикл: архітектура компонентів, кастомні хуки, інтеграція Open-Meteo API, стилізація, тестування, публікація на GitHub і звіт</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 5. РОЛІ -->
+                <div id="rp-5" class="content-section">
+                    <h3>5. Ролі</h3>
+                    <p>Оскільки проєкт індивідуальний, усі ролі виконує один учасник — <strong>Дорошенко Назар Олександрович</strong>. Його роботу логічно поділено на три ролі за зонами відповідальності в кодовій базі.</p>
+
+                    <div id="rp-5-1" class="tp-role-card">
+                        <h4>5.1. React-розробник (архітектура, стан, хуки та API)</h4>
+                        <ul>
+                            <li>Проєктування дерева компонентів і підняття спільного стану (<code>city</code>, <code>unit</code>, <code>favorites</code>) у <code>src/App.jsx</code>.</li>
+                            <li>Реалізація шести функціональних компонентів у <code>src/components/</code> (<code>SearchBar</code>, <code>UnitToggle</code>, <code>Favorites</code>, <code>CurrentWeather</code>, <code>ForecastList</code>, <code>ForecastCard</code>).</li>
+                            <li>Створення кастомних хуків <code>useWeather.js</code> (двоетапне звернення до Open-Meteo API, обробка <code>loading</code>/<code>error</code>, захист від race condition через прапорець <code>ignore</code>) та <code>useLocalStorage.js</code> (лінива ініціалізація й синхронізація з <code>localStorage</code>).</li>
+                            <li>Реалізація утиліт перерахунку одиниць виміру (<code>units.js</code>) і словника кодів погоди WMO (<code>weatherCodes.js</code>).</li>
+                        </ul>
+                    </div>
+
+                    <div id="rp-5-2" class="tp-role-card">
+                        <h4>5.2. UI/UX-верстальник (стилізація та адаптивність)</h4>
+                        <ul>
+                            <li>Створення візуального оформлення у <code>src/App.css</code> (250 рядків): темна колірна палітра (<code>#1e293b</code>, <code>#334155</code>, акцент <code>#38bdf8</code>, активна зірочка <code>#facc15</code>, помилка <code>#f87171</code>).</li>
+                            <li>Оформлення пошукової форми, перемикача одиниць, чіпів «Обраних» міст, картки поточної погоди та горизонтальної стрічки 7-денного прогнозу.</li>
+                            <li>Реалізація адаптивності для мобільних екранів (<code>@media (max-width: 480px)</code>): зменшення кегля температури та вертикальне розташування деталей погоди.</li>
+                        </ul>
+                    </div>
+
+                    <div id="rp-5-3" class="tp-role-card">
+                        <h4>5.3. QA, DevOps та автор звітної документації</h4>
+                        <ul>
+                            <li>Налаштування конфігурації Vite (<code>vite.config.js</code>) і ESLint (<code>eslint.config.js</code>), перевірка якості коду (<code>npm run lint</code>) та виробнича збірка (<code>npm run build</code>).</li>
+                            <li>Ведення репозиторію <code>weather-app</code> на GitHub (виключення <code>node_modules</code> і <code>dist</code> через <code>.gitignore</code>).</li>
+                            <li>Ручне тестування сценаріїв (пошук, зміна одиниць, обрані міста, помилки, збереження в <code>localStorage</code>), збір скріншотів, побудова Use-case діаграми та оформлення цього звіту.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 6. ОПИС БІЗНЕС-ЛОГІКИ -->
+                <div id="rp-6" class="content-section">
+                    <h3>6. Опис бізнес-логіки</h3>
+                    <p><strong>Предметна область:</strong> персональний сервіс швидкого перегляду актуальної погоди та прогнозу на 7 днів у будь-якому населеному пункті світу з підтримкою локальної персоналізації (одиниці виміру, список улюблених міст, останній запит).</p>
+
+                    <h4 class="tp-subhead">Взаємодія із зовнішнім API (двокроковий пайплайн)</h4>
+                    <ol>
+                        <li><strong>Геокодинг (назва міста → координати):</strong>
+                            <pre class="code-block">GET https://geocoding-api.open-meteo.com/v1/search?name={city}&amp;count=1&amp;language=uk</pre>
+                            Із відповіді береться перший елемент масиву <code>results[0]</code>: поля <code>latitude</code>, <code>longitude</code>, локалізована назва <code>name</code> та країна <code>country</code>. Якщо <code>results</code> відсутнє — встановлюється помилка <code>«Місто не знайдено»</code>.
+                        </li>
+                        <li><strong>Отримання погоди (координати → поточні дані + прогноз на 7 днів):</strong>
+                            <pre class="code-block">GET https://api.open-meteo.com/v1/forecast?latitude={lat}&amp;longitude={lon}
+  &amp;current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code
+  &amp;daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max
+  &amp;timezone=auto</pre>
+                        </li>
+                        <li><strong>Трансформація даних:</strong> масиви блоку <code>daily</code> (<code>time</code>, <code>weather_code</code>, <code>temperature_2m_max</code>, <code>temperature_2m_min</code>, <code>precipitation_probability_max</code>) «зшиваються» за індексом у масив об’єктів для зручного рендеру карток <code>ForecastCard</code>.</li>
+                    </ol>
+
+                    <h4 class="tp-subhead">Моделі даних і ключі сховища</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Структура / Ключ</th><th>Поля / Тип</th><th>Призначення</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td><code>weather</code> (об’єкт стану)</td>
+                                <td><code>city</code>, <code>country</code>, <code>temperature_2m</code>, <code>apparent_temperature</code>, <code>relative_humidity_2m</code>, <code>wind_speed_10m</code>, <code>weather_code</code></td>
+                                <td>Дані поточної погоди; завжди зберігаються у метричній системі (°C, км/год).</td>
+                            </tr>
+                            <tr>
+                                <td><code>forecast[]</code> (масив об’єктів)</td>
+                                <td><code>date</code> (рядок ISO), <code>weatherCode</code>, <code>tempMax</code>, <code>tempMin</code>, <code>rainChance</code></td>
+                                <td>Прогноз на 7 днів; кожен об’єкт відповідає одній картці <code>ForecastCard</code> (ключ <code>day.date</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><code>localStorage['weather-city']</code></td>
+                                <td><code>string</code> (початкове <code>''</code>)</td>
+                                <td>Останнє шукане або обране місто; автоматично завантажується при повторному відкритті сторінки.</td>
+                            </tr>
+                            <tr>
+                                <td><code>localStorage['weather-unit']</code></td>
+                                <td><code>'C' | 'F'</code> (початкове <code>'C'</code>)</td>
+                                <td>Обрана система одиниць виміру температури й швидкості вітру.</td>
+                            </tr>
+                            <tr>
+                                <td><code>localStorage['weather-favorites']</code></td>
+                                <td><code>string[]</code> (початкове <code>[]</code>)</td>
+                                <td>Список назв обраних міст (збережених у форматі <code>weather.city</code> із геокодингу).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">Ключові бізнес-правила</h4>
+                    <ul>
+                        <li><strong>Валідація пошукового вводу:</strong> у <code>SearchBar</code> застосовується <code>value.trim()</code>; порожній запит або запит із самих пробілів ігнорується без виклику <code>onSearch</code>.</li>
+                        <li><strong>Нормалізація назви в «Обраних»:</strong> у список додається саме <code>weather.city</code> (наприклад, «Київ»), отримане від Open-Meteo Geocoding API, а не сирий текст поля вводу; повторне натискання на зірочку ★ прибирає місто зі списку без дублікатів.</li>
+                        <li><strong>Миттєвий перерахунок одиниць:</strong> API-відповідь не перезавантажується при перемиканні °C / °F — перетворення температури (<code>(°C × 9) / 5 + 32</code>) і вітру (<code>км/год × 0.621371</code>) із округленням <code>Math.round</code> виконується лише під час рендеру.</li>
+                        <li><strong>Захист від race condition:</strong> у <code>useWeather</code> перед кожним запуском ефекту створюється локальний прапорець <code>let ignore = false</code>, а cleanup-функція ставить <code>ignore = true</code>. Якщо користувач швидко переключився на інше місто, застаріла відповідь попереднього запиту відкидається.</li>
+                        <li><strong>Обробка помилок і резервні значення:</strong> при відсутності результату виводиться <code>«Місто не знайдено»</code>; при мережевому збої — <code>«Не вдалося отримати дані. Перевірте інтернет-з’єднання.»</code>; невідомий код WMO отримує <code>{ label: 'Невідомо', icon: '❓' }</code>; збої доступу до <code>localStorage</code> перехоплюються блоками <code>try/catch</code>.</li>
+                        <li><strong>Локалізація дат:</strong> рядок дати доповнюється <code>'T00:00:00'</code> для інтерпретації у локальному часовому поясі та форматується через <code>toLocaleDateString('uk-UA', { weekday: 'short', day: 'numeric', month: 'short' })</code>.</li>
+                    </ul>
+                </div>
+
+                <!-- 7. USE-CASE ДІАГРАМА -->
+                <div id="rp-7" class="content-section">
+                    <h3>7. Use-case діаграма</h3>
+                    <div class="tp-diagram">
+                        <svg viewBox="0 0 960 565" width="100%" style="max-width: 880px; height: auto; font-family: Arial, sans-serif;" role="img" aria-label="Use-case діаграма вебзастосунку Прогноз погоди">
+                            <defs>
+                                <marker id="arrowOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                                    <path d="M 0 1 L 9 5 L 0 9" fill="none" stroke="#334155" stroke-width="1.5"/>
+                                </marker>
+                            </defs>
+
+                            <!-- Фон -->
+                            <rect x="0" y="0" width="960" height="565" fill="#ffffff"/>
+
+                            <!-- Межа системи -->
+                            <rect x="155" y="28" width="615" height="512" rx="10" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <text x="462" y="54" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">Вебзастосунок «Прогноз погоди» (React + Vite)</text>
+
+                            <!-- Актор: Користувач -->
+                            <g stroke="#1e293b" stroke-width="2.2" fill="none">
+                                <circle cx="65" cy="242" r="18" fill="#e2e8f0"/>
+                                <line x1="65" y1="260" x2="65" y2="314"/>
+                                <line x1="36" y1="278" x2="94" y2="278"/>
+                                <line x1="65" y1="314" x2="40" y2="352"/>
+                                <line x1="65" y1="314" x2="90" y2="352"/>
+                            </g>
+                            <text x="65" y="376" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#0f172a">Користувач</text>
+
+                            <!-- Зовнішня система: Open-Meteo API -->
+                            <rect x="815" y="80" width="130" height="68" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+                            <text x="880" y="102" text-anchor="middle" font-size="10.5" fill="#1e40af">«external system»</text>
+                            <text x="880" y="122" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">Open-Meteo API</text>
+                            <text x="880" y="138" text-anchor="middle" font-size="10" fill="#475569">REST / JSON</text>
+
+                            <!-- Зовнішнє сховище: localStorage -->
+                            <rect x="815" y="366" width="130" height="68" rx="6" fill="#fefce8" stroke="#a16207" stroke-width="1.8"/>
+                            <text x="880" y="388" text-anchor="middle" font-size="10.5" fill="#854d0e">«browser storage»</text>
+                            <text x="880" y="408" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">localStorage</text>
+                            <text x="880" y="424" text-anchor="middle" font-size="10" fill="#475569">3 ключі (JSON)</text>
+
+                            <!-- Лінії асоціації Користувач -> Use Cases -->
+                            <g stroke="#334155" stroke-width="1.4">
+                                <line x1="94" y1="274" x2="184" y2="96"/>
+                                <line x1="94" y1="278" x2="182" y2="160"/>
+                                <line x1="94" y1="283" x2="180" y2="225"/>
+                                <line x1="94" y1="288" x2="180" y2="290"/>
+                                <line x1="94" y1="294" x2="182" y2="355"/>
+                                <line x1="94" y1="298" x2="184" y2="419"/>
+                                <line x1="94" y1="303" x2="186" y2="482"/>
+                            </g>
+
+                            <!-- Зв'язки до зовнішніх систем -->
+                            <line x1="755" y1="114" x2="815" y2="114" stroke="#1d4ed8" stroke-width="1.6"/>
+                            <line x1="755" y1="400" x2="815" y2="400" stroke="#a16207" stroke-width="1.6"/>
+
+                            <!-- Залежності «include» до Open-Meteo API -->
+                            <g stroke="#475569" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#arrowOpen)">
+                                <line x1="440" y1="92" x2="525" y2="108"/>
+                                <line x1="440" y1="158" x2="529" y2="122"/>
+                                <line x1="440" y1="224" x2="540" y2="132"/>
+                            </g>
+                            <text x="478" y="90" text-anchor="middle" font-size="10.5" fill="#475569">«include»</text>
+
+                            <!-- Залежність «extend» від помилки до запиту API -->
+                            <line x1="640" y1="199" x2="640" y2="142" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+                            <text x="674" y="174" text-anchor="middle" font-size="10.5" fill="#b91c1c">«extend»</text>
+
+                            <!-- Залежності «include» до localStorage -->
+                            <g stroke="#475569" stroke-width="1.3" stroke-dasharray="6,4" marker-end="url(#arrowOpen)">
+                                <line x1="440" y1="290" x2="538" y2="383"/>
+                                <line x1="440" y1="356" x2="525" y2="394"/>
+                                <line x1="440" y1="488" x2="538" y2="416"/>
+                            </g>
+                            <text x="480" y="370" text-anchor="middle" font-size="10.5" fill="#475569">«include»</text>
+
+                            <!-- Еліпси (колонка 1: основні сценарії користувача) -->
+                            <g>
+                                <ellipse cx="310" cy="92" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="97" text-anchor="middle" font-size="12" fill="#0f172a">Пошук міста за назвою</text>
+
+                                <ellipse cx="310" cy="158" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="163" text-anchor="middle" font-size="12" fill="#0f172a">Переглянути поточну погоду</text>
+
+                                <ellipse cx="310" cy="224" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="229" text-anchor="middle" font-size="12" fill="#0f172a">Переглянути прогноз на 7 днів</text>
+
+                                <ellipse cx="310" cy="290" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="295" text-anchor="middle" font-size="12" fill="#0f172a">Перемкнути одиниці (°C / °F)</text>
+
+                                <ellipse cx="310" cy="356" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="361" text-anchor="middle" font-size="12" fill="#0f172a">Додати / прибрати в «Обране»</text>
+
+                                <ellipse cx="310" cy="422" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="427" text-anchor="middle" font-size="12" fill="#0f172a">Вибрати місто з «Обраного»</text>
+
+                                <ellipse cx="310" cy="488" rx="130" ry="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
+                                <text x="310" y="493" text-anchor="middle" font-size="12" fill="#0f172a">Видалити місто з «Обраного»</text>
+                            </g>
+
+                            <!-- Еліпси (колонка 2: системні сценарії) -->
+                            <g>
+                                <ellipse cx="640" cy="114" rx="115" ry="27" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+                                <text x="640" y="110" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">Запит до Open-Meteo API</text>
+                                <text x="640" y="126" text-anchor="middle" font-size="10.5" fill="#334155">(геокодинг + прогноз)</text>
+
+                                <ellipse cx="640" cy="226" rx="115" ry="27" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+                                <text x="640" y="222" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">Відобразити помилку</text>
+                                <text x="640" y="238" text-anchor="middle" font-size="10.5" fill="#7f1d1d">(не знайдено / збій мережі)</text>
+
+                                <ellipse cx="640" cy="400" rx="115" ry="27" fill="#fef9c3" stroke="#a16207" stroke-width="1.6"/>
+                                <text x="640" y="396" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">Зберегти налаштування</text>
+                                <text x="640" y="412" text-anchor="middle" font-size="10.5" fill="#713f12">у localStorage</text>
+                            </g>
+
+                            <text x="462" y="528" text-anchor="middle" font-size="10.5" font-style="italic" fill="#64748b">Примітка: пошук міста також оновлює ключ weather-city у localStorage; клік по «Обраному» повторно запускає запит до API.</text>
+                        </svg>
+                    </div>
+
+                    <h4 class="tp-subhead">Актори та сценарії використання</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Сценарій (Use Case)</th><th>Актор</th><th>Тип зв’язку</th><th>Короткий опис</th></tr></thead>
+                        <tbody>
+                            <tr><td>Пошук міста за назвою</td><td>Користувач</td><td>Основний</td><td>Введення назви міста у контрольовану форму <code>SearchBar</code> та запуск запиту.</td></tr>
+                            <tr><td>Перегляд поточної погоди</td><td>Користувач</td><td>Основний</td><td>Відображення температури, відчутної температури, вологості, вітру, опису й піктограми неба.</td></tr>
+                            <tr><td>Перегляд прогнозу на 7 днів</td><td>Користувач</td><td>Основний</td><td>Картки на кожен день із локалізованою датою, піктограмою, мін./макс. температурою та ймовірністю опадів.</td></tr>
+                            <tr><td>Перемкнути одиниці (°C / °F)</td><td>Користувач</td><td>Основний</td><td>Миттєва конвертація температури та швидкості вітру (км/год ↔ миль/год).</td></tr>
+                            <tr><td>Додати / прибрати в «Обране»</td><td>Користувач</td><td>Основний</td><td>Натискання на кнопку ☆ / ★ у заголовку картки поточної погоди.</td></tr>
+                            <tr><td>Вибрати / видалити з «Обраного»</td><td>Користувач</td><td>Основний</td><td>Швидкий перехід до збереженого міста або видалення кнопкою <code>×</code> на чіпі.</td></tr>
+                            <tr><td>Запит до Open-Meteo API</td><td>Open-Meteo API</td><td><code>«include»</code></td><td>Двоетапне отримання координат і метеоданих із захистом від race condition.</td></tr>
+                            <tr><td>Відобразити помилку</td><td>Open-Meteo API</td><td><code>«extend»</code></td><td>Вивід повідомлення, якщо місто не знайдено або немає інтернет-з’єднання.</td></tr>
+                            <tr><td>Зберегти налаштування у <code>localStorage</code></td><td>localStorage (браузер)</td><td><code>«include»</code></td><td>Автоматичний запис ключів <code>weather-city</code>, <code>weather-unit</code>, <code>weather-favorites</code>.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 8. ФУНКЦІОНАЛЬНІ ТА НЕФУНКЦІОНАЛЬНІ ВИМОГИ -->
+                <div id="rp-8" class="content-section">
+                    <h3>8. Функціональні та нефункціональні вимоги</h3>
+
+                    <h4 class="tp-subhead">8.1. Функціональні вимоги (FR)</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Код</th><th>Вимога</th><th>Статус</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>FR-01</strong></td><td>Пошук міста за назвою через форму з фільтрацією пробілів і ігноруванням порожнього вводу.</td><td>Реалізовано (<code>SearchBar.jsx</code>)</td></tr>
+                            <tr><td><strong>FR-02</strong></td><td>Геокодинг назви міста у координати та завантаження погоди через Open-Meteo API без API-ключа.</td><td>Реалізовано (<code>useWeather.js</code>)</td></tr>
+                            <tr><td><strong>FR-03</strong></td><td>Відображення поточної погоди: температура, відчутна температура, вологість, вітер, опис і піктограма WMO.</td><td>Реалізовано (<code>CurrentWeather.jsx</code>, <code>weatherCodes.js</code>)</td></tr>
+                            <tr><td><strong>FR-04</strong></td><td>Відображення 7-денного прогнозу з датою (<code>uk-UA</code>), піктограмою, мін./макс. температурою та ймовірністю опадів.</td><td>Реалізовано (<code>ForecastList.jsx</code>, <code>ForecastCard.jsx</code>)</td></tr>
+                            <tr><td><strong>FR-05</strong></td><td>Перемикання одиниць виміру (°C / °F, км/год / миль/год) без повторного запиту до API.</td><td>Реалізовано (<code>UnitToggle.jsx</code>, <code>units.js</code>)</td></tr>
+                            <tr><td><strong>FR-06</strong></td><td>Додавання та прибирання міста зі списку «Обраних» кнопкою ☆ / ★, вибір і видалення окремого чіпа.</td><td>Реалізовано (<code>App.jsx</code>, <code>Favorites.jsx</code>)</td></tr>
+                            <tr><td><strong>FR-07</strong></td><td>Збереження останнього міста, обраної одиниці виміру та списку «Обраних» між сеансами браузера.</td><td>Реалізовано (<code>useLocalStorage.js</code>)</td></tr>
+                            <tr><td><strong>FR-08</strong></td><td>Індикатор завантаження (<code>«Завантаження...»</code>) та коректні повідомлення про помилки (відсутнє місто / мережа).</td><td>Реалізовано (<code>App.jsx</code>, <code>useWeather.js</code>)</td></tr>
+                            <tr><td><strong>FR-09</strong></td><td>Захист від race condition при швидкій зміні міста та fallback для невідомих кодів погоди.</td><td>Реалізовано (<code>ignore</code> у <code>useWeather.js</code>, <code>getWeatherInfo()</code>)</td></tr>
+                            <tr><td><strong>FR-10</strong></td><td>Клієнтський роутинг з окремою URL-адресою для кожного міста (<code>/city/:name</code>) та сторінкою 404.</td><td>Заплановано (згадано в <code>README.md</code>, у поточному коді відсутньо)</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">8.2. Нефункціональні вимоги (NFR)</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Код</th><th>Категорія</th><th>Опис вимоги</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>NFR-01</strong></td><td>Продуктивність</td><td>Перемикання °C / °F виконується миттєво на боці клієнта без мережевих запитів; легковажна збірка Vite без сторонніх UI-бібліотек.</td></tr>
+                            <tr><td><strong>NFR-02</strong></td><td>Надійність</td><td>Захист від застарілих асинхронних відповідей (<code>ignore</code>), обробка помилок <code>fetch</code> та <code>localStorage</code> через <code>try/catch</code>, безпечне значення за замовчуванням у словнику погоди.</td></tr>
+                            <tr><td><strong>NFR-03</strong></td><td>Адаптивність</td><td>Коректне відображення на десктопах і смартфонах (<code>@media (max-width: 480px)</code>), горизонтальна прокрутка списку прогнозу (<code>overflow-x: auto</code>).</td></tr>
+                            <tr><td><strong>NFR-04</strong></td><td>Юзабіліті та доступність</td><td>Україномовний інтерфейс, контрастна темна тема, підказка <code>title</code> на зірочці, <code>aria-label</code> на кнопці видалення обраного міста, приховування порожнього блоку «Обрані».</td></tr>
+                            <tr><td><strong>NFR-05</strong></td><td>Підтримуваність</td><td>Чіткий поділ коду за шарами (<code>components/</code>, <code>hooks/</code>, <code>utils/</code>), перевірка лінтером ESLint із правилами для React Hooks.</td></tr>
+                            <tr><td><strong>NFR-06</strong></td><td>Сумісність</td><td>Сучасні браузери з підтримкою ES Modules, Fetch API, Flexbox та Web Storage API (<code>localStorage</code>).</td></tr>
+                            <tr><td><strong>NFR-07</strong></td><td>Безпека</td><td>Відсутність API-ключів і секретів у клієнтському коді; стандартне екранування виводу у JSX; кодування параметра запиту через <code>encodeURIComponent()</code>.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 9. ФАЙЛОВА СТРУКТУРА -->
+                <div id="rp-9" class="content-section">
+                    <h3>9. Файлова структура</h3>
+                    <p>Фактична структура репозиторію <strong><code>weather-app</code></strong> (без службових каталогів <code>node_modules/</code>, <code>.git/</code> і зібраної теки <code>dist/</code>):</p>
+                    <pre class="tp-tree">weather-app/
+├── .gitignore                        # Виключення node_modules, dist, .vscode (24 рядки, 253 Б)
+├── README.md                         # Опис проєкту та інструкції запуску (32 рядки, 1 249 Б)
+├── eslint.config.js                  # Конфігурація ESLint для React (21 рядок, 568 Б)
+├── index.html                        # HTML-оболонка, контейнер #root (13 рядків, 379 Б)
+├── package.json                      # Залежності React 19.3.1, Vite 8.4.3 (30 рядків, 724 Б)
+├── package-lock.json                 # Фіксація версій залежностей (3 244 рядки)
+├── vite.config.js                    # Конфігурація Vite і plugin-react (11 рядків, 273 Б)
+├── public/
+│   ├── favicon.svg                   # Іконка застосунку (9 522 Б)
+│   └── icons.svg                     # Набір SVG-іконок (24 рядки, 5 031 Б)
 └── src/
-    ├── main.jsx                 # точка входу, BrowserRouter
-    ├── App.jsx                  # шапка, спільний стан, маршрути
-    ├── App.css                  # стилі застосунку
-    ├── index.css                # (порожній)
+    ├── main.jsx                      # Точка входу React (10 рядків, 229 Б)
+    ├── App.jsx                       # Кореневий компонент і спільний стан (54 рядки, 1 733 Б)
+    ├── App.css                       # Усі стилі та медіазапит (250 рядків, 3 404 Б)
+    ├── index.css                     # Порожній файл (0 Б)
     ├── components/
-    │   ├── SearchBar.jsx
-    │   ├── UnitToggle.jsx
-    │   ├── Favorites.jsx
-    │   ├── CurrentWeather.jsx
-    │   ├── ForecastList.jsx
-    │   └── ForecastCard.jsx
-    ├── pages/
-    │   ├── Home.jsx
-    │   ├── CityPage.jsx
-    │   └── NotFound.jsx
+    │   ├── SearchBar.jsx             # Контрольована форма пошуку (27 рядків, 607 Б)
+    │   ├── UnitToggle.jsx            # Перемикач °C / °F (20 рядків, 423 Б)
+    │   ├── Favorites.jsx             # Чіпи обраних міст (25 рядків, 684 Б)
+    │   ├── CurrentWeather.jsx        # Картка поточної погоди (43 рядки, 1 425 Б)
+    │   ├── ForecastList.jsx          # Список прогнозу на 7 днів (16 рядків, 387 Б)
+    │   └── ForecastCard.jsx          # Картка одного дня (26 рядків, 793 Б)
     ├── hooks/
-    │   ├── useWeather.js
-    │   └── useLocalStorage.js
+    │   ├── useWeather.js             # Робота з Open-Meteo API (79 рядків, 2 609 Б)
+    │   └── useLocalStorage.js        # Стан із синхронізацією в localStorage (22 рядки, 624 Б)
     └── utils/
-        ├── weatherCodes.js
-        └── units.js</pre>
+        ├── weatherCodes.js           # Словник кодів WMO (34 рядки, 1 840 Б)
+        └── units.js                  # Конвертація й форматування одиниць (13 рядків, 382 Б)</pre>
+
                     <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175037.png" alt="Структура проєкту у VS Code" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-structure.png<br><small>розгорнута папка src у панелі Провідник</small></div>'">
-<figcaption>Рисунок 2 - Структура проєкту у VS Code</figcaption>
-</figure>
+                        <img src="Photo/Знімок екрана 2026-12-19 175037.png" alt="Структура проєкту weather-app у VS Code" style="max-width: 340px;" onerror="this.outerHTML='<div class=&quot;rph&quot;>Не знайдено: Photo/Знімок екрана 2026-12-19 175037.png</div>'">
+                        <figcaption>Рис. 9.1 — Структура проєкту <code>weather-app</code> у панелі Провідник VS Code.</figcaption>
+                    </figure>
+
+                    <p>Інтеграція цього звіту у репозиторій <strong><code>IA-44_appRECORD-DoroshenkoNazar-FIOT-2026</code></strong>:</p>
+                    <pre class="tp-tree">IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/
+├── index.html                        # ЛР №1–№5
+├── lab6.html, lab7.html              # ЛР №6, №7
+├── team-project.html                 # Командний проєкт
+├── react-project.html                # Ця сторінка звіту (розділи 1–11)
+├── own-project.html                  # Індивідуальний власний проєкт
+├── style.css                         # Спільні стилі усіх звітів
+└── Photo/
+    ├── Знімок екрана 2026-12-19 174820.png  # Помилка без обраних
+    ├── Знімок екрана 2026-12-19 175037.png  # Структура проєкту у VS Code
+    ├── Знімок екрана 2026-12-19 175140.png  # Поточна погода та прогноз (°C)
+    ├── Знімок екрана 2026-12-19 175216.png  # Прогноз у °F
+    ├── Знімок екрана 2026-12-19 175243.png  # Обрані + помилка пошуку
+    ├── Знімок екрана 2026-12-19 175258.png  # Картка погоди (зірочка ★)
+    └── Знімок екрана 2026-12-19 175317.png  # localStorage у DevTools</pre>
                 </div>
 
-                <div id="react-arch" class="content-section">
-                    <h3>Архітектура та потік даних</h3>
-                    <p>Спільний стан (<code>unit</code>, <code>favorites</code>, <code>lastCity</code>) зберігається в кореневому компоненті <code>App</code>, оскільки потрібен кільком частинам інтерфейсу (шапці, обраним, сторінці міста). Дані передаються вниз через props:</p>
-                    <pre class="code-block">main.jsx  ->  BrowserRouter  ->  App
-App  ->  SearchBar, UnitToggle, Favorites
-App  ->  Routes  ->  CityPage  ->  useWeather(name)  ->  Open-Meteo API
-CityPage  ->  CurrentWeather (weather, unit)
-CityPage  ->  ForecastList (days, unit)  ->  ForecastCard (day, unit)</pre>
-                    <p>Поточне місто визначається адресою (<code>/city/:name</code>), а не станом: це дозволяє надсилати посилання на конкретне місто й користуватися кнопками «Назад» та «Вперед» браузера. Дані з API завжди зберігаються в градусах Цельсія, а перерахунок у °F виконується лише під час відображення.</p>
-                </div>
+                <!-- 10. ОПИС МОДУЛІВ КОДОВОЇ БАЗИ -->
+                <div id="rp-10" class="content-section task-block">
+                    <h3>10. Опис модулів кодової бази</h3>
+                    <p>Архітектура побудована за принципом односпрямованого потоку даних (від <code>App.jsx</code> вниз через <code>props</code>):</p>
+                    <pre class="code-block">main.jsx -&gt; App.jsx (city, unit, favorites -&gt; useLocalStorage)
+App.jsx -&gt; useWeather(city) -&gt; Open-Meteo API
+App.jsx -&gt; SearchBar, UnitToggle, Favorites
+App.jsx -&gt; CurrentWeather (data, unit, isFavorite, onToggleFavorite)
+App.jsx -&gt; ForecastList (days, unit) -&gt; ForecastCard (day, unit)</pre>
 
-                <div id="react-api" class="content-section">
-                    <h3>Робота з API</h3>
-                    <p>Використовується безкоштовне API Open-Meteo, яке не потребує реєстрації та ключа. Дані завантажуються двома послідовними запитами.</p>
-                    <p><strong>1. Геокодинг: місто -> координати</strong></p>
-                    <pre class="code-block">GET https://geocoding-api.open-meteo.com/v1/search?name=Київ&amp;count=1&amp;language=uk</pre>
-                    <p>З відповіді береться перший результат: <code>latitude</code>, <code>longitude</code>, <code>name</code>, <code>country</code>. Якщо поле <code>results</code> відсутнє, показується повідомлення «Місто не знайдено».</p>
-                    <p><strong>2. Прогноз: координати -> погода</strong></p>
-                    <pre class="code-block">GET https://api.open-meteo.com/v1/forecast?latitude=..&amp;longitude=..
-    &amp;current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code
-    &amp;daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max
-    &amp;timezone=auto</pre>
-                    <p>Блок <code>current</code> містить поточні значення. Блок <code>daily</code> повертає дані окремими масивами, тому в коді вони поєднуються за індексом в масив об'єктів, зручний для рендеру. Код стану погоди перетворюється на текст і піктограму за допомогою словника в <code>weatherCodes.js</code>.</p>
-                </div>
+                    <h4 class="tp-subhead">10.1. Конфігурація та точка входу</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Файл</th><th>Призначення</th></tr></thead>
+                        <tbody>
+                            <tr><td><code>index.html</code></td><td>Базовий HTML із контейнером <code>&lt;div id="root"&gt;</code>, заголовком «Прогноз погоди» та підключенням <code>/src/main.jsx</code>.</td></tr>
+                            <tr><td><code>package.json</code></td><td>Залежності React <code>19.3.1</code>, скрипти <code>dev</code>, <code>build</code>, <code>lint</code>, <code>preview</code>, інструменти Vite й ESLint.</td></tr>
+                            <tr><td><code>vite.config.js</code></td><td>Підключення <code>@vitejs/plugin-react</code> і конфігурація DevTools (<code>apply: 'serve'</code>).</td></tr>
+                            <tr><td><code>eslint.config.js</code></td><td>Flat-конфігурація ESLint із рекомендаціями для JS, React Hooks та React Refresh.</td></tr>
+                            <tr><td><code>src/main.jsx</code></td><td>Монтує компонент <code>&lt;App /&gt;</code> всередині <code>&lt;StrictMode&gt;</code> у DOM-вузол <code>#root</code>.</td></tr>
+                        </tbody>
+                    </table>
+                    <details><summary>Показати код: <code>src/main.jsx</code></summary>
+<pre class="code-block">import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
 
-                <div id="react-code" class="content-section task-block">
-                    <h3>Програмний код із поясненнями</h3>
-                    <p>Нижче наведено повний код проєкту. Для кожного файлу вказано його призначення; щоб побачити код, розгорніть відповідний блок.</p>
-<details><summary><code>src/main.jsx</code></summary>
-<p>Точка входу. Рендерить <code>App</code> у <code>div#root</code> і обгортає його в <code>BrowserRouter</code>, який відстежує адресу в браузері й робить роутинг доступним у всьому застосунку. <code>StrictMode</code> допомагає виявляти типові помилки під час розробки.</p>
-<pre class="code-block">import { StrictMode } from &#x27;react&#x27;
-import { createRoot } from &#x27;react-dom/client&#x27;
-import { BrowserRouter } from &#x27;react-router-dom&#x27;
-import &#x27;./index.css&#x27;
-import App from &#x27;./App.jsx&#x27;
-
-createRoot(document.getElementById(&#x27;root&#x27;)).render(
+createRoot(document.getElementById('root')).render(
   &lt;StrictMode&gt;
-    &lt;BrowserRouter&gt;
-      &lt;App /&gt;
-    &lt;/BrowserRouter&gt;
+    &lt;App /&gt;
   &lt;/StrictMode&gt;,
 )</pre></details>
-<details open><summary><code>src/App.jsx</code></summary>
-<p>Кореневий компонент. Тримає спільний стан: <code>unit</code> (°C/°F), <code>favorites</code> (обрані міста) і <code>lastCity</code> (останнє переглянуте місто) через хук <code>useLocalStorage</code>, тому вони зберігаються між сеансами. <code>handleSearch</code> за допомогою <code>useNavigate</code> переходить на адресу міста. Блок <code>Routes</code> описує три маршрути: головну, сторінку міста з параметром <code>:name</code> і сторінку 404 (<code>path="*"</code>).</p>
-<pre class="code-block">import { Routes, Route, Link, useNavigate } from &#x27;react-router-dom&#x27;
-import SearchBar from &#x27;./components/SearchBar&#x27;
-import UnitToggle from &#x27;./components/UnitToggle&#x27;
-import Favorites from &#x27;./components/Favorites&#x27;
-import Home from &#x27;./pages/Home&#x27;
-import CityPage from &#x27;./pages/CityPage&#x27;
-import NotFound from &#x27;./pages/NotFound&#x27;
-import { useLocalStorage } from &#x27;./hooks/useLocalStorage&#x27;
-import &#x27;./App.css&#x27;
+                    <details><summary>Показати код: <code>index.html</code></summary>
+<pre class="code-block">&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;link rel="icon" type="image/svg+xml" href="/favicon.svg" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Прогноз погоди&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id="root"&gt;&lt;/div&gt;
+    &lt;script type="module" src="/src/main.jsx"&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre></details>
+                    <details><summary>Показати код: <code>package.json</code></summary>
+<pre class="code-block">{
+  "name": "weather-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/devtools": "^0.9.2",
+    "@vitejs/devtools-rolldown": "^0.9.2",
+    "@vitejs/devtools-vite": "^0.9.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "vite": "^8.4.3"
+  }
+}</pre></details>
+
+                    <h4 class="tp-subhead">10.2. Кореневий компонент — <code>src/App.jsx</code></h4>
+                    <p>Зберігає спільний стан (<code>city</code>, <code>unit</code>, <code>favorites</code>) через <code>useLocalStorage</code>, викликає <code>useWeather(city)</code>, визначає <code>isFavorite</code>, обробляє додавання/видалення обраних міст (<code>toggleFavorite</code>, <code>removeFavorite</code>) та умовно відображає індикатор завантаження, помилку, картку погоди й прогноз на 7 днів.</p>
+                    <details open><summary>Показати код: <code>src/App.jsx</code></summary>
+<pre class="code-block">import SearchBar from './components/SearchBar'
+import UnitToggle from './components/UnitToggle'
+import Favorites from './components/Favorites'
+import CurrentWeather from './components/CurrentWeather'
+import ForecastList from './components/ForecastList'
+import { useWeather } from './hooks/useWeather'
+import { useLocalStorage } from './hooks/useLocalStorage'
+import './App.css'
 
 function App() {
-  const navigate = useNavigate()
-  const [lastCity, setLastCity] = useLocalStorage(&#x27;weather-city&#x27;, &#x27;&#x27;)
-  const [unit, setUnit] = useLocalStorage(&#x27;weather-unit&#x27;, &#x27;C&#x27;)
-  const [favorites, setFavorites] = useLocalStorage(&#x27;weather-favorites&#x27;, [])
+  const [city, setCity] = useLocalStorage('weather-city', '')
+  const [unit, setUnit] = useLocalStorage('weather-unit', 'C')
+  const [favorites, setFavorites] = useLocalStorage('weather-favorites', [])
+  const { weather, forecast, loading, error } = useWeather(city)
 
-  function handleSearch(name) {
-    navigate(`/city/${encodeURIComponent(name)}`)
-  }
+  const isFavorite = weather ? favorites.includes(weather.city) : false
 
-  function toggleFavorite(name) {
+  function toggleFavorite() {
+    if (!weather) return
+
     setFavorites((prev) =&gt;
-      prev.includes(name) ? prev.filter((c) =&gt; c !== name) : [...prev, name]
+      prev.includes(weather.city)
+        ? prev.filter((c) =&gt; c !== weather.city)
+        : [...prev, weather.city]
     )
   }
 
@@ -225,42 +627,46 @@ function App() {
   }
 
   return (
-    &lt;div className=&quot;app&quot;&gt;
-      &lt;h1&gt;
-        &lt;Link to=&quot;/&quot; className=&quot;title-link&quot;&gt;
-          Прогноз погоди
-        &lt;/Link&gt;
-      &lt;/h1&gt;
-      &lt;SearchBar onSearch={handleSearch} /&gt;
+    &lt;div className="app"&gt;
+      &lt;h1&gt;Прогноз погоди&lt;/h1&gt;
+      &lt;SearchBar onSearch={setCity} /&gt;
       &lt;UnitToggle unit={unit} onChange={setUnit} /&gt;
-      &lt;Favorites cities={favorites} onRemove={removeFavorite} /&gt;
+      &lt;Favorites cities={favorites} onSelect={setCity} onRemove={removeFavorite} /&gt;
 
-      &lt;Routes&gt;
-        &lt;Route path=&quot;/&quot; element={&lt;Home lastCity={lastCity} /&gt;} /&gt;
-        &lt;Route
-          path=&quot;/city/:name&quot;
-          element={
-            &lt;CityPage
-              unit={unit}
-              favorites={favorites}
-              onToggleFavorite={toggleFavorite}
-              onVisit={setLastCity}
-            /&gt;
-          }
+      {loading &amp;&amp; &lt;p className="status"&gt;Завантаження...&lt;/p&gt;}
+      {error &amp;&amp; &lt;p className="status error"&gt;{error}&lt;/p&gt;}
+      {weather &amp;&amp; (
+        &lt;CurrentWeather
+          data={weather}
+          unit={unit}
+          isFavorite={isFavorite}
+          onToggleFavorite={toggleFavorite}
         /&gt;
-        &lt;Route path=&quot;*&quot; element={&lt;NotFound /&gt;} /&gt;
-      &lt;/Routes&gt;
+      )}
+      {forecast.length &gt; 0 &amp;&amp; &lt;ForecastList days={forecast} unit={unit} /&gt;}
     &lt;/div&gt;
   )
 }
 
 export default App</pre></details>
-<details><summary><code>src/components/SearchBar.jsx</code></summary>
-<p>Контрольована форма пошуку: значення поля зберігається в стані <code>value</code>. При відправленні <code>e.preventDefault()</code> зупиняє перезавантаження сторінки, <code>trim()</code> прибирає зайві пробіли, а порожній рядок ігнорується. Знайдене місто передається батьківському компоненту через пропс-функцію <code>onSearch</code>.</p>
-<pre class="code-block">import { useState } from &#x27;react&#x27;
+
+                    <h4 class="tp-subhead">10.3. Компоненти інтерфейсу — <code>src/components/</code></h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Компонент</th><th>Props</th><th>Опис</th></tr></thead>
+                        <tbody>
+                            <tr><td><code>SearchBar.jsx</code></td><td><code>onSearch</code></td><td>Контрольована форма з локальним станом <code>value</code>; обрізає пробіли (<code>trim()</code>) і викликає <code>onSearch(trimmed)</code>.</td></tr>
+                            <tr><td><code>UnitToggle.jsx</code></td><td><code>unit</code>, <code>onChange</code></td><td>Безстановий перемикач двох кнопок (<code>°C</code> / <code>°F</code>) із підсвічуванням активної класом <code>active</code>.</td></tr>
+                            <tr><td><code>Favorites.jsx</code></td><td><code>cities</code>, <code>onSelect</code>, <code>onRemove</code></td><td>Виводить чіпи обраних міст (<code>key={city}</code>) із кнопками вибору та видалення; при порожньому масиві повертає <code>null</code>.</td></tr>
+                            <tr><td><code>CurrentWeather.jsx</code></td><td><code>data</code>, <code>unit</code>, <code>isFavorite</code>, <code>onToggleFavorite</code></td><td>Картка поточної погоди з назвою міста, країною, кнопкою ☆/★, емодзі-іконкою, температурою, описом, відчутною температурою, вологістю і вітром.</td></tr>
+                            <tr><td><code>ForecastList.jsx</code></td><td><code>days</code>, <code>unit</code></td><td>Контейнер 7-денного прогнозу; рендерить список <code>ForecastCard</code> із ключем <code>day.date</code>.</td></tr>
+                            <tr><td><code>ForecastCard.jsx</code></td><td><code>day</code>, <code>unit</code></td><td>Картка одного дня: локалізована дата (<code>uk-UA</code>), іконка, макс./мін. температура, ймовірність опадів.</td></tr>
+                        </tbody>
+                    </table>
+                    <details><summary>Показати код: <code>src/components/SearchBar.jsx</code></summary>
+<pre class="code-block">import { useState } from 'react'
 
 function SearchBar({ onSearch }) {
-  const [value, setValue] = useState(&#x27;&#x27;)
+  const [value, setValue] = useState('')
 
   const handleSubmit = (e) =&gt; {
     e.preventDefault()
@@ -271,33 +677,32 @@ function SearchBar({ onSearch }) {
   }
 
   return (
-    &lt;form onSubmit={handleSubmit} className=&quot;search-bar&quot;&gt;
+    &lt;form onSubmit={handleSubmit} className="search-bar"&gt;
       &lt;input
-        type=&quot;text&quot;
-        placeholder=&quot;Введіть місто...&quot;
+        type="text"
+        placeholder="Введіть місто..."
         value={value}
         onChange={(e) =&gt; setValue(e.target.value)}
       /&gt;
-      &lt;button type=&quot;submit&quot;&gt;Знайти&lt;/button&gt;
+      &lt;button type="submit"&gt;Знайти&lt;/button&gt;
     &lt;/form&gt;
   )
 }
 
 export default SearchBar</pre></details>
-<details><summary><code>src/components/UnitToggle.jsx</code></summary>
-<p>Два перемикачі °C / °F. Компонент не має власного стану: поточне значення приходить через <code>unit</code>, а зміна повертається через <code>onChange</code>. Активна кнопка отримує клас <code>active</code> залежно від пропса.</p>
+                    <details><summary>Показати код: <code>src/components/UnitToggle.jsx</code></summary>
 <pre class="code-block">function UnitToggle({ unit, onChange }) {
   return (
-    &lt;div className=&quot;unit-toggle&quot;&gt;
+    &lt;div className="unit-toggle"&gt;
       &lt;button
-        className={unit === &#x27;C&#x27; ? &#x27;active&#x27; : &#x27;&#x27;}
-        onClick={() =&gt; onChange(&#x27;C&#x27;)}
+        className={unit === 'C' ? 'active' : ''}
+        onClick={() =&gt; onChange('C')}
       &gt;
         °C
       &lt;/button&gt;
       &lt;button
-        className={unit === &#x27;F&#x27; ? &#x27;active&#x27; : &#x27;&#x27;}
-        onClick={() =&gt; onChange(&#x27;F&#x27;)}
+        className={unit === 'F' ? 'active' : ''}
+        onClick={() =&gt; onChange('F')}
       &gt;
         °F
       &lt;/button&gt;
@@ -306,23 +711,20 @@ export default SearchBar</pre></details>
 }
 
 export default UnitToggle</pre></details>
-<details><summary><code>src/components/Favorites.jsx</code></summary>
-<p>Список обраних міст. Якщо список порожній, компонент повертає <code>null</code> і нічого не малює. Кожне місто рендериться методом <code>map</code> з унікальним <code>key</code>, показується як посилання <code>Link</code> на сторінку міста й має кнопку видалення. Назва в адресі кодується через <code>encodeURIComponent</code>.</p>
-<pre class="code-block">import { Link } from &#x27;react-router-dom&#x27;
-
-function Favorites({ cities, onRemove }) {
+                    <details><summary>Показати код: <code>src/components/Favorites.jsx</code></summary>
+<pre class="code-block">function Favorites({ cities, onSelect, onRemove }) {
   if (cities.length === 0) return null
 
   return (
-    &lt;div className=&quot;favorites&quot;&gt;
-      &lt;span className=&quot;favorites-title&quot;&gt;Обрані:&lt;/span&gt;
+    &lt;div className="favorites"&gt;
+      &lt;span className="favorites-title"&gt;Обрані:&lt;/span&gt;
       {cities.map((city) =&gt; (
-        &lt;div key={city} className=&quot;favorite-chip&quot;&gt;
-          &lt;Link className=&quot;favorite-name&quot; to={`/city/${encodeURIComponent(city)}`}&gt;
+        &lt;div key={city} className="favorite-chip"&gt;
+          &lt;button className="favorite-name" onClick={() =&gt; onSelect(city)}&gt;
             {city}
-          &lt;/Link&gt;
+          &lt;/button&gt;
           &lt;button
-            className=&quot;favorite-remove&quot;
+            className="favorite-remove"
             onClick={() =&gt; onRemove(city)}
             aria-label={`Видалити ${city}`}
           &gt;
@@ -335,33 +737,32 @@ function Favorites({ cities, onRemove }) {
 }
 
 export default Favorites</pre></details>
-<details><summary><code>src/components/CurrentWeather.jsx</code></summary>
-<p>Картка поточної погоди. Опис і піктограма беруться зі словника за кодом погоди, температура й вітер форматуються функціями з <code>units.js</code> залежно від одиниці виміру. Кнопка ☆/★ викликає <code>onToggleFavorite</code>, а її вигляд залежить від пропса <code>isFavorite</code>.</p>
-<pre class="code-block">import { getWeatherInfo } from &#x27;../utils/weatherCodes&#x27;
-import { formatTemp, formatWind } from &#x27;../utils/units&#x27;
+                    <details><summary>Показати код: <code>src/components/CurrentWeather.jsx</code></summary>
+<pre class="code-block">import { getWeatherInfo } from '../utils/weatherCodes'
+import { formatTemp, formatWind } from '../utils/units'
 
 function CurrentWeather({ data, unit, isFavorite, onToggleFavorite }) {
   const info = getWeatherInfo(data.weather_code)
 
   return (
-    &lt;div className=&quot;current-weather&quot;&gt;
-      &lt;div className=&quot;weather-header&quot;&gt;
+    &lt;div className="current-weather"&gt;
+      &lt;div className="weather-header"&gt;
         &lt;h2&gt;
           {data.city}, {data.country}
         &lt;/h2&gt;
         &lt;button
-          className={`star-button ${isFavorite ? &#x27;active&#x27; : &#x27;&#x27;}`}
+          className={`star-button ${isFavorite ? 'active' : ''}`}
           onClick={onToggleFavorite}
-          title={isFavorite ? &#x27;Прибрати з обраних&#x27; : &#x27;Додати в обрані&#x27;}
+          title={isFavorite ? 'Прибрати з обраних' : 'Додати в обрані'}
         &gt;
-          {isFavorite ? &#x27;★&#x27; : &#x27;☆&#x27;}
+          {isFavorite ? '★' : '☆'}
         &lt;/button&gt;
       &lt;/div&gt;
-      &lt;div className=&quot;weather-icon&quot;&gt;{info.icon}&lt;/div&gt;
-      &lt;div className=&quot;weather-temp&quot;&gt;{formatTemp(data.temperature_2m, unit)}&lt;/div&gt;
-      &lt;p className=&quot;weather-label&quot;&gt;{info.label}&lt;/p&gt;
+      &lt;div className="weather-icon"&gt;{info.icon}&lt;/div&gt;
+      &lt;div className="weather-temp"&gt;{formatTemp(data.temperature_2m, unit)}&lt;/div&gt;
+      &lt;p className="weather-label"&gt;{info.label}&lt;/p&gt;
 
-      &lt;div className=&quot;weather-details&quot;&gt;
+      &lt;div className="weather-details"&gt;
         &lt;div&gt;
           &lt;span&gt;Відчувається&lt;/span&gt;
           &lt;strong&gt;{formatTemp(data.apparent_temperature, unit)}&lt;/strong&gt;
@@ -380,15 +781,14 @@ function CurrentWeather({ data, unit, isFavorite, onToggleFavorite }) {
 }
 
 export default CurrentWeather</pre></details>
-<details><summary><code>src/components/ForecastList.jsx</code></summary>
-<p>Рендерить прогноз на 7 днів: масив <code>days</code> перетворюється на масив карток методом <code>map</code>. Ключем (<code>key</code>) слугує дата, яка унікальна для кожного дня.</p>
-<pre class="code-block">import ForecastCard from &#x27;./ForecastCard&#x27;
+                    <details><summary>Показати код: <code>src/components/ForecastList.jsx</code></summary>
+<pre class="code-block">import ForecastCard from './ForecastCard'
 
 function ForecastList({ days, unit }) {
   return (
-    &lt;div className=&quot;forecast&quot;&gt;
+    &lt;div className="forecast"&gt;
       &lt;h3&gt;Прогноз на 7 днів&lt;/h3&gt;
-      &lt;div className=&quot;forecast-list&quot;&gt;
+      &lt;div className="forecast-list"&gt;
         {days.map((day) =&gt; (
           &lt;ForecastCard key={day.date} day={day} unit={unit} /&gt;
         ))}
@@ -398,114 +798,44 @@ function ForecastList({ days, unit }) {
 }
 
 export default ForecastList</pre></details>
-<details><summary><code>src/components/ForecastCard.jsx</code></summary>
-<p>Картка одного дня: дата форматується через <code>toLocaleDateString('uk-UA')</code> без сторонніх бібліотек, показуються піктограма, максимальна та мінімальна температура й імовірність опадів. До рядка дати додається <code>T00:00:00</code>, щоб дата інтерпретувалась як локальна.</p>
-<pre class="code-block">import { getWeatherInfo } from &#x27;../utils/weatherCodes&#x27;
-import { formatTemp } from &#x27;../utils/units&#x27;
+                    <details><summary>Показати код: <code>src/components/ForecastCard.jsx</code></summary>
+<pre class="code-block">import { getWeatherInfo } from '../utils/weatherCodes'
+import { formatTemp } from '../utils/units'
 
 function ForecastCard({ day, unit }) {
   const info = getWeatherInfo(day.weatherCode)
 
-  const dateLabel = new Date(day.date + &#x27;T00:00:00&#x27;).toLocaleDateString(&#x27;uk-UA&#x27;, {
-    weekday: &#x27;short&#x27;,
-    day: &#x27;numeric&#x27;,
-    month: &#x27;short&#x27;,
+  const dateLabel = new Date(day.date + 'T00:00:00').toLocaleDateString('uk-UA', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
   })
 
   return (
-    &lt;div className=&quot;forecast-card&quot;&gt;
-      &lt;div className=&quot;forecast-date&quot;&gt;{dateLabel}&lt;/div&gt;
-      &lt;div className=&quot;forecast-icon&quot;&gt;{info.icon}&lt;/div&gt;
-      &lt;div className=&quot;forecast-temps&quot;&gt;
+    &lt;div className="forecast-card"&gt;
+      &lt;div className="forecast-date"&gt;{dateLabel}&lt;/div&gt;
+      &lt;div className="forecast-icon"&gt;{info.icon}&lt;/div&gt;
+      &lt;div className="forecast-temps"&gt;
         &lt;strong&gt;{formatTemp(day.tempMax, unit)}&lt;/strong&gt;
         &lt;span&gt;{formatTemp(day.tempMin, unit)}&lt;/span&gt;
       &lt;/div&gt;
-      &lt;div className=&quot;forecast-rain&quot;&gt;💧 {day.rainChance}%&lt;/div&gt;
+      &lt;div className="forecast-rain"&gt;💧 {day.rainChance}%&lt;/div&gt;
     &lt;/div&gt;
   )
 }
 
 export default ForecastCard</pre></details>
-<details><summary><code>src/pages/Home.jsx</code></summary>
-<p>Головна сторінка: підказка для користувача й, якщо є, посилання на останнє переглянуте місто (воно береться з <code>localStorage</code> через пропс <code>lastCity</code>).</p>
-<pre class="code-block">import { Link } from &#x27;react-router-dom&#x27;
 
-function Home({ lastCity }) {
-  return (
-    &lt;div className=&quot;status&quot;&gt;
-      &lt;p&gt;Введіть місто, щоб побачити прогноз погоди.&lt;/p&gt;
-      {lastCity &amp;&amp; (
-        &lt;p&gt;
-          Останнє переглянуте:{&#x27; &#x27;}
-          &lt;Link className=&quot;last-city&quot; to={`/city/${encodeURIComponent(lastCity)}`}&gt;
-            {lastCity}
-          &lt;/Link&gt;
-        &lt;/p&gt;
-      )}
-    &lt;/div&gt;
-  )
-}
-
-export default Home</pre></details>
-<details><summary><code>src/pages/CityPage.jsx</code></summary>
-<p>Сторінка міста. Назву міста бере з адреси за допомогою <code>useParams()</code> і передає в хук <code>useWeather</code>. Ефект із <code>onVisit(name)</code> запам'ятовує останнє переглянуте місто. Залежно від стану показує індикатор завантаження, помилку, картку поточної погоди та прогноз (умовний рендер).</p>
-<pre class="code-block">import { useEffect } from &#x27;react&#x27;
-import { useParams } from &#x27;react-router-dom&#x27;
-import CurrentWeather from &#x27;../components/CurrentWeather&#x27;
-import ForecastList from &#x27;../components/ForecastList&#x27;
-import { useWeather } from &#x27;../hooks/useWeather&#x27;
-
-function CityPage({ unit, favorites, onToggleFavorite, onVisit }) {
-  const { name } = useParams()
-  const { weather, forecast, loading, error } = useWeather(name)
-
-  useEffect(() =&gt; {
-    onVisit(name)
-  }, [name, onVisit])
-
-  const isFavorite = weather ? favorites.includes(weather.city) : false
-
-  return (
-    &lt;&gt;
-      {loading &amp;&amp; &lt;p className=&quot;status&quot;&gt;Завантаження...&lt;/p&gt;}
-      {error &amp;&amp; &lt;p className=&quot;status error&quot;&gt;{error}&lt;/p&gt;}
-      {weather &amp;&amp; (
-        &lt;CurrentWeather
-          data={weather}
-          unit={unit}
-          isFavorite={isFavorite}
-          onToggleFavorite={() =&gt; onToggleFavorite(weather.city)}
-        /&gt;
-      )}
-      {forecast.length &gt; 0 &amp;&amp; &lt;ForecastList days={forecast} unit={unit} /&gt;}
-    &lt;/&gt;
-  )
-}
-
-export default CityPage</pre></details>
-<details><summary><code>src/pages/NotFound.jsx</code></summary>
-<p>Сторінка для невідомих адрес із посиланням на головну.</p>
-<pre class="code-block">import { Link } from &#x27;react-router-dom&#x27;
-
-function NotFound() {
-  return (
-    &lt;div className=&quot;status&quot;&gt;
-      &lt;p&gt;Сторінку не знайдено.&lt;/p&gt;
-      &lt;Link className=&quot;last-city&quot; to=&quot;/&quot;&gt;На головну&lt;/Link&gt;
-    &lt;/div&gt;
-  )
-}
-
-export default NotFound</pre></details>
-<details open><summary><code>src/hooks/useWeather.js</code></summary>
-<p>Кастомний хук із усією логікою роботи з API. Спочатку геокодинг (місто -> координати), потім прогноз за координатами. Масиви з відповіді API (<code>time[]</code>, <code>temperature_2m_max[]</code> тощо) зшиваються за індексом в масив об'єктів. Стани <code>loading</code> і <code>error</code> дозволяють показувати завантаження та повідомлення про помилку. Прапорець <code>ignore</code> із функцією очищення ефекту захищає від race condition: якщо користувач швидко змінив місто, відповідь застарілого запиту ігнорується.</p>
-<pre class="code-block">import { useState, useEffect } from &#x27;react&#x27;
+                    <h4 class="tp-subhead">10.4. Кастомні хуки — <code>src/hooks/</code></h4>
+                    <p>Інкапсулюють усю асинхронну логіку та роботу зі сховищем браузера, зберігаючи UI-компоненти компактними та читабельними.</p>
+                    <details open><summary>Показати код: <code>src/hooks/useWeather.js</code></summary>
+<pre class="code-block">import { useState, useEffect } from 'react'
 
 export function useWeather(city) {
   const [weather, setWeather] = useState(null)
   const [forecast, setForecast] = useState([])
   const [loading, setLoading] = useState(false)
-  const [error, setError] = useState(&#x27;&#x27;)
+  const [error, setError] = useState('')
 
   useEffect(() =&gt; {
     if (!city) return
@@ -514,7 +844,7 @@ export function useWeather(city) {
 
     async function loadWeather() {
       setLoading(true)
-      setError(&#x27;&#x27;)
+      setError('')
       setWeather(null)
       setForecast([])
 
@@ -528,7 +858,7 @@ export function useWeather(city) {
         if (ignore) return
 
         if (!geoData.results) {
-          setError(&#x27;Місто не знайдено&#x27;)
+          setError('Місто не знайдено')
           return
         }
 
@@ -547,7 +877,7 @@ export function useWeather(city) {
 
         setWeather({ city: name, country, ...weatherData.current })
 
-        // 3. Масиви API -&gt; масив об&#x27;єктів для рендеру
+        // 3. Масиви API -&gt; масив об'єктів для рендеру
         const daily = weatherData.daily
         const days = daily.time.map((date, i) =&gt; ({
           date,
@@ -559,7 +889,7 @@ export function useWeather(city) {
         setForecast(days)
       } catch {
         if (!ignore) {
-          setError(&#x27;Не вдалося отримати дані. Перевірте інтернет-з’єднання.&#x27;)
+          setError('Не вдалося отримати дані. Перевірте інтернет-з’єднання.')
         }
       } finally {
         if (!ignore) {
@@ -578,9 +908,8 @@ export function useWeather(city) {
 
   return { weather, forecast, loading, error }
 }</pre></details>
-<details open><summary><code>src/hooks/useLocalStorage.js</code></summary>
-<p>Кастомний хук, що працює як <code>useState</code>, але читає початкове значення з <code>localStorage</code> (лінива ініціалізація) і записує кожну зміну назад через <code>useEffect</code>. Об'єкти й масиви перетворюються на рядки через <code>JSON.stringify</code> / <code>JSON.parse</code>, а <code>try/catch</code> захищає від недоступного сховища.</p>
-<pre class="code-block">import { useState, useEffect } from &#x27;react&#x27;
+                    <details open><summary>Показати код: <code>src/hooks/useLocalStorage.js</code></summary>
+<pre class="code-block">import { useState, useEffect } from 'react'
 
 export function useLocalStorage(key, initialValue) {
   const [value, setValue] = useState(() =&gt; {
@@ -602,46 +931,47 @@ export function useLocalStorage(key, initialValue) {
 
   return [value, setValue]
 }</pre></details>
-<details><summary><code>src/utils/weatherCodes.js</code></summary>
-<p>Словник «код погоди WMO -> опис і піктограма». API повертає лише число (наприклад, 61), тому функція <code>getWeatherInfo</code> перетворює його на зрозумілий текст і емодзі, а для невідомих кодів повертає значення за замовчуванням.</p>
+
+                    <h4 class="tp-subhead">10.5. Утиліти та стилізація — <code>src/utils/</code>, <code>src/App.css</code></h4>
+                    <p><code>weatherCodes.js</code> переводить числові коди WMO (28 станів від <code>0</code> до <code>99</code>) у текстовий опис українською та емодзі; <code>units.js</code> форматує температуру й швидкість вітру. Файл <code>src/index.css</code> порожній, усі стилі зібрані в <code>src/App.css</code>.</p>
+                    <details><summary>Показати код: <code>src/utils/weatherCodes.js</code></summary>
 <pre class="code-block">const WEATHER_CODES = {
-  0: { label: &#x27;Ясно&#x27;, icon: &#x27;☀️&#x27; },
-  1: { label: &#x27;Переважно ясно&#x27;, icon: &#x27;🌤️&#x27; },
-  2: { label: &#x27;Мінлива хмарність&#x27;, icon: &#x27;⛅&#x27; },
-  3: { label: &#x27;Похмуро&#x27;, icon: &#x27;☁️&#x27; },
-  45: { label: &#x27;Туман&#x27;, icon: &#x27;🌫️&#x27; },
-  48: { label: &#x27;Паморозний туман&#x27;, icon: &#x27;🌫️&#x27; },
-  51: { label: &#x27;Легка мряка&#x27;, icon: &#x27;🌦️&#x27; },
-  53: { label: &#x27;Мряка&#x27;, icon: &#x27;🌦️&#x27; },
-  55: { label: &#x27;Сильна мряка&#x27;, icon: &#x27;🌦️&#x27; },
-  56: { label: &#x27;Крижана мряка&#x27;, icon: &#x27;🌧️&#x27; },
-  57: { label: &#x27;Сильна крижана мряка&#x27;, icon: &#x27;🌧️&#x27; },
-  61: { label: &#x27;Невеликий дощ&#x27;, icon: &#x27;🌧️&#x27; },
-  63: { label: &#x27;Дощ&#x27;, icon: &#x27;🌧️&#x27; },
-  65: { label: &#x27;Сильний дощ&#x27;, icon: &#x27;🌧️&#x27; },
-  66: { label: &#x27;Крижаний дощ&#x27;, icon: &#x27;🌧️&#x27; },
-  67: { label: &#x27;Сильний крижаний дощ&#x27;, icon: &#x27;🌧️&#x27; },
-  71: { label: &#x27;Невеликий сніг&#x27;, icon: &#x27;🌨️&#x27; },
-  73: { label: &#x27;Сніг&#x27;, icon: &#x27;🌨️&#x27; },
-  75: { label: &#x27;Сильний сніг&#x27;, icon: &#x27;❄️&#x27; },
-  77: { label: &#x27;Снігова крупа&#x27;, icon: &#x27;❄️&#x27; },
-  80: { label: &#x27;Невеликі зливи&#x27;, icon: &#x27;🌦️&#x27; },
-  81: { label: &#x27;Зливи&#x27;, icon: &#x27;🌧️&#x27; },
-  82: { label: &#x27;Сильні зливи&#x27;, icon: &#x27;⛈️&#x27; },
-  85: { label: &#x27;Снігопад&#x27;, icon: &#x27;🌨️&#x27; },
-  86: { label: &#x27;Сильний снігопад&#x27;, icon: &#x27;❄️&#x27; },
-  95: { label: &#x27;Гроза&#x27;, icon: &#x27;⛈️&#x27; },
-  96: { label: &#x27;Гроза з градом&#x27;, icon: &#x27;⛈️&#x27; },
-  99: { label: &#x27;Сильна гроза з градом&#x27;, icon: &#x27;⛈️&#x27; },
+  0: { label: 'Ясно', icon: '☀️' },
+  1: { label: 'Переважно ясно', icon: '🌤️' },
+  2: { label: 'Мінлива хмарність', icon: '⛅' },
+  3: { label: 'Похмуро', icon: '☁️' },
+  45: { label: 'Туман', icon: '🌫️' },
+  48: { label: 'Паморозний туман', icon: '🌫️' },
+  51: { label: 'Легка мряка', icon: '🌦️' },
+  53: { label: 'Мряка', icon: '🌦️' },
+  55: { label: 'Сильна мряка', icon: '🌦️' },
+  56: { label: 'Крижана мряка', icon: '🌧️' },
+  57: { label: 'Сильна крижана мряка', icon: '🌧️' },
+  61: { label: 'Невеликий дощ', icon: '🌧️' },
+  63: { label: 'Дощ', icon: '🌧️' },
+  65: { label: 'Сильний дощ', icon: '🌧️' },
+  66: { label: 'Крижаний дощ', icon: '🌧️' },
+  67: { label: 'Сильний крижаний дощ', icon: '🌧️' },
+  71: { label: 'Невеликий сніг', icon: '🌨️' },
+  73: { label: 'Сніг', icon: '🌨️' },
+  75: { label: 'Сильний сніг', icon: '❄️' },
+  77: { label: 'Снігова крупа', icon: '❄️' },
+  80: { label: 'Невеликі зливи', icon: '🌦️' },
+  81: { label: 'Зливи', icon: '🌧️' },
+  82: { label: 'Сильні зливи', icon: '⛈️' },
+  85: { label: 'Снігопад', icon: '🌨️' },
+  86: { label: 'Сильний снігопад', icon: '❄️' },
+  95: { label: 'Гроза', icon: '⛈️' },
+  96: { label: 'Гроза з градом', icon: '⛈️' },
+  99: { label: 'Сильна гроза з градом', icon: '⛈️' },
 }
 
 export function getWeatherInfo(code) {
-  return WEATHER_CODES[code] || { label: &#x27;Невідомо&#x27;, icon: &#x27;❓&#x27; }
+  return WEATHER_CODES[code] || { label: 'Невідомо', icon: '❓' }
 }</pre></details>
-<details><summary><code>src/utils/units.js</code></summary>
-<p>Допоміжні функції відображення: <code>convertTemp</code> переводить °C у °F, <code>formatTemp</code> і <code>formatWind</code> повертають готовий рядок з одиницею виміру (°C/°F, км/год / миль/год). Дані з API завжди зберігаються в метричних одиницях, а перерахунок виконується лише під час показу, тому перемикання миттєве й не потребує нового запиту.</p>
+                    <details><summary>Показати код: <code>src/utils/units.js</code></summary>
 <pre class="code-block">export function convertTemp(celsius, unit) {
-  return unit === &#x27;F&#x27; ? (celsius * 9) / 5 + 32 : celsius
+  return unit === 'F' ? (celsius * 9) / 5 + 32 : celsius
 }
 
 export function formatTemp(celsius, unit) {
@@ -649,12 +979,11 @@ export function formatTemp(celsius, unit) {
 }
 
 export function formatWind(kmh, unit) {
-  return unit === &#x27;F&#x27;
+  return unit === 'F'
     ? `${Math.round(kmh * 0.621371)} миль/год`
     : `${Math.round(kmh)} км/год`
 }</pre></details>
-<details><summary><code>src/App.css</code></summary>
-<p>Стилі застосунку: темна тема, центрований контейнер, картки погоди, горизонтальна прокрутка прогнозу, перемикач одиниць, «чипи» обраних міст. Для вузьких екранів (до 480 px) діє медіа-запит.</p>
+                    <details><summary>Показати код: <code>src/App.css</code></summary>
 <pre class="code-block">body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -667,11 +996,6 @@ export function formatWind(kmh, unit) {
   margin: 0 auto;
   padding: 40px 20px;
   text-align: center;
-}
-
-.title-link {
-  color: inherit;
-  text-decoration: none;
 }
 
 .search-bar {
@@ -707,11 +1031,93 @@ export function formatWind(kmh, unit) {
   color: #f87171;
 }
 
-.last-city {
-  color: #38bdf8;
+.current-weather {
+  margin-top: 32px;
+  padding: 24px;
+  background: #334155;
+  border-radius: 16px;
 }
 
-/* Перемикач °C / °F */
+.weather-icon {
+  font-size: 72px;
+}
+
+.weather-temp {
+  font-size: 56px;
+  font-weight: bold;
+}
+
+.weather-label {
+  margin: 4px 0 20px;
+  font-size: 20px;
+  color: #cbd5e1;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+}
+
+.weather-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.weather-details span {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.forecast {
+  margin-top: 32px;
+}
+
+.forecast h3 {
+  margin-bottom: 12px;
+}
+
+.forecast-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.forecast-card {
+  flex: 0 0 90px;
+  padding: 14px 8px;
+  background: #334155;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.forecast-date {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.forecast-icon {
+  font-size: 32px;
+}
+
+.forecast-temps {
+  display: flex;
+  gap: 6px;
+}
+
+.forecast-temps span {
+  color: #94a3b8;
+}
+
+.forecast-rain {
+  font-size: 13px;
+  color: #7dd3fc;
+}
+
 .unit-toggle {
   display: inline-flex;
   margin-top: 16px;
@@ -736,12 +1142,56 @@ export function formatWind(kmh, unit) {
   font-weight: bold;
 }
 
+.forecast-card {
+  flex: 0 0 100px;
+}
+
+.forecast-temps {
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
 .search-bar button:hover,
 .unit-toggle button:hover:not(.active) {
   filter: brightness(1.15);
 }
 
-/* Обрані міста */
+@media (max-width: 480px) {
+  .weather-temp {
+    font-size: 44px;
+  }
+
+  .weather-details {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.weather-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.weather-header h2 {
+  margin: 0;
+}
+
+.star-button {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 28px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.star-button.active {
+  color: #facc15;
+}
+
 .favorites {
   display: flex;
   flex-wrap: wrap;
@@ -776,16 +1226,6 @@ export function formatWind(kmh, unit) {
   padding: 6px 6px 6px 14px;
 }
 
-a.favorite-name {
-  color: #f1f5f9;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-a.favorite-name:hover {
-  color: #38bdf8;
-}
-
 .favorite-remove {
   padding: 6px 12px 6px 6px;
   color: #94a3b8;
@@ -793,198 +1233,36 @@ a.favorite-name:hover {
 
 .favorite-chip button:hover {
   color: #38bdf8;
-}
-
-/* Поточна погода */
-.current-weather {
-  margin-top: 32px;
-  padding: 24px;
-  background: #334155;
-  border-radius: 16px;
-}
-
-.weather-header {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-}
-
-.weather-header h2 {
-  margin: 0;
-}
-
-.star-button {
-  border: none;
-  background: transparent;
-  color: #94a3b8;
-  font-size: 28px;
-  cursor: pointer;
-  line-height: 1;
-}
-
-.star-button.active {
-  color: #facc15;
-}
-
-.weather-icon {
-  font-size: 72px;
-}
-
-.weather-temp {
-  font-size: 56px;
-  font-weight: bold;
-}
-
-.weather-label {
-  margin: 4px 0 20px;
-  font-size: 20px;
-  color: #cbd5e1;
-}
-
-.weather-details {
-  display: flex;
-  justify-content: space-around;
-}
-
-.weather-details div {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.weather-details span {
-  font-size: 14px;
-  color: #94a3b8;
-}
-
-/* Прогноз на 7 днів */
-.forecast {
-  margin-top: 32px;
-}
-
-.forecast h3 {
-  margin-bottom: 12px;
-}
-
-.forecast-list {
-  display: flex;
-  gap: 10px;
-  overflow-x: auto;
-  padding-bottom: 8px;
-}
-
-.forecast-card {
-  flex: 0 0 100px;
-  padding: 14px 8px;
-  background: #334155;
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-}
-
-.forecast-date {
-  font-size: 13px;
-  color: #cbd5e1;
-}
-
-.forecast-icon {
-  font-size: 32px;
-}
-
-.forecast-temps {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-}
-
-.forecast-temps span {
-  color: #94a3b8;
-}
-
-.forecast-rain {
-  font-size: 13px;
-  color: #7dd3fc;
-}
-
-@media (max-width: 480px) {
-  .weather-temp {
-    font-size: 44px;
-  }
-
-  .weather-details {
-    flex-direction: column;
-    gap: 12px;
-  }
 }</pre></details>
-                </div>
 
-                <div id="react-concepts" class="content-section">
-                    <h3>Використані концепції React</h3>
-                    <table class="report-table">
-                        <tr><th>Концепція</th><th>Де застосовано</th></tr>
-                        <tr><td>Функціональні компоненти та JSX</td><td>усі файли в <code>components/</code> і <code>pages/</code></td></tr>
-                        <tr><td>Props</td><td>передача <code>unit</code>, <code>day</code>, <code>data</code>, колбеків <code>onSearch</code>, <code>onRemove</code></td></tr>
-                        <tr><td>Стан (<code>useState</code>)</td><td>поле вводу в <code>SearchBar</code>, дані погоди, <code>loading</code>, <code>error</code></td></tr>
-                        <tr><td>Підняття стану</td><td><code>unit</code> і <code>favorites</code> живуть в <code>App</code> та передаються вниз</td></tr>
-                        <tr><td>Побічні ефекти (<code>useEffect</code>)</td><td>запит до API при зміні міста; запис у <code>localStorage</code></td></tr>
-                        <tr><td>Функція очищення ефекту</td><td>прапорець <code>ignore</code> у <code>useWeather</code> проти застарілих відповідей</td></tr>
-                        <tr><td>Кастомні хуки</td><td><code>useWeather</code>, <code>useLocalStorage</code></td></tr>
-                        <tr><td>Рендер списків і <code>key</code></td><td><code>ForecastList</code>, <code>Favorites</code></td></tr>
-                        <tr><td>Умовний рендер</td><td>індикатор завантаження, помилка, <code>return null</code> для порожніх обраних</td></tr>
-                        <tr><td>Контрольовані форми</td><td>поле пошуку в <code>SearchBar</code></td></tr>
-                        <tr><td>Незмінність стану</td><td>оновлення масиву обраних через <code>filter</code> і spread</td></tr>
-                        <tr><td>Клієнтський роутинг</td><td><code>BrowserRouter</code>, <code>Routes</code>, <code>Route</code>, <code>Link</code>, <code>useParams</code>, <code>useNavigate</code></td></tr>
-                        <tr><td>Лінива ініціалізація стану</td><td>читання з <code>localStorage</code> в <code>useLocalStorage</code></td></tr>
+                    <h4 class="tp-subhead">Зведена таблиця використаних концепцій React</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Концепція</th><th>Де застосовано</th></tr></thead>
+                        <tbody>
+                            <tr><td>Функціональні компоненти та JSX</td><td><code>App.jsx</code> і всі 6 файлів у <code>src/components/</code></td></tr>
+                            <tr><td>Props</td><td>передача <code>unit</code>, <code>day</code>, <code>data</code>, <code>cities</code>, <code>isFavorite</code> та колбеків <code>onSearch</code>, <code>onSelect</code>, <code>onRemove</code></td></tr>
+                            <tr><td>Стан (<code>useState</code>) і лінива ініціалізація</td><td>поле пошуку в <code>SearchBar</code>, стани завантаження/помилки в <code>useWeather</code>, читання з <code>localStorage</code></td></tr>
+                            <tr><td>Підняття стану (Lifting State Up)</td><td><code>city</code>, <code>unit</code> і <code>favorites</code> зберігаються в <code>App.jsx</code></td></tr>
+                            <tr><td>Побічні ефекти (<code>useEffect</code>) та cleanup</td><td>запити до Open-Meteo API із прапорцем <code>ignore</code>, запис у <code>localStorage</code></td></tr>
+                            <tr><td>Кастомні хуки</td><td><code>useWeather</code>, <code>useLocalStorage</code></td></tr>
+                            <tr><td>Списки з <code>key</code> та умовний рендеринг</td><td><code>ForecastList</code> (<code>key={day.date}</code>), <code>Favorites</code> (<code>key={city}</code>, <code>return null</code>), стани <code>loading</code>/<code>error</code></td></tr>
+                            <tr><td>Контрольована форма та незмінність стану</td><td><code>SearchBar</code>, оновлення масиву <code>favorites</code> через <code>filter</code> і spread</td></tr>
+                        </tbody>
                     </table>
                 </div>
 
-                <div id="react-git" class="content-section">
-                    <h3>Публікація на GitHub</h3>
-                    <p>Для публікації коду створено порожній репозиторій <code>weather-app</code> на github.com (без README і <code>.gitignore</code>) та виконано команди в папці проєкту:</p>
-                    <pre class="code-block">git init
-git add .
-git commit -m "Weather app on React"
-git branch -M main
-git remote add origin https://github.com/Enigma123456/weather-app.git
-git push -u origin main</pre>
-                    <p>Папка <code>node_modules</code> до репозиторію не потрапляє, оскільки вона вказана у файлі <code>.gitignore</code>, який створює Vite. Для запуску проєкту з репозиторію достатньо виконати <code>npm install</code> і <code>npm run dev</code>. Перевірку коду виконано командою <code>npm run lint</code>, а виробничу збірку командою <code>npm run build</code>.</p>
-                </div>
-
-                <div id="react-results" class="content-section">
-                    <h3>Результати роботи</h3>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 174820.png" alt="Головна сторінка застосунку" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-home.png<br><small>початковий екран з формою пошуку</small></div>'">
-<figcaption>Рисунок 3 - Головна сторінка застосунку</figcaption>
-</figure>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175140.png" alt="Поточна погода та прогноз на 7 днів" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-city.png<br><small>пошук міста, наприклад Київ, у °C</small></div>'">
-<figcaption>Рисунок 4 - Поточна погода та прогноз на 7 днів</figcaption>
-</figure>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175216.png" alt="Перемикання на °F" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-fahrenheit.png<br><small>та сама сторінка після натискання °F</small></div>'">
-<figcaption>Рисунок 5 - Перемикання на °F</figcaption>
-</figure>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175243.png" alt="Список обраних міст" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-favorites.png<br><small>кілька міст в обраних під формою пошуку</small></div>'">
-<figcaption>Рисунок 6 - Список обраних міст</figcaption>
-</figure>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175243.png" alt="Обробка помилки: місто не знайдено" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-not-found.png<br><small>пошук на кшталт asdfgh</small></div>'">
-<figcaption>Рисунок 7 - Обробка помилки: місто не знайдено</figcaption>
-</figure>
-                    <figure class="rfig">
-<img src="Photo/Знімок екрана 2026-12-19 175317.png" alt="Дані у localStorage (DevTools, Application)" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/weather-localstorage.png<br><small>ключі weather-city, weather-unit, weather-favorites</small></div>'">
-<figcaption>Рисунок 8 - Дані у localStorage (DevTools, Application)</figcaption>
-</figure>
-                </div>
-
-                <div id="react-conclusions" class="content-section">
-                    <h3>ВИСНОВКИ до індивідуального проєкту на REACT</h3>
-                    <p>Під час виконання індивідуального залікового проєкту було розроблено односторінковий застосунок «Прогноз погоди» на React із використанням Vite. Набуто практичних навичок створення функціональних компонентів, передачі даних через props та керування станом за допомогою <code>useState</code>. Опрацьовано асинхронну роботу з REST API (<code>fetch</code>, <code>async/await</code>) у поєднанні з <code>useEffect</code>, зокрема обробку станів завантаження та помилок і захист від race condition через функцію очищення ефекту. Логіку запитів і роботу зі сховищем винесено в кастомні хуки <code>useWeather</code> та <code>useLocalStorage</code>, що спростило компоненти й уможливило повторне використання коду. Реалізовано рендер списків з атрибутом <code>key</code>, підняття стану, умовний рендер і незмінне оновлення стану. За допомогою React Router створено клієнтський роутинг із параметризованим маршрутом <code>/city/:name</code> та сторінкою 404, завдяки чому кожне місто має власну адресу. Налаштування користувача й список обраних міст зберігаються в <code>localStorage</code> та відновлюються після перезавантаження. Код структуровано за шарами (компоненти, сторінки, хуки, утиліти), а проєкт опубліковано в репозиторії на GitHub.</p>
+                <!-- 11. ВИСНОВКИ -->
+                <div id="rp-11" class="content-section">
+                    <h3>11. Висновки</h3>
+                    <p>Під час виконання індивідуального проєкту було розроблено та опубліковано на GitHub односторінковий вебзастосунок <strong>«Прогноз погоди»</strong> (<code>weather-app</code>) на базі <strong>React 19.3.1</strong> та <strong>Vite 8.4.3</strong>. Реалізовано пошук міст, двоетапну інтеграцію з публічним REST API Open-Meteo (геокодинг і прогноз на 7 днів), миттєве перемикання одиниць виміру (°C / °F, км/год / миль/год), список обраних міст із додаванням і видаленням, а також збереження налаштувань і останнього міста в <code>localStorage</code>.</p>
+                    <p>Закріплено практичні навички побудови модульної архітектури React (<code>components/</code>, <code>hooks/</code>, <code>utils/</code>), підняття спільного стану, створення кастомних хуків <code>useWeather</code> і <code>useLocalStorage</code>, обробки станів завантаження та помилок, захисту від race condition через функцію очищення <code>useEffect</code>, контрольованих форм, умовного рендеру й незмінного оновлення масивів.</p>
+                    <p><strong>Обмеження та напрями подальшого розвитку:</strong></p>
+                    <ul>
+                        <li>Підключити <code>react-router-dom</code> (маршрут <code>/city/:name</code>, сторінки <code>Home</code>, <code>CityPage</code>, <code>NotFound</code>), щоб привести код у відповідність до опису в <code>README.md</code> і дати кожному місту власну URL-адресу.</li>
+                        <li>Опублікувати живу сторінку застосунку <code>weather-app</code> (GitHub Pages, Vercel або Netlify) і додати посилання в розділ 2 цього звіту.</li>
+                        <li>Виправити атрибут мови в <code>weather-app/index.html</code> (<code>lang="en"</code> → <code>lang="uk"</code>) та об’єднати дубльовані селектори <code>.forecast-card</code> і <code>.forecast-temps</code> у <code>src/App.css</code>.</li>
+                        <li>Додати автодоповнення назв міст під час введення та модульні тести для утиліт <code>units.js</code> і <code>weatherCodes.js</code>.</li>
+                    </ul>
                 </div>
 
             </div>
