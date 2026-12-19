@@ -377,6 +377,24 @@
     padding: 1px 5px;
 }
 
+.tp-screenshot {
+  display: block;
+  width: 100%;
+  max-width: 700px; /* змінюй тут: напр. 500px, 600px або 65% */
+  height: auto;     /* зберігає пропорції без спотворень */
+  margin: 12px auto;
+}
+
+/* Якщо треба ще менші картинки (наприклад, для окремих блоків form/chart) */
+.tp-screenshot-sm {
+  max-width: 480px;
+}
+
+/* Якщо Use-Case діаграму треба залишити трохи ширшою для читабельності */
+.tp-screenshot-wide {
+  max-width: 850px;
+}
+
 @media (max-width: 768px) {
     .main-content {
         flex-direction: column;
