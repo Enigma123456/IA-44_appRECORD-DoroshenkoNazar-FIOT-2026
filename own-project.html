@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Індивідуальний власний проект — Звіти з лабораторних робіт — Дорошенко Назар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-container">
+        <div style="width: 120px;"></div>
+        <div class="header-text">
+            <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
+            <h2>З ДИСЦИПЛІНИ «WEB-ОРІЄНТОВАНІ ТЕХНОЛОГІЇ. FRONTEND РОЗРОБКИ»</h2>
+            <p>Виконавець : Студент групи ІА-44 Дорошенко Назар Олександрович</p>
+        </div>
+        <div class="photo-container">
+            <div class="photo-title">Орієнтовний макет</div>
+            <img src="Photo/my-photo.png" alt="Моє фото" style="width: 100px; height: 120px; object-fit: cover; border: 1px solid black;">
+        </div>
+    </div>
+
+    <nav class="top-nav">
+        <button onclick="location.href='index.html#lab1'">Лабораторна робота №1</button>
+        <button onclick="location.href='index.html#lab2'">Лабораторна робота №2</button>
+        <button onclick="location.href='index.html#lab3'">Лабораторна робота №3</button>
+        <button onclick="location.href='index.html#lab4'">Лабораторна робота №4</button>
+        <button onclick="location.href='index.html#lab5'">Лабораторна робота №5</button>
+        <button onclick="location.href='lab6.html'">Лабораторна робота №6</button>
+        <button onclick="location.href='lab7.html'">Лабораторна робота №7</button>
+        <button onclick="location.href='team-project.html'">Командний проєкт</button>
+        <button onclick="location.href='react-project.html'">Індивідуальний проєкт на REACT</button>
+        <button class="active" onclick="location.href='own-project.html'">Індивідуальний власний проект</button>
+    </nav>
+
+    <div id="own-project" class="lab-content">
+        <div class="main-content">
+
+            <div class="sidebar">
+                <a href="#op-1">1. Назва команди</a>
+                <a href="#op-2">2. Тема, GitHub і жива сторінка</a>
+                <a href="#op-3">3. Стек технологій</a>
+                <a href="#op-4">4. Склад команди</a>
+                <a href="#op-5">5. Ролі</a>
+                <a href="#op-5-1" class="sub-item">5.1 Розробник (JavaScript)</a>
+                <a href="#op-5-2" class="sub-item">5.2 UI/UX-верстальник</a>
+                <a href="#op-5-3" class="sub-item">5.3 Аналітик і автор звіту</a>
+                <a href="#op-6">6. Опис бізнес-логіки</a>
+                <a href="#op-7">7. Use-case діаграма</a>
+                <a href="#op-8">8. Функціональні та нефункціональні вимоги</a>
+                <a href="#op-9">9. Файлова структура</a>
+                <a href="#op-10">10. Опис модулів кодової бази</a>
+                <a href="#op-11">11. Висновки</a>
+            </div>
+
+            <div class="content-area">
+
+                <!-- 1. НАЗВА КОМАНДИ -->
+                <div id="op-1" class="content-section">
+                    <h3>1. Назва команди</h3>
+                    <table class="tp-table">
+                        <tbody>
+                            <tr><td><strong>Назва команди</strong></td><td>Enigma123456 (ІА-44)</td></tr>
+                            <tr><td><strong>Формат роботи</strong></td><td>Індивідуальний власний проект (команда з одного учасника)</td></tr>
+                            <tr><td><strong>Навчальна група</strong></td><td>ІА-44, ФІОТ, 2026</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 2. ТЕМА + ГІТХАБ + ЖИВА СТОРІНКА -->
+                <div id="op-2" class="content-section">
+                    <h3>2. Тема, посилання на GitHub та живу сторінку</h3>
+                    <ul class="tp-meta-list">
+                        <li><strong>Тема проекту:</strong> Розробка клієнтського вебзастосунку <strong>«Платформа петицій»</strong> — перегляд переліку електронних петицій, детальний опис петиції, список «Обране» з керуванням і пагінацією та вікно авторизації з валідацією.</li>
+                        <li><strong>Мета:</strong> Закріпити навички frontend-розробки на HTML5, CSS3 та Vanilla JavaScript: адаптивна верстка, робота з DOM, делегування подій, Web Storage API, валідація форм, публікація на GitHub Pages.</li>
+                        <li><strong>Репозиторій GitHub (WEB-застосунок):</strong> <a href="https://github.com/enigma123456/IA-44_appWEB-DoroshenkoNazar-FIOT-2026" target="_blank" rel="noopener">https://github.com/enigma123456/IA-44_appWEB-DoroshenkoNazar-FIOT-2026</a></li>
+                        <li><strong>Жива сторінка (GitHub Pages):</strong> <a href="https://enigma123456.github.io/IA-44_appWEB-DoroshenkoNazar-FIOT-2026/" target="_blank" rel="noopener">https://enigma123456.github.io/IA-44_appWEB-DoroshenkoNazar-FIOT-2026/</a></li>
+                        <li><strong>Репозиторій звітного документа:</strong> <a href="https://github.com/enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026" target="_blank" rel="noopener">https://github.com/enigma123456/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026</a></li>
+                        <li><strong>Жива сторінка звіту:</strong> <a href="https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/" target="_blank" rel="noopener">https://enigma123456.github.io/IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/</a></li>
+                    </ul>
+
+                    <h4 class="tp-subhead">Скріншоти розробленого вебзастосунку</h4>
+                    <div class="tp-gallery">
+                        <figure class="tp-figure wide">
+                            <img src="Photo/Знімок екрана 2026-12-19 195648.png" alt="Головна сторінка Платформи петицій" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/own-main.png (головна сторінка)</div>'">
+                            <figcaption>Рис. 2.1 — Головна сторінка: шапка з кнопками «Обране» та «Вхід / Реєстрація», пошук, категорії, таблиця петицій із пагінацією.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 195749.png" alt="Блок Обране" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/own-favorites.png (блок «Обране»)</div>'">
+                            <figcaption>Рис. 2.2 — Блок «Обране»: підняти вище (↑), видалити (✕), очистити, пагінація (3 на сторінці).</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 195851.png" alt="Модальне вікно авторизації" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/own-auth.png (вікно авторизації)</div>'">
+                            <figcaption>Рис. 2.3 — Модальне вікно «Вхід / Реєстрація» з повідомленнями про помилки валідації.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 195905.png" alt="Модальне вікно опис петиції" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/own-description.png (вікно опису петиції)</div>'">
+                            <figcaption>Рис. 2.4 — Модальне вікно з описом петиції.</figcaption>
+                        </figure>
+                        <figure class="tp-figure">
+                            <img src="Photo/Знімок екрана 2026-12-19 195913.png" alt="Опис предметної області та бізнес логіки" class="tp-screenshot" onerror="this.outerHTML='<div class=&quot;rph&quot;>Додайте скріншот: Photo/own-domain.png (опис предметної області)</div>'">
+                            <figcaption>Рис. 2.5 — Опис предметної області та бізнес-логіки.</figcaption>
+                        </figure>
+                        
+                    </div>
+                </div>
+
+                <!-- 3. СТЕК -->
+                <div id="op-3" class="content-section">
+                    <h3>3. Стек технологій</h3>
+                    <p>Застосунок статичний: без серверної частини, фреймворків і збірки. Усі дані зберігаються у браузері.</p>
+                    <table class="tp-table">
+                        <thead>
+                            <tr><th>Технологія / Інструмент</th><th>Призначення у проекті</th><th>Що саме використано</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>HTML5</strong></td>
+                                <td>Семантична розмітка</td>
+                                <td><code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>, таблиця, форми, <code>aria-*</code> атрибути, діалогові вікна (<code>role="dialog"</code>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CSS3</strong></td>
+                                <td>Оформлення та адаптивність</td>
+                                <td>Flexbox, медіазапити (<code>992px</code>, <code>768px</code>), бургер-меню на <code>checkbox</code> без JS, модальні вікна, стани <code>:hover</code> / <code>:focus</code> / <code>:disabled</code>, Google Fonts (<em>Roboto Mono</em>).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>JavaScript (ES6+)</strong></td>
+                                <td>Клієнтська логіка</td>
+                                <td>Масиви об'єктів, стрілочні функції, деструктуризація, шаблонні рядки, <code>filter</code> / <code>map</code> / <code>find</code> / <code>some</code>, делегування подій, <code>closest()</code>, <code>dataset</code>, регулярні вирази.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Web Storage API</strong></td>
+                                <td>Збереження «Обраного»</td>
+                                <td><code>localStorage</code> (ключ <code>favorite-petitions</code>), JSON-серіалізація, подія <code>storage</code> для синхронізації між вкладками.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Git &amp; GitHub</strong></td>
+                                <td>Контроль версій</td>
+                                <td>Два репозиторії (застосунок і звіт), історія комітів по лабораторних роботах.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GitHub Pages</strong></td>
+                                <td>Хостинг</td>
+                                <td>Публікація застосунку та звіту з гілки <code>main</code>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>VS Code</strong></td>
+                                <td>Середовище розробки</td>
+                                <td>Редагування коду та інтегрований термінал Git.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 4. СКЛАД КОМАНДИ -->
+                <div id="op-4" class="content-section">
+                    <h3>4. Склад команди</h3>
+                    <table class="tp-table">
+                        <thead>
+                            <tr><th>№</th><th>ПІБ учасника</th><th>Група</th><th>Профіль GitHub</th><th>Зона відповідальності</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><strong>Дорошенко Назар Олександрович</strong></td>
+                                <td>ІА-44</td>
+                                <td><a href="https://github.com/Enigma123456" target="_blank" rel="noopener">Enigma123456</a></td>
+                                <td>Повний цикл: аналіз, верстка, JavaScript-логіка, публікація, звіт</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 5. РОЛІ -->
+                <div id="op-5" class="content-section">
+                    <h3>5. Ролі</h3>
+                    <p>Проект індивідуальний, тому всі ролі виконує один учасник — Дорошенко Назар. Для наочності його діяльність розділено за трьома ролями, що відповідають шарам застосунку.</p>
+
+                    <div id="op-5-1" class="tp-role-card">
+                        <h4>5.1. Розробник (JavaScript-логіка)</h4>
+                        <ul>
+                            <li>Модель даних петицій (<code>petitions.js</code>): масив із 12 об'єктів (<code>id</code>, <code>title</code>, <code>category</code>, <code>votes</code>, <code>date</code>, <code>status</code>, <code>description</code>).</li>
+                            <li>CRUD над списком «Обране»: додавання, видалення, зміна порядку, очищення; збереження у <code>localStorage</code>.</li>
+                            <li>Пагінація списку (5 на сторінці) і «Обраного» (3 на сторінці), делегування подій, синхронізація між вкладками.</li>
+                            <li>Модуль авторизації (<code>auth.js</code>): перемикання «Вхід» / «Реєстрація», клієнтська валідація email, пароля та підтвердження пароля.</li>
+                        </ul>
+                    </div>
+
+                    <div id="op-5-2" class="tp-role-card">
+                        <h4>5.2. UI/UX-верстальник</h4>
+                        <ul>
+                            <li>Семантична розмітка <code>index.html</code>: шапка, двоколонковий макет, таблиця, бічна панель відповідей, футер, два модальні вікна.</li>
+                            <li>Таблиця стилів <code>style.css</code> (691 рядок): Flexbox-макет, колірна схема, стилі зірочки, пагінації, блоку «Обране», модальних вікон.</li>
+                            <li>Адаптивність: медіазапити для планшетів і смартфонів, бургер-меню на чистому CSS, перетворення таблиці у блочний вигляд на вузьких екранах.</li>
+                        </ul>
+                    </div>
+
+                    <div id="op-5-3" class="tp-role-card">
+                        <h4>5.3. Аналітик і автор звітної документації</h4>
+                        <ul>
+                            <li>Опис предметного середовища та бізнес-логіки (<code>about.html</code>), побудова Use-case діаграми (<code>UseCaseDiagram.png</code>).</li>
+                            <li>Публікація застосунку та звіту на GitHub Pages, ведення репозиторіїв і <code>README.md</code>.</li>
+                            <li>Підготовка звітного HTML-документа (цієї сторінки) за структурою, затвердженою викладачем.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 6. БІЗНЕС-ЛОГІКА -->
+                <div id="op-6" class="content-section">
+                    <h3>6. Опис бізнес-логіки</h3>
+                    <p><strong>Предметна область:</strong> платформа електронних петицій, де громадяни переглядають петиції за категоріями (Екологія, Транспорт, Освіта), бачать кількість голосів і статус, а також зберігають цікаві петиції в особистий список.</p>
+
+                    <h4 class="tp-subhead">Модель даних петиції</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Поле</th><th>Тип</th><th>Приклад</th><th>Призначення</th></tr></thead>
+                        <tbody>
+                            <tr><td><code>id</code></td><td><code>number</code></td><td><code>3</code></td><td>Унікальний ідентифікатор; зв'язує рядок таблиці (<code>data-id</code>) з даними.</td></tr>
+                            <tr><td><code>title</code></td><td><code>string</code></td><td><code>"Озеленення парків"</code></td><td>Назва петиції.</td></tr>
+                            <tr><td><code>category</code></td><td><code>string</code></td><td><code>"Екологія"</code></td><td>Одна з категорій: Транспорт, Екологія, Освіта.</td></tr>
+                            <tr><td><code>votes</code></td><td><code>number</code></td><td><code>2150</code></td><td>Кількість зібраних голосів.</td></tr>
+                            <tr><td><code>date</code></td><td><code>string</code></td><td><code>"25 вересня 2026"</code></td><td>Дата створення (у текстовому вигляді).</td></tr>
+                            <tr><td><code>status</code></td><td><code>string</code></td><td><code>"Збір підписів"</code></td><td>«Збір підписів», «На розгляді» або «Відповідь отримано».</td></tr>
+                            <tr><td><code>description</code></td><td><code>string</code></td><td>—</td><td>Повний текст петиції для модального вікна.</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">Ключові бізнес-правила</h4>
+                    <ul>
+                        <li><strong>Відображення списку:</strong> петиції виводяться таблицею по 5 на сторінку (<code>LIST_PER_PAGE</code>). Номер сторінки обмежується діапазоном <code>1…totalPages</code>, якщо сторінок менше двох — пагінація не показується.</li>
+                        <li><strong>Перегляд опису:</strong> клік по рядку відкриває модальне вікно з категорією, описом, голосами, датою і статусом; закриття — хрестиком, кліком поза вікном або клавішею <kbd>Esc</kbd>.</li>
+                        <li><strong>Обране — додавання:</strong> клік по ☆ додає <code>id</code> петиції в кінець масиву <code>favorites</code>; повторне додавання того самого <code>id</code> ігнорується (без дублікатів). Зірка стає ★, лічильник у шапці й заголовку блоку оновлюється.</li>
+                        <li><strong>Обране — керування:</strong> кнопка ↑ міняє місцями елемент із попереднім (для першого вимкнена), ✕ прибирає елемент, «Очистити обране» скидає весь список. Порядок елементів зберігається.</li>
+                        <li><strong>Пагінація «Обраного»:</strong> по 3 елементи на сторінці; після видалення останнього елемента сторінки номер автоматично зменшується.</li>
+                        <li><strong>Збереження:</strong> після кожної зміни масив <code>id</code> серіалізується у <code>localStorage</code> під ключем <code>favorite-petitions</code>. При завантаженні дані перевіряються: відкидаються неіснуючі <code>id</code> та дублікати, помилка парсингу дає порожній список.</li>
+                        <li><strong>Синхронізація вкладок:</strong> зміна <code>localStorage</code> в іншій вкладці (подія <code>storage</code>) перезавантажує список «Обраного» та перемальовує інтерфейс.</li>
+                        <li><strong>Авторизація (клієнтська валідація):</strong> email має відповідати шаблону <code>name@domain.tld</code>; пароль — щонайменше 6 символів, обов'язково літера та цифра; при реєстрації ім'я — від 2 символів, а підтвердження має збігатися з паролем. При успіху показується привітання, кнопка в шапці змінюється на «ім'я (Вийти)», повторне натискання виконує вихід.</li>
+                    </ul>
+
+                    <div class="tp-callout">
+                        <strong>Важливо:</strong> облікові записи не зберігаються і не перевіряються на сервері — вікно авторизації демонструє клієнтську валідацію й зміну стану інтерфейсу. Голосування, створення та модерація петицій описані у <code>about.html</code> як цільовий функціонал і наразі не реалізовані (див. розділ 8).
+                    </div>
+                </div>
+
+                <!-- 7. USE CASE -->
+                <div id="op-7" class="content-section">
+                    <h3>7. Use-case діаграма</h3>
+                    <div class="tp-diagram">
+                        <img src="Photo/own-use-case.png" alt="Use-case діаграма Платформи петицій" class="tp-screenshot tp-screenshot-wide" style="max-width: 560px;">
+                    </div>
+
+                    <h4 class="tp-subhead">Актори та сценарії використання</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Сценарій (Use Case)</th><th>Актор</th><th>Тип зв'язку</th><th>Короткий опис</th></tr></thead>
+                        <tbody>
+                            <tr><td>Перегляд петицій і голосів</td><td>Користувач, Адміністратор</td><td>Основний</td><td>Таблиця петицій із кількістю голосів і детальним описом у модальному вікні.</td></tr>
+                            <tr><td>Пошук петицій</td><td>Користувач</td><td>Основний</td><td>Поле пошуку у верхній частині сторінки.</td></tr>
+                            <tr><td>Фільтрація за категоріями</td><td>Користувач</td><td>Основний</td><td>Категорії та підкатегорії: Екологія, Транспорт, Освіта.</td></tr>
+                            <tr><td>Створення петиції</td><td>Користувач</td><td>Основний</td><td>Подання нової петиції авторизованим користувачем.</td></tr>
+                            <tr><td>Підписання петиції</td><td>Користувач</td><td>Основний</td><td>Віддача голосу за петицію авторизованим користувачем.</td></tr>
+                            <tr><td>Авторизація</td><td>Користувач</td><td><code>«include»</code></td><td>Обов'язкова для створення й підписання петицій.</td></tr>
+                            <tr><td>Публікація відповіді</td><td>Адміністратор</td><td>Основний</td><td>Відповідь на петицію в блоці «Останні відповіді».</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Діаграма показує цільову модель системи. До неї додано власний сценарій, реалізований у ЛР №7: <strong>керування списком «Обране»</strong> (додати, прибрати, змінити порядок, очистити) — його описано в розділі 6.</p>
+                </div>
+
+                <!-- 8. ВИМОГИ -->
+                <div id="op-8" class="content-section">
+                    <h3>8. Функціональні та нефункціональні вимоги</h3>
+
+                    <h4 class="tp-subhead">8.1. Функціональні вимоги (FR)</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Код</th><th>Вимога</th><th>Статус</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>FR-01</strong></td><td>Відображення переліку петицій таблицею (№, назва, голоси) з пагінацією по 5 записів.</td><td>Реалізовано (<code>renderList()</code>)</td></tr>
+                            <tr><td><strong>FR-02</strong></td><td>Перегляд повного опису петиції у модальному вікні (категорія, голоси, дата, статус).</td><td>Реалізовано (<code>openPetitionModal()</code>)</td></tr>
+                            <tr><td><strong>FR-03</strong></td><td>Додавання петиції в «Обране» і видалення з нього зірочкою ☆ / ★.</td><td>Реалізовано (<code>toggleFavorite()</code>)</td></tr>
+                            <tr><td><strong>FR-04</strong></td><td>Зміна порядку (↑), видалення (✕) та повне очищення списку «Обране».</td><td>Реалізовано (<code>moveFavoriteUp()</code>, <code>clearFavorites()</code>)</td></tr>
+                            <tr><td><strong>FR-05</strong></td><td>Пагінація «Обраного» по 3 записи та лічильник обраних петицій у шапці.</td><td>Реалізовано (<code>paginate()</code>)</td></tr>
+                            <tr><td><strong>FR-06</strong></td><td>Збереження «Обраного» після перезавантаження та синхронізація між вкладками.</td><td>Реалізовано (<code>localStorage</code>, подія <code>storage</code>)</td></tr>
+                            <tr><td><strong>FR-07</strong></td><td>Вікно «Вхід / Реєстрація» з валідацією email, пароля, імені та підтвердження пароля.</td><td>Реалізовано (<code>validateForm()</code>), без серверної перевірки</td></tr>
+                            <tr><td><strong>FR-08</strong></td><td>Відображення категорій і підкатегорій та блоку останніх відповідей на петиції.</td><td>Реалізовано як статичний вміст</td></tr>
+                            <tr><td><strong>FR-09</strong></td><td>Пошук петицій за ключовими словами.</td><td>Частково: поле пошуку є в інтерфейсі, обробника немає</td></tr>
+                            <tr><td><strong>FR-10</strong></td><td>Створення петицій, голосування (один голос від користувача), модерація адміністратором.</td><td>Заплановано (потребує серверної частини)</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h4 class="tp-subhead">8.2. Нефункціональні вимоги (NFR)</h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Код</th><th>Категорія</th><th>Опис вимоги</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>NFR-01</strong></td><td>Адаптивність</td><td>Коректне відображення на комп'ютерах, планшетах (≤ 992px) і смартфонах (≤ 768px); бургер-меню на вузьких екранах.</td></tr>
+                            <tr><td><strong>NFR-02</strong></td><td>Продуктивність</td><td>Миттєвий відгук: без мережевих запитів до бекенду, один слухач на таблицю замість слухача на кожен рядок.</td></tr>
+                            <tr><td><strong>NFR-03</strong></td><td>Юзабіліті</td><td>Україномовний інтерфейс, підказки <code>title</code>, зрозумілі повідомлення про помилки, порожній стан «Обраного».</td></tr>
+                            <tr><td><strong>NFR-04</strong></td><td>Доступність</td><td><code>aria-label</code>, <code>aria-pressed</code>, <code>aria-hidden</code>, <code>role="dialog"</code>, закриття вікон клавішею <kbd>Esc</kbd>.</td></tr>
+                            <tr><td><strong>NFR-05</strong></td><td>Надійність</td><td>Обробка помилок <code>localStorage</code> через <code>try/catch</code>, відкидання некоректних і повторних <code>id</code> при читанні.</td></tr>
+                            <tr><td><strong>NFR-06</strong></td><td>Підтримуваність</td><td>Розділення на HTML / CSS / JS, відсутність зовнішніх залежностей, дані окремо від логіки.</td></tr>
+                            <tr><td><strong>NFR-07</strong></td><td>Сумісність</td><td>Сучасні браузери з підтримкою ES6, Flexbox та Web Storage API.</td></tr>
+                            <tr><td><strong>NFR-08</strong></td><td>Безпека (ціль)</td><td>Паролі мають зберігатися у зашифрованому вигляді — потребує серверної частини; наразі паролі ніде не зберігаються.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 9. ФАЙЛОВА СТРУКТУРА -->
+                <div id="op-9" class="content-section">
+                    <h3>9. Файлова структура</h3>
+                    <p>Репозиторій застосунку <strong><code>IA-44_appWEB-DoroshenkoNazar-FIOT-2026</code></strong>:</p>
+                    <pre class="tp-tree">IA-44_appWEB-DoroshenkoNazar-FIOT-2026/
+├── index.html          # Головна сторінка (178 рядків, 8 744 байт)
+├── about.html          # Опис предметного середовища та бізнес-логіки (39 рядків)
+├── style.css           # Усі стилі, адаптивність, модальні вікна (691 рядок)
+├── petitions.js        # Дані, «Обране», пагінація, localStorage (264 рядки)
+├── auth.js             # Вікно авторизації та валідація форми (163 рядки)
+├── UseCaseDiagram.png  # Use-case діаграма
+├── Книга.svg           # Логотип у шапці
+└── README.md           # Опис можливостей ЛР №7</pre>
+
+                    <p>Інтеграція звіту в репозиторій <strong><code>IA-44_appRECORD-DoroshenkoNazar-FIOT-2026</code></strong>:</p>
+                    <pre class="tp-tree">IA-44_appRECORD-DoroshenkoNazar-FIOT-2026/
+├── index.html            # ЛР №1–№5
+├── lab6.html, lab7.html  # ЛР №6, №7
+├── team-project.html     # Командний проєкт
+├── react-project.html    # Індивідуальний проєкт на REACT
+├── own-project.html      # Ця сторінка звіту (розділи 1–11)
+├── style.css             # Спільні стилі звітів
+├── js/                   # Скрипти ЛР №6, №7
+└── Photo/
+    ├── own-use-case.png  # Use-case діаграма власного проекту
+    ├── own-main.png      # Скріншот головної сторінки
+    ├── own-favorites.png # Скріншот блоку «Обране»
+    └── own-auth.png      # Скріншот вікна авторизації</pre>
+                </div>
+
+                <!-- 10. МОДУЛІ -->
+                <div id="op-10" class="content-section">
+                    <h3>10. Опис модулів кодової бази</h3>
+
+                    <h4 class="tp-subhead">10.1. Розмітка — <code>index.html</code></h4>
+                    <p>Каркас сторінки: <code>&lt;header&gt;</code> (логотип, бургер-меню, посилання «Обране», кнопка входу), <code>&lt;main&gt;</code> із двома колонками — ліва (пошук, категорії, таблиця <code>#petitions-list</code>, пагінація, блок <code>#favorites</code>) та права (<code>&lt;aside&gt;</code> з відповідями на петиції), <code>&lt;footer&gt;</code> із посиланням на <code>about.html</code>. Наприкінці — два модальні вікна (<code>#auth-modal</code>, <code>#petition-modal</code>) і підключення скриптів з атрибутом <code>defer</code>.</p>
+
+                    <h4 class="tp-subhead">10.2. Стилі — <code>style.css</code></h4>
+                    <p>Базові стилі та шапка, бургер-меню (прихований <code>checkbox</code> + <code>label</code> + <code>:checked ~ .menu-links</code>), двоколонковий Flexbox-макет, таблиця, модальні вікна (<code>.modal-overlay.open</code>), форма авторизації зі станом <code>.invalid</code>, зірочка <code>.fav-btn</code>, пагінація <code>.pager-btn</code>, блок <code>.favorites</code> і медіазапити.</p>
+                    <pre class="code-block"><code>.main-layout { display: flex; gap: 40px; }
+.left-column { flex: 7; }
+.right-column { flex: 3; }
+
+@media (max-width: 992px) {
+    .main-layout { flex-direction: column; }
+    .right-column { width: 100%; }
+}</code></pre>
+
+                    <h4 class="tp-subhead">10.3. Логіка — <code>petitions.js</code></h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Функція / Обробник</th><th>Роль у кодовій базі</th></tr></thead>
+                        <tbody>
+                            <tr><td><code>petitions</code></td><td>Масив із 12 об'єктів петицій — джерело даних.</td></tr>
+                            <tr><td><code>loadFavorites()</code> / <code>saveFavorites()</code></td><td>Читання та запис <code>id</code> обраних у <code>localStorage</code> з обробкою помилок і фільтрацією дублікатів.</td></tr>
+                            <tr><td><code>addFavorite()</code>, <code>removeFavorite()</code>, <code>moveFavoriteUp()</code>, <code>toggleFavorite()</code>, <code>clearFavorites()</code></td><td>CRUD над масивом <code>favorites</code>.</td></tr>
+                            <tr><td><code>paginate(items, page, perPage)</code></td><td>Універсальна пагінація: повертає елементи сторінки, поточну сторінку та їх кількість.</td></tr>
+                            <tr><td><code>pagerMarkup()</code></td><td>Генерує кнопки пагінації для списку та «Обраного».</td></tr>
+                            <tr><td><code>renderList()</code>, <code>renderFavorites()</code>, <code>render()</code></td><td>Перемальовування таблиці, блоку «Обране» і лічильників.</td></tr>
+                            <tr><td><code>openPetitionModal()</code> / <code>closePetitionModal()</code></td><td>Показ і приховування вікна з описом.</td></tr>
+                            <tr><td>Слухачі на <code>tbody</code>, пагінацію, <code>#favorites</code></td><td>Делегування подій через <code>closest('[data-action]')</code> і <code>switch</code> за <code>data-action</code>.</td></tr>
+                            <tr><td><code>window.addEventListener('storage', ...)</code></td><td>Синхронізація «Обраного» між вкладками.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Приклад делегування подій — один слухач на весь блок «Обране»:</p>
+                    <pre class="code-block"><code>favoritesSection.addEventListener('click', (event) =&gt; {
+  const btn = event.target.closest('[data-action]');
+  if (!btn || btn.disabled) return;
+  const id = Number(btn.dataset.id);
+
+  switch (btn.dataset.action) {
+    case 'up':     moveFavoriteUp(id); break;
+    case 'remove': removeFavorite(id); break;
+    case 'clear':  clearFavorites();   break;
+    /* ... open, page ... */
+  }
+  saveFavorites();
+  render();
+});</code></pre>
+
+                    <h4 class="tp-subhead">10.4. Авторизація — <code>auth.js</code></h4>
+                    <table class="tp-table">
+                        <thead><tr><th>Функція</th><th>Роль</th></tr></thead>
+                        <tbody>
+                            <tr><td><code>openModal()</code> / <code>closeModal()</code></td><td>Відкриття та закриття вікна, очищення помилок.</td></tr>
+                            <tr><td><code>switchMode(mode)</code></td><td>Перемикання вкладок «Вхід» / «Реєстрація», показ додаткових полів.</td></tr>
+                            <tr><td><code>validateForm()</code></td><td>Перевірка імені, email (регулярний вираз), пароля (≥ 6 символів, літера й цифра) та підтвердження пароля.</td></tr>
+                            <tr><td><code>setError()</code> / <code>clearErrors()</code></td><td>Підсвічування полів класом <code>.invalid</code> і вивід повідомлень.</td></tr>
+                            <tr><td>Обробник <code>submit</code></td><td>Зупиняє стандартну відправку, за успіху вітає користувача і змінює кнопку в шапці на «ім'я (Вийти)».</td></tr>
+                        </tbody>
+                    </table>
+                    <pre class="code-block"><code>const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const passwordHasLetterAndDigit = /^(?=.*[A-Za-zА-Яа-яІіЇїЄє])(?=.*\d).{6,}$/;</code></pre>
+
+                    <h4 class="tp-subhead">10.5. Документація — <code>README.md</code> та <code>about.html</code></h4>
+                    <p><code>README.md</code> описує файли та можливості ЛР №7; <code>about.html</code> містить опис предметної області, бізнес-сценарій, вимоги й діаграму варіантів використання.</p>
+                </div>
+
+                <!-- 11. ВИСНОВКИ -->
+                <div id="op-11" class="content-section">
+                    <h3>11. Висновки</h3>
+                    <p>У ході виконання індивідуального проекту розроблено та опубліковано на GitHub Pages клієнтський вебзастосунок <strong>«Платформа петицій»</strong> на HTML5, CSS3 та Vanilla JavaScript. Реалізовано перегляд переліку петицій із пагінацією, модальне вікно з описом, список «Обране» з повним набором операцій (додавання, зміна порядку, видалення, очищення), збереження у <code>localStorage</code> із синхронізацією між вкладками, а також вікно авторизації з клієнтською валідацією. Верстка адаптивна й побудована на Flexbox та медіазапитах.</p>
+                    <p>Під час роботи відпрацьовано делегування подій, роботу з масивами об'єктів і перебираючими методами, Web Storage API, обробку помилок та принципи доступності. Окремі репозиторії застосунку і звіту дозволили вести історію змін за лабораторними роботами.</p>
+                    <p><strong>Обмеження та подальший розвиток:</strong></p>
+                    <ul>
+                        <li>Підключити серверну частину (REST API і база даних) для реєстрації, зберігання паролів у хешованому вигляді, створення петицій, голосування та модерації.</li>
+                        <li>Реалізувати пошук за ключовими словами та фільтрацію за категоріями — елементи інтерфейсу вже є, але без логіки.</li>
+                        <li>Зберігати голоси й статуси динамічно, а не в статичному масиві <code>petitions</code>.</li>
+                        <li>Додати автоматичні тести та оптимізувати стилі (об'єднати дубльовані правила, наприклад <code>.response-card</code>).</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
