@@ -214,3 +214,13 @@
 @media (max-width: 900px) {
     .task-demo .cart-layout { grid-template-columns: 1fr; }
 }
+
+/* ===== Індивідуальний проєкт на REACT ===== */
+.report-table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+.report-table th, .report-table td { border: 1px solid #888; padding: 6px 8px; text-align: left; vertical-align: top; }
+.report-table th { background: #e8eef4; }
+.rfig { margin: 16px 0; text-align: center; }
+.rfig img { max-width: 100%; border: 1px solid #ccc; }
+.rfig figcaption { font-size: 14px; margin-top: 6px; font-style: italic; }
+.rph { border: 2px dashed #999; background: #fff8dc; padding: 30px 10px; color: #555; }
+.task-block details > p { margin: 6px 0; }
