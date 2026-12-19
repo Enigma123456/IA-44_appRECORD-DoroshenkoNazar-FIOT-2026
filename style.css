@@ -224,3 +224,165 @@
 .rfig figcaption { font-size: 14px; margin-top: 6px; font-style: italic; }
 .rph { border: 2px dashed #999; background: #fff8dc; padding: 30px 10px; color: #555; }
 .task-block details > p { margin: 6px 0; }
+
+/* ===== Командний проєкт ===== */
+.tp-pending {
+    display: inline-block;
+    background: #fff3cd;
+    border: 1px dashed #b45309;
+    color: #92400e;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+.tp-callout {
+    background: #eef4ff;
+    border-left: 4px solid #4a6cf7;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border-radius: 4px;
+}
+
+.tp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px 0;
+    font-size: 14px;
+    background: #ffffff;
+}
+
+.tp-table th,
+.tp-table td {
+    border: 1px solid #333;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tp-table th {
+    background: #e8eefc;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.tp-table tr:nth-child(even) td {
+    background: #f9fafb;
+}
+
+.tp-role-card {
+    border: 1px solid #999;
+    border-left: 4px solid #4a6cf7;
+    background: #ffffff;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+}
+
+.tp-role-card h4 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: #1e3a8a;
+}
+
+.tp-role-card ul {
+    margin: 6px 0 0 18px;
+    padding: 0;
+}
+
+.tp-role-card li {
+    margin-bottom: 4px;
+}
+
+.tp-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 14px;
+    margin: 15px 0;
+}
+
+.tp-figure {
+    border: 1px solid #bbb;
+    background: #ffffff;
+    padding: 10px;
+    margin: 0;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.tp-figure.wide {
+    grid-column: 1 / -1;
+}
+
+.tp-figure img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+.tp-figure figcaption {
+    font-size: 13px;
+    color: #374151;
+    font-style: italic;
+}
+
+.tp-diagram {
+    background: #ffffff;
+    border: 1px solid #aaa;
+    padding: 10px;
+    margin: 12px 0;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.tp-diagram img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.tp-tree {
+    background: #1e1e1e;
+    color: #e5e7eb;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 13px;
+    padding: 14px 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    line-height: 1.55;
+    margin: 10px 0 14px 0;
+}
+
+.tp-subhead {
+    font-size: 15px;
+    color: #1e3a8a;
+    margin: 18px 0 8px 0;
+}
+
+.tp-meta-list li {
+    margin-bottom: 6px;
+}
+
+.tp-badge {
+    display: inline-block;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 12px;
+    background: #eef2ff;
+    color: #1e3a8a;
+    border: 1px solid #c7d2fe;
+    border-radius: 4px;
+    padding: 1px 5px;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+        height: auto;
+    }
+    .sidebar {
+        width: 100%;
+    }
+}
